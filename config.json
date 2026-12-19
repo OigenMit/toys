@@ -1,0 +1,15 @@
+{
+  "base_url": "https://jucarenia.md/ru/catalog/",
+  "delay_seconds": 5,
+  "price_max": 600,
+  "age_from": 3,
+  "age_to": 5,
+  "new_days": 14,
+  "categories": [
+    {"name": "Развивающие", "path": "jucarii/jucarii-educative"},
+    {"name": "Творчество", "path": "jucarii/seturi-de-creaie"},
+    {"name": "Магнитные конструкторы", "path": "jucarii/seturi-de-constructie/seturi-magnetice"},
+    {"name": "Пазлы", "path": "puzzle-uri-i-jocuri-de-societate/puzzle-uri", "max_pieces": 120}
+  ],
+  "exclude_words": ["погремуш", "пистолет", "бластер"]
+}
