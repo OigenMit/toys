@@ -181,18 +181,26 @@ def recent_max(history, today):
     return max(prices)
 
 
+def price_ok(price, category, cfg):
+    """Цена категории важнее общей; price_max: null снимает верхнюю границу."""
+    low = category.get("price_min", cfg.get("price_min", 0))
+    high = category.get("price_max", cfg["price_max"])
+    return price > 0 and price >= low and (high is None or price <= high)
+
+
 def select(state, cfg, today):
     """Товары, которые попадут на страницу."""
-    limits = {c["name"]: c.get("max_pieces") for c in cfg["categories"]}
+    by_name = {c["name"]: c for c in cfg["categories"]}
     no_age_ok = {c["name"] for c in cfg["categories"] if c.get("show_no_age")}
     oldest_new = (dt.date.fromisoformat(today) - dt.timedelta(cfg["new_days"])).isoformat()
     out = []
     for p in state["products"].values():
         cats = [c for c, day in p["seen"].items()
-                if c in limits and day == state["categories"][c]["last_ok"]
-                and not (limits[c] and pieces(p["name"]) > limits[c])]
-        low = p["name"].lower()
-        if (not cats or not cfg.get("price_min", 0) <= p["price"] <= cfg["price_max"]
+                if c in by_name and day == state["categories"][c]["last_ok"]
+                and price_ok(p["price"], by_name[c], cfg)
+                and pieces(p["name"]) <= (by_name[c].get("max_pieces") or float("inf"))]
+        low = (p["name"] + " " + p["brand"]).lower()
+        if (not cats
                 or not (any(age_ok(a, cfg["age_from"], cfg["age_to"]) for a in p["ages"])
                         or (not p["ages"] and no_age_ok.intersection(cats)))
                 or any(w in low for w in cfg["exclude_words"])
