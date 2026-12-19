@@ -87,21 +87,25 @@ class Client:
         raise RuntimeError("%s: %s" % (url, error))
 
 
-def crawl_category(client, url, cfg):
-    """-> ({uid: товар с возрастами}, всего в категории, примерно без возраста)."""
+def crawl_category(client, url, cfg, show_no_age=False):
+    """-> ({uid: (товар, возрасты)}, всего в категории, примерно скрыто без возраста).
+
+    show_no_age: добавить и товары без возраста, у них список возрастов пуст.
+    """
     first = client.get(url)
-    _, total, _ = parse_listing(first)
+    everything, total, all_pages = parse_listing(first)
     filters = parse_age_filters(first)
     if not total or not filters:
         raise RuntimeError("не найден список товаров или фильтр возраста")
-    found, with_age = {}, 0
+    found, with_age, aged = {}, 0, set()
     for label, name, value in filters:
         query = "%s?%s=%s" % (url, name, value)
         items, count, pages = parse_listing(client.get(query))
         if count is None:
             raise RuntimeError("нет числа товаров для возраста " + label)
         with_age += count
-        if not age_ok(label, cfg["age_from"], cfg["age_to"]):
+        suitable = age_ok(label, cfg["age_from"], cfg["age_to"])
+        if not suitable and not show_no_age:
             continue
         for n in range(2, pages + 1):
             items += parse_listing(client.get("%s&page=%d" % (query, n)))[0]
@@ -109,9 +113,21 @@ def crawl_category(client, url, cfg):
         print("  %-12s %d из %d" % (label, got, count), flush=True)
         if got < count * 0.9:
             raise RuntimeError("возраст %s: собрано %d из %d" % (label, got, count))
-        for p in items:
-            found.setdefault(p["uid"], (p, []))[1].append(label)
-    return found, total, max(0, total - with_age)
+        aged.update(p["uid"] for p in items)
+        if suitable:
+            for p in items:
+                found.setdefault(p["uid"], (p, []))[1].append(label)
+    if not show_no_age:
+        return found, total, max(0, total - with_age)
+    for n in range(2, all_pages + 1):
+        everything += parse_listing(client.get("%s?page=%d" % (url, n)))[0]
+    got = len({p["uid"] for p in everything})
+    if got < total * 0.9:
+        raise RuntimeError("вся категория: собрано %d из %d" % (got, total))
+    extra = {p["uid"]: (p, []) for p in everything if p["uid"] not in aged}
+    print("  без возраста %d" % len(extra), flush=True)
+    found.update(extra)
+    return found, total, 0
 
 
 def pieces(name):
@@ -132,6 +148,10 @@ def merge(state, category, found, today):
     baseline = category not in cats
     cats.setdefault(category, {"baseline": today})["last_ok"] = today
     cats[category]["count"] = len(found)
+    # товары без возраста, показанные впервые, давно лежат в магазине: не новинки
+    no_age_baseline = "no_age_since" not in cats[category]
+    if any(not ages for _, ages in found.values()):
+        cats[category].setdefault("no_age_since", today)
     for uid, (p, ages) in found.items():
         old = products.get(uid, {})
         price = round(float(p["price"]), 2)
@@ -144,11 +164,11 @@ def merge(state, category, found, today):
             "name": " ".join((p.get("full_name") or p["name"]).split()),
             "brand": (p.get("brand") or {}).get("name", ""),
             "url": p["url"], "image": image_url(p.get("image")),
-            "ages": sorted(set(ages)), "price": price,
+            "ages": sorted(set(ages)) or old.get("ages", []), "price": price,
             "old_price": round(float(p.get("old_price") or 0), 2),
             "sale_until": (p.get("discount_term") or "")[:10],
             "first_seen": old.get("first_seen", today),
-            "baseline": old.get("baseline", baseline),
+            "baseline": old.get("baseline", baseline or (not ages and no_age_baseline)),
             "seen": memberships, "history": history,
         }
 
@@ -164,6 +184,7 @@ def recent_max(history, today):
 def select(state, cfg, today):
     """Товары, которые попадут на страницу."""
     limits = {c["name"]: c.get("max_pieces") for c in cfg["categories"]}
+    no_age_ok = {c["name"] for c in cfg["categories"] if c.get("show_no_age")}
     oldest_new = (dt.date.fromisoformat(today) - dt.timedelta(cfg["new_days"])).isoformat()
     out = []
     for p in state["products"].values():
@@ -171,8 +192,9 @@ def select(state, cfg, today):
                 if c in limits and day == state["categories"][c]["last_ok"]
                 and not (limits[c] and pieces(p["name"]) > limits[c])]
         low = p["name"].lower()
-        if (not cats or not 0 < p["price"] <= cfg["price_max"]
-                or not any(age_ok(a, cfg["age_from"], cfg["age_to"]) for a in p["ages"])
+        if (not cats or not cfg.get("price_min", 0) <= p["price"] <= cfg["price_max"]
+                or not (any(age_ok(a, cfg["age_from"], cfg["age_to"]) for a in p["ages"])
+                        or (not p["ages"] and no_age_ok.intersection(cats)))
                 or any(w in low for w in cfg["exclude_words"])
                 or not p["url"].startswith(SITE + "/")):
             continue
@@ -214,7 +236,8 @@ def main():
         for c in cfg["categories"]:
             print(c["name"], flush=True)
             try:
-                found, total, no_age = crawl_category(client, cfg["base_url"] + c["path"], cfg)
+                found, total, no_age = crawl_category(client, cfg["base_url"] + c["path"], cfg,
+                                                        c.get("show_no_age", False))
                 before = state["categories"].get(c["name"], {}).get("count", 0)
                 if not found or len(found) < before * 0.5:
                     raise RuntimeError("товаров стало подозрительно мало: %d, было %d"
