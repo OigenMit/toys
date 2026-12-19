@@ -2,31 +2,39 @@
  "categories": {
   "Магнитные конструкторы": {
    "baseline": "2026-12-19",
-   "count": 16,
+   "count": 37,
    "last_ok": "2026-12-19",
-   "no_age": 22,
-   "total": 38
+   "no_age": 0,
+   "no_age_since": "2026-12-19",
+   "total": 37
+  },
+  "Музыкальные инструменты": {
+   "baseline": "2026-12-19",
+   "count": 107,
+   "last_ok": "2026-12-19",
+   "no_age": 11,
+   "total": 165
   },
   "Пазлы": {
    "baseline": "2026-12-19",
-   "count": 247,
+   "count": 249,
    "last_ok": "2026-12-19",
-   "no_age": 267,
-   "total": 808
+   "no_age": 262,
+   "total": 811
   },
   "Развивающие": {
    "baseline": "2026-12-19",
-   "count": 211,
+   "count": 210,
    "last_ok": "2026-12-19",
-   "no_age": 11,
-   "total": 342
+   "no_age": 13,
+   "total": 343
   },
   "Творчество": {
    "baseline": "2026-12-19",
-   "count": 229,
+   "count": 232,
    "last_ok": "2026-12-19",
    "no_age": 227,
-   "total": 611
+   "total": 615
   }
  },
  "products": {
@@ -1065,6 +1073,351 @@
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-creaie/l-8599-sea-animals-set-de-past-pentru-modelare-00-L1029353"
   },
+  "00-L1032702": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     175.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1032702_02/00-L1032702_02_medium.jpg",
+   "name": "Гитара классическая, Bontempi",
+   "old_price": 175.0,
+   "price": 175.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/202225-chitar-clasic-din-plastic-43-cm-instrument-muzical-00-L1032702"
+  },
+  "00-L1032714": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     615.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1032714_02/00-L1032714_02_medium.jpg",
+   "name": "Гитара электронная с микрофоном, розовая, Bontempi",
+   "old_price": 615.0,
+   "price": 615.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/245872-chitar-electronic-cu-microfon-roz-instrument-muzical-00-L1032714"
+  },
+  "00-L1032718": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     145.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1032718_02/00-L1032718_02_medium.jpg",
+   "name": "Музыкальный инструмент Флейта классическая, красная, Bontempi",
+   "old_price": 145.0,
+   "price": 145.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/313671-fluier-clasic-rou-instrument-muzical-00-L1032718"
+  },
+  "00-L1032721": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     225.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1032721_02/00-L1032721_02_medium.jpg",
+   "name": "Музыкальный инструмент саксофон с цветными клавишами, Bontempi",
+   "old_price": 225.0,
+   "price": 225.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/323931-saxofon-cu-taste-colorate-instrumente-muzicale-00-L1032721"
+  },
+  "00-L1032722": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     585.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1032722_02/00-L1032722_02_medium.jpg",
+   "name": "Музыкальный инструмент Аккордеон, (17 клавиш), Bontempi",
+   "old_price": 585.0,
+   "price": 585.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/331780-acordeon-17-taste-00-L1032722"
+  },
+  "00-L1032730": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     545.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1032730_02/00-L1032730_02_medium.jpg",
+   "name": "Гитара классическая деревянная, 55 см, Bontempi",
+   "old_price": 545.0,
+   "price": 545.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/215530-chitar-clasic-din-lemn-55-cm-instrument-muzical-00-L1032730"
+  },
+  "00-L1032731": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     99.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1032731_02/00-L1032731_02_medium.jpg",
+   "name": "Музыкальный инструмент Губная гармошка металл, Bontempi",
+   "old_price": 99.0,
+   "price": 99.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/301020-muzicu-metalic-instrument-muzical-00-L1032731"
+  },
+  "00-L1032735": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     295.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1032735_02/00-L1032735_02_medium.jpg",
+   "name": "Музыкальный инструмент Барабаны, Bontempi",
+   "old_price": 295.0,
+   "price": 295.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/541125-jucrie-muzical-tobe-cu-sunete-i-lumini-00-L1032735"
+  },
+  "00-L1032739": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     195.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1032739_02/00-L1032739_02_medium.jpg",
+   "name": "Музыкальный инструмент Губное пианино, (10 клавиш), Bontempi",
+   "old_price": 195.0,
+   "price": 195.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/331012-multipian-10-taste-00-L1032739"
+  },
+  "00-L1032745": {
+   "ages": [
+    "5+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     545.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1032745_02/00-L1032745_02_medium.jpg",
+   "name": "Гитара классическая деревянная, розовая, 55 см, Bontempi",
+   "old_price": 545.0,
+   "price": 545.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/225572-chitar-clasic-din-lemn-roz-55-cm-instrument-muzical-00-L1032745"
+  },
+  "00-L1032755": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     299.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1032755_02/00-L1032755_02_medium.jpg",
+   "name": "Гитара классическая пластиковая, 55 см, Bontempi",
+   "old_price": 299.0,
+   "price": 299.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/205510-chitar-clasic-din-plastic-55-cm-instrument-muzical-00-L1032755"
+  },
+  "00-L1032756": {
+   "ages": [
+    "5+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     1695.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1032756_02/00-L1032756_02_medium.jpg",
+   "name": "Ударная установка 6 предметов + стул, Bontempi",
+   "old_price": 1695.0,
+   "price": 1695.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/515218-set-6-tobe--scunel-instrument-muzical-00-L1032756"
+  },
+  "00-L1032761": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     275.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1032761_02/00-L1032761_02_medium.jpg",
+   "name": "Синтезатор электронный детский, (24 клавиши), Bontempi",
+   "old_price": 275.0,
+   "price": 275.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/122230-sintetizator-electronic-pentru-copii-24-de-taste-00-L1032761"
+  },
+  "00-L1032763": {
+   "ages": [
+    "5+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     1065.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1032763_02/00-L1032763_02_medium.jpg",
+   "name": "Гитара классическая деревянная, розовая, Bontempi",
+   "old_price": 1065.0,
+   "price": 1065.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/227571-chitar-clasic-din-lemn-roz-75-cm-instrument-muzical-00-L1032763"
+  },
+  "00-L1032764": {
+   "ages": [
+    "5+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     1065.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1032764_02/00-L1032764_02_medium.jpg",
+   "name": "Гитара классическая деревянная, 75 см, Bontempi",
+   "old_price": 1065.0,
+   "price": 1065.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/217530-00-L1032764"
+  },
   "00-L1036820": {
    "ages": [
     "2 - 5 лет"
@@ -1134,6 +1487,121 @@
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/jucarii-educative/hm1175a-00-L1036822"
   },
+  "00-L1037666": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Азбукварик",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     149.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1037666_02/00-L1037666_02_medium.jpg",
+   "name": "Песенки В.Шаинского (Микрофон пой со мной!)",
+   "old_price": 149.0,
+   "price": 149.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/pesenki-vshainskogo-mikrofon-poy-so-mnoy-00-L1037666"
+  },
+  "00-L1037689": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Азбукварик",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     119.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1037689_02/00-L1037689_02_medium.jpg",
+   "name": "Микрофончик с огоньками: Песенки-чудесенки, Розовый",
+   "old_price": 119.0,
+   "price": 119.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/pesenki-chudesenki-mikrofonchik-s-ogonkami-rozovyy-00-L1037689"
+  },
+  "00-L1037693": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Азбукварик",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     169.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1037693_02/00-L1037693_02_medium.jpg",
+   "name": "Русское диско (Микрофон пой со мной!)",
+   "old_price": 169.0,
+   "price": 169.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/russkoe-disko-mikrofon-poy-so-mnoy-00-L1037693"
+  },
+  "00-L1037694": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Азбукварик",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     149.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1037694_02/00-L1037694_02_medium.jpg",
+   "name": "Танцевальные хиты (Микрофон пой со мной!)",
+   "old_price": 149.0,
+   "price": 149.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/tantsevalnye-hity-mikrofon-poy-so-mnoy-00-L1037694"
+  },
+  "00-L1037698": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Азбукварик",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     129.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1037698_02/00-L1037698_02_medium.jpg",
+   "name": "Микрофончик с огоньками: Веселые песенки. Красный",
+   "old_price": 129.0,
+   "price": 129.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/veselye-pesenki-mikrofonchik-s-ogonkami-krasnyy-00-L1037698"
+  },
   "00-L1038169": {
    "ages": [
     "2 - 5 лет"
@@ -1156,6 +1624,52 @@
     "Пазлы": "2026-12-19"
    },
    "url": "https://jucarenia.md/ru/catalog/puzzle-uri-i-jocuri-de-societate/puzzle-uri/23688-00-L1038169"
+  },
+  "00-L1040082": {
+   "ages": [
+    "5+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     1295.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1040082_01/00-L1040082_01_medium.jpg",
+   "name": "Набор караоке со световыми эффектами диско, Bontempi",
+   "old_price": 1295.0,
+   "price": 1295.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/486100-00-L1040082"
+  },
+  "00-L1040085": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     2295.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1040085_01/00-L1040085_01_medium.jpg",
+   "name": "Электронный синтезатор, (61 клавиш), Bontempi",
+   "old_price": 2295.0,
+   "price": 2295.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/166118-00-L1040085"
   },
   "00-L1040096": {
    "ages": [
@@ -1387,6 +1901,48 @@
    },
    "url": "https://jucarenia.md/ru/catalog/puzzle-uri-i-jocuri-de-societate/puzzle-uri/26416-printesele-disney-60-maxi-elemente-00-L1046738"
   },
+  "00-L1047998": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Magformers",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     825.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1047998_02/00-L1047998_02_medium.jpg",
+   "name": "Магнитный конструктор Magformers \"Полиция и спасатели\"",
+   "old_price": 825.0,
+   "price": 825.0,
+   "sale_until": "",
+   "seen": {
+    "Магнитные конструкторы": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-constructie/seturi-magnetice/717001-mgf-constructor-magnetic-magformers-politia-si-salvatorii-cod-46154-00-L1047998"
+  },
+  "00-L1048011": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Magformers",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     229.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1048011_02/00-L1048011_02_medium.jpg",
+   "name": "Магнитный конструктор Magformers \"Треугольники\" 8 деталей",
+   "old_price": 229.0,
+   "price": 229.0,
+   "sale_until": "",
+   "seen": {
+    "Магнитные конструкторы": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-constructie/seturi-magnetice/701002-mgf-constructor-magnetic-magformers-triunghi-8-elem-cod-46160-00-L1048011"
+  },
   "00-L1048120": {
    "ages": [
     "3+"
@@ -1524,6 +2080,52 @@
     "Пазлы": "2026-12-19"
    },
    "url": "https://jucarenia.md/ru/catalog/puzzle-uri-i-jocuri-de-societate/puzzle-uri/34850-00-L1062435"
+  },
+  "00-L1064977": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     195.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1064977_01/00-L1064977_01_medium.jpg",
+   "name": "Музыкальный инструмент Флейта электронная I Girl, розовая, Bontempi",
+   "old_price": 195.0,
+   "price": 195.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/364071-00-L1064977"
+  },
+  "00-L1064982": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     315.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1064982_01/00-L1064982_01_medium.jpg",
+   "name": "Гитара электронная рок, Bontempi",
+   "old_price": 315.0,
+   "price": 315.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/241110-00-L1064982"
   },
   "00-L1067145": {
    "ages": [
@@ -2008,6 +2610,29 @@
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-creaie/e2542-00-L1088137"
   },
+  "00-L1088922": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     575.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1088922_02/00-L1088922_02_medium.jpg",
+   "name": "Электронный музыкальный коврик 130x48",
+   "old_price": 575.0,
+   "price": 575.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/541632-bt-covoras-muzical-electronic-130x48-cod-48575-00-L1088922"
+  },
   "00-L1090145": {
    "ages": [
     "2 - 5 лет"
@@ -2077,6 +2702,132 @@
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/jucarii-educative/18615-00-L1092825"
   },
+  "00-L1100599": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Geomag",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     1677.5
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1100599_02/00-L1100599_02_medium.jpg",
+   "name": "Магнитный конструктор Pro-L Masterbox",
+   "old_price": 3355.0,
+   "price": 1677.5,
+   "sale_until": "",
+   "seen": {
+    "Магнитные конструкторы": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-constructie/seturi-magnetice/pf60019400-gm-set-constructie-magnetic-pro-l-masterbox-388-piese-cod-49755-00-L1100599"
+  },
+  "00-L1100600": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Geomag",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     627.5
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1100600_02/00-L1100600_02_medium.jpg",
+   "name": "Магнитный конструктор Panels Pro-L",
+   "old_price": 1255.0,
+   "price": 627.5,
+   "sale_until": "",
+   "seen": {
+    "Магнитные конструкторы": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-constructie/seturi-magnetice/pf54002400-gm-set-constructie-magnetic-panels-pro-l-20-piese-cod-49754-00-L1100600"
+  },
+  "00-L1100604": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Geomag",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     44.97
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1100604_02/00-L1100604_02_medium.jpg",
+   "name": "Магнитный конструктор E-Motion",
+   "old_price": 89.95,
+   "price": 44.97,
+   "sale_until": "",
+   "seen": {
+    "Магнитные конструкторы": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-constructie/seturi-magnetice/pf52202800-gm-set-constructie-magnetic-e-motion-9-piese-cod-49740-00-L1100604"
+  },
+  "00-L1100617": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Geomag",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     82.5
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1100617_02/00-L1100617_02_medium.jpg",
+   "name": "Магнитный конструктор Supercolor",
+   "old_price": 165.0,
+   "price": 82.5,
+   "sale_until": "",
+   "seen": {
+    "Магнитные конструкторы": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-constructie/seturi-magnetice/pf52637600-gm-set-construcie-magnetic-supercolor-15-piese-cod-49728-00-L1100617"
+  },
+  "00-L1100624": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Geomag",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     99.5
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1100624_02/00-L1100624_02_medium.jpg",
+   "name": "Магнитный конструктор Pro-L карманный набор",
+   "old_price": 199.0,
+   "price": 99.5,
+   "sale_until": "",
+   "seen": {
+    "Магнитные конструкторы": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-constructie/seturi-magnetice/pf54004100-00-L1100624"
+  },
+  "00-L1100629": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Geomag",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     327.5
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1100629_02/00-L1100629_02_medium.jpg",
+   "name": "Магнитный конструктор Mechanics Gravity Изгибы и повороты",
+   "old_price": 655.0,
+   "price": 327.5,
+   "sale_until": "",
+   "seen": {
+    "Магнитные конструкторы": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-constructie/seturi-magnetice/pf53076300-gm-set-constructie-magnetic-mechanics-gravity-curbe-si-coturi-130-piese-cod-49743-00-L1100629"
+  },
   "00-L1101560": {
    "ages": [
     "3+"
@@ -2122,6 +2873,75 @@
     "Творчество": "2026-12-19"
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-creaie/f3639-00-L1102647"
+  },
+  "00-L1107517": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     435.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1107517_02/00-L1107517_02_medium.jpg",
+   "name": "Классическая скрипка",
+   "old_price": 435.0,
+   "price": 435.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/291100-bt-vioara-clasica-cod-54214-00-L1107517"
+  },
+  "00-L1107518": {
+   "ages": [
+    "5+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     345.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1107518_02/00-L1107518_02_medium.jpg",
+   "name": "Электронная скрипка",
+   "old_price": 345.0,
+   "price": 345.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/290500-bt-vioara-electronica-cod-54213-00-L1107518"
+  },
+  "00-L1107521": {
+   "ages": [
+    "5+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     635.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1107521_02/00-L1107521_02_medium.jpg",
+   "name": "Электронный синтезатор 37 клавиш",
+   "old_price": 635.0,
+   "price": 635.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/153780-bt-sintezator-digital-37-taste-cod-54210-00-L1107521"
   },
   "00-L1109664": {
    "ages": [
@@ -2421,6 +3241,48 @@
     "Творчество": "2026-12-19"
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-creaie/l8450-lt-set-pentru-modelare-6-colors-6115-gr-cod-50206-00-L1112978"
+  },
+  "00-L1124679": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Geomag",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     207.5
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1124679_02/00-L1124679_02_medium.jpg",
+   "name": "Магнитный конструктор Mechanics Challenge ГОЛ!",
+   "old_price": 415.0,
+   "price": 207.5,
+   "sale_until": "",
+   "seen": {
+    "Магнитные конструкторы": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-constructie/seturi-magnetice/pf53077800-gm-constructor-magnetic-mechanics-challenge-re-goal-96-buc-cod-50452-00-L1124679"
+  },
+  "00-L1124682": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Geomag",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     292.5
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1124682_02/00-L1124682_02_medium.jpg",
+   "name": "Магнитный конструктор Supercolor",
+   "old_price": 585.0,
+   "price": 292.5,
+   "sale_until": "",
+   "seen": {
+    "Магнитные конструкторы": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-constructie/seturi-magnetice/pf52637800-gm-constructor-magnetic-supercolor-52-buc-cod-50449-00-L1124682"
   },
   "00-L1124955": {
    "ages": [
@@ -2790,6 +3652,29 @@
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/jucarii-educative/8008ml-bo-tabla-magnetica-pentru-desen-27x22-cm-cod-50890-00-L1135267"
   },
+  "00-L1135321": {
+   "ages": [
+    "4+"
+   ],
+   "baseline": true,
+   "brand": "Halilit",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     55.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1135321_02/00-L1135321_02_medium.jpg",
+   "name": "Детский шейкер \"Радуга\" в ассортементе",
+   "old_price": 55.0,
+   "price": 55.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/mp10216-00-L1135321"
+  },
   "00-L1136605": {
    "ages": [
     "3+"
@@ -2835,6 +3720,52 @@
     "Развивающие": "2026-12-19"
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/jucarii-educative/2226-a2-jucarie-albina-cu-lumina-cod-552007-00-L1137606"
+  },
+  "00-L1137730": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Huanger",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     129.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1137730_02/00-L1137730_02_medium.jpg",
+   "name": "Пианино \"Vocal Piano\", 5 клавиш, желтый, код 552151",
+   "old_price": 129.0,
+   "price": 129.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/he8011-pian-vocal-piano-5-clape-galben-cod-552151-00-L1137730"
+  },
+  "00-L1137731": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Huanger",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     129.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1137731_02/00-L1137731_02_medium.jpg",
+   "name": "Пианино \"Vocal Piano\", 5 клавиш, красный, код 552003",
+   "old_price": 129.0,
+   "price": 129.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/he8011-pian-vocal-piano-5-clape-rosu-cod-552003-00-L1137731"
   },
   "00-L1139730": {
    "ages": [
@@ -3204,6 +4135,29 @@
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/jucarii-educative/5532-gl-vitamina-g-jucarie-educativa-broasca-testoasa-cod-53632-00-L1141887"
   },
+  "00-L1142663": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Huanger",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     199.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1142663_02/00-L1142663_02_medium.jpg",
+   "name": "Ксилофон-сортер \"Автобус\", бирюзовый, код 572148",
+   "old_price": 199.0,
+   "price": 199.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/he8019-xilofon-sorter-autobuz-turrcoaz-cod-572148-00-L1142663"
+  },
   "00-L1143139": {
    "ages": [
     "5+"
@@ -3341,6 +4295,27 @@
     "Развивающие": "2026-12-19"
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/jucarii-educative/2101-qc-mozaic-quercetti-mandala-cod-53968-00-L1145673"
+  },
+  "00-L1145707": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Geomag",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     207.5
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1145707_02/00-L1145707_02_medium.jpg",
+   "name": "Магнитный конструктор RE 3 Фигуры Животных 9 деталей",
+   "old_price": 415.0,
+   "price": 207.5,
+   "sale_until": "",
+   "seen": {
+    "Магнитные конструкторы": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-constructie/seturi-magnetice/208-gm-set-constructie-magnetic-re-3-figuri-animale-9-piese-cod-53978-00-L1145707"
   },
   "00-L1145884": {
    "ages": [
@@ -3594,6 +4569,96 @@
     "Пазлы": "2026-12-19"
    },
    "url": "https://jucarenia.md/ru/catalog/puzzle-uri-i-jocuri-de-societate/puzzle-uri/42009-tf-puzzle-15-giant--amazing-team--viacom-paw-patro-cod-57526-00-L1150651"
+  },
+  "00-L1151290": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     295.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1151290_02/00-L1151290_02_medium.jpg",
+   "name": "Барабан",
+   "old_price": 295.0,
+   "price": 295.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/502842-bt-toba-cod-57552-00-L1151290"
+  },
+  "00-L1151292": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     1295.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1151292_02/00-L1151292_02_medium.jpg",
+   "name": "Гитара электронная, с 2 микрофонами",
+   "old_price": 1295.0,
+   "price": 1295.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/602410-bt-chitara-electronica-cu-2-microfoane-cod-57550-00-L1151292"
+  },
+  "00-L1151295": {
+   "ages": [
+    "5+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     645.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1151295_02/00-L1151295_02_medium.jpg",
+   "name": "Электронный синтезатор 37 клавиш",
+   "old_price": 645.0,
+   "price": 645.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/243720-bt-sintezator-digital-37-taste-keytar-cod-57547-00-L1151295"
+  },
+  "00-L1151937": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Magformers",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     995.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1151937_02/00-L1151937_02_medium.jpg",
+   "name": "Магнитный конструктор Magformers Challenger 30 деталей",
+   "old_price": 995.0,
+   "price": 995.0,
+   "sale_until": "",
+   "seen": {
+    "Магнитные конструкторы": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-constructie/seturi-magnetice/715020-mgf-constructor-magnetic-magformers-challenger-30-piese-cod-57658-00-L1151937"
   },
   "00-L1152027": {
    "ages": [
@@ -4055,6 +5120,29 @@
    },
    "url": "https://jucarenia.md/ru/catalog/promo/reduceri-de-craciun-battat/bx2056z-btt-setul-pescarului-cod-57794-00-L1152307"
   },
+  "00-L1152309": {
+   "ages": [
+    "4+"
+   ],
+   "baseline": true,
+   "brand": "Battat",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     699.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1152309_02/00-L1152309_02_medium.jpg",
+   "name": "Игрушка музыкальная Гитара",
+   "old_price": 699.0,
+   "price": 699.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/bx1166x-btt-jucarie-cu-chitara-muzicala-cod-57785-00-L1152309"
+  },
   "00-L1152331": {
    "ages": [
     "3+"
@@ -4100,6 +5188,29 @@
     "Развивающие": "2026-12-19"
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/jucarii-educative/bx1553z-btt-prinderea-mingii-cu-velcro-rechin-cod-57788-00-L1152333"
+  },
+  "00-L1152344": {
+   "ages": [
+    "4+"
+   ],
+   "baseline": true,
+   "brand": "Battat",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     696.5
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1152344_02/00-L1152344_02_medium.jpg",
+   "name": "Музыкальный Чемоданчик для Катания Котенок",
+   "old_price": 995.0,
+   "price": 696.5,
+   "sale_until": "2027-01-14",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/bx2299-btt-valiza-muzicala-pisica-cod-57757-00-L1152344"
   },
   "00-L1152347": {
    "ages": [
@@ -4192,6 +5303,27 @@
     "Развивающие": "2026-12-19"
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/jucarii-educative/xy618-1-jucarie-cu-apa-turism-spatial-cod-632082-00-L1152867"
+  },
+  "00-L1152885": {
+   "ages": [],
+   "baseline": true,
+   "brand": "New World",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     425.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1152885_02/00-L1152885_02_medium.jpg",
+   "name": "Магнитный конструктор \"Glow Set\" 26 элементов",
+   "old_price": 425.0,
+   "price": 425.0,
+   "sale_until": "",
+   "seen": {
+    "Магнитные конструкторы": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-constructie/seturi-magnetice/jh6896-constructor-magnetic-glow-set-26-el-cod-632079-00-L1152885"
   },
   "00-L1153564": {
    "ages": [
@@ -4377,6 +5509,29 @@
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/jucarii-educative/1052-qc-joc-dazvoltare-memo-albinuta-quercetti-cod-58219-00-L1154164"
   },
+  "00-L1154249": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "SKIP HOP",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     265.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1154249_02/00-L1154249_02_medium.jpg",
+   "name": "Skip Hop Микрофон Лама",
+   "old_price": 265.0,
+   "price": 265.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/9h946110-sh-skip-hop-microfon-lama-cod-58346-00-L1154249"
+  },
   "00-L1155101": {
    "ages": [
     "2 - 5 лет"
@@ -4514,6 +5669,29 @@
     "Творчество": "2026-12-19"
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-creaie/lt163-tk-set-pu-scratching-imbracaminte-00-L1158602"
+  },
+  "00-L1158814": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "New World",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     195.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1158814_02/00-L1158814_02_medium.jpg",
+   "name": "Mикрофон с подставкой и кабелем для подключения мобильного телефона",
+   "old_price": 195.0,
+   "price": 195.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/5601a-microfon-cu-suport-si-cablu-conexiune-telefon-cod-662024-00-L1158814"
   },
   "00-L1159089": {
    "ages": [
@@ -5205,6 +6383,167 @@
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/jucarii-educative/576-qc-set-de-creatie-zoo-quercetti-cod-60491-00-L1171768"
   },
+  "00-L1171856": {
+   "ages": [
+    "5+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     795.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1171856_02/00-L1171856_02_medium.jpg",
+   "name": "Набор караоке с микрофоном, светом и дисплеем",
+   "old_price": 795.0,
+   "price": 795.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/491030-bt-set-karaoke-cu-microfon-lumina-si-display-cod-60497-00-L1171856"
+  },
+  "00-L1171857": {
+   "ages": [
+    "5+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     595.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1171857_02/00-L1171857_02_medium.jpg",
+   "name": "Синтезатор 25 клавиш",
+   "old_price": 595.0,
+   "price": 595.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/152500-bt-sintezator-25-silabe-cod-60499-00-L1171857"
+  },
+  "00-L1171859": {
+   "ages": [
+    "5+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     675.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1171859_02/00-L1171859_02_medium.jpg",
+   "name": "Микрофон-караоке",
+   "old_price": 675.0,
+   "price": 675.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/485010-bt-microfon-karaoke-cod-60498-00-L1171859"
+  },
+  "00-L1171860": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     185.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1171860_02/00-L1171860_02_medium.jpg",
+   "name": "Мандолина в ассортименте",
+   "old_price": 185.0,
+   "price": 185.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/205310-bt-mandolina-in-sort-cod-60501-00-L1171860"
+  },
+  "00-L1171861": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     795.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1171861_02/00-L1171861_02_medium.jpg",
+   "name": "Ударная установка 4 предмета и стул",
+   "old_price": 795.0,
+   "price": 795.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/514504-bt-set-tobe--scaunel-kod-60503-00-L1171861"
+  },
+  "00-L1171863": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     155.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1171863_02/00-L1171863_02_medium.jpg",
+   "name": "Металлическая губная гармошка",
+   "old_price": 155.0,
+   "price": 155.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/302420-bt-muzicuta-metal-kod-60502-00-L1171863"
+  },
+  "00-L1171864": {
+   "ages": [
+    "5+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     595.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1171864_02/00-L1171864_02_medium.jpg",
+   "name": "Набор караоке с микрофоном и светом",
+   "old_price": 595.0,
+   "price": 595.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/491020-bt-set-karaoke-cu-microfon-si-lumina-cod-60496-00-L1171864"
+  },
   "00-L1172343": {
    "ages": [
     "2 - 5 лет"
@@ -5366,6 +6705,48 @@
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-creaie/lt029-tk-set-origami-lumea-animalelor-30-modele-cod-60676-00-L1173697"
   },
+  "00-L1173838": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Magformers",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     545.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1173838_02/00-L1173838_02_medium.jpg",
+   "name": "Магнитный конструктор XL Neon",
+   "old_price": 545.0,
+   "price": 545.0,
+   "sale_until": "",
+   "seen": {
+    "Магнитные конструкторы": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-constructie/seturi-magnetice/706005-mgf-constructor-magnetic-xl-neon-00-L1173838"
+  },
+  "00-L1173839": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Magformers",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     465.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1173839_02/00-L1173839_02_medium.jpg",
+   "name": "Магнитный конструктор Inspire",
+   "old_price": 465.0,
+   "price": 465.0,
+   "sale_until": "",
+   "seen": {
+    "Магнитные конструкторы": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-constructie/seturi-magnetice/704001-mgf-constructor-magnetic-inspire-00-L1173839"
+  },
   "00-L1174436": {
    "ages": [
     "5+"
@@ -5458,6 +6839,249 @@
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-creaie/106271-lsc-agenda-mea-secreta-gabbys-dollhouse-cod-60755-00-L1174619"
   },
+  "00-L1174643": {
+   "ages": [
+    "5+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     949.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1174643_02/00-L1174643_02_medium.jpg",
+   "name": "Набор караоке с микрофоном, светом и дисплеем",
+   "old_price": 949.0,
+   "price": 949.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/491040-bt-set-karaoke-cu-microfon-lumina-si-displey-cod-60768-00-L1174643"
+  },
+  "00-L1174644": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     315.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1174644_02/00-L1174644_02_medium.jpg",
+   "name": "Электронный синтезатор 24 клавиши Dino розовый",
+   "old_price": 315.0,
+   "price": 315.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/122472-bt-sintezator-24-silabe-dino-roz-cod-60771-00-L1174644"
+  },
+  "00-L1174645": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     519.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1174645_02/00-L1174645_02_medium.jpg",
+   "name": "Микрофон для караоке с функцией TWS",
+   "old_price": 519.0,
+   "price": 519.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/485110-bt-microfon-pentru-karaoke-cu-functie-tws-cod-60767-00-L1174645"
+  },
+  "00-L1174646": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     315.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1174646_02/00-L1174646_02_medium.jpg",
+   "name": "Электронный синтезатор 24 клавиши Dino голубой",
+   "old_price": 315.0,
+   "price": 315.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/122430-bt-sintezator-24-silabe-dino-albastru-cod-60770-00-L1174646"
+  },
+  "00-L1174647": {
+   "ages": [
+    "5+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     995.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1174647_02/00-L1174647_02_medium.jpg",
+   "name": "Электронный синтезатор 37 клавиш +сумка",
+   "old_price": 995.0,
+   "price": 995.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/153787-bt-sintezator-37-silabe--geanta-cod-60769-00-L1174647"
+  },
+  "00-L1174648": {
+   "ages": [
+    "5+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     385.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1174648_02/00-L1174648_02_medium.jpg",
+   "name": "Набор караоке с микрофоном и светом",
+   "old_price": 385.0,
+   "price": 385.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/491010-bt-set-karaoke-cu-microfon-si-lumina-cod-60763-00-L1174648"
+  },
+  "00-L1176005": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Magformers",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     695.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1176005_02/00-L1176005_02_medium.jpg",
+   "name": "Магнитный конструктор Magformers Авиаприключение 28 деталей",
+   "old_price": 695.0,
+   "price": 695.0,
+   "sale_until": "",
+   "seen": {
+    "Магнитные конструкторы": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-constructie/seturi-magnetice/703015-mgf-constructor-magnetic-magformers-aventuri-avia-28-piese-cod-60831-00-L1176005"
+  },
+  "00-L1176006": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Connetix",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     1795.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1176006_02/00-L1176006_02_medium.jpg",
+   "name": "Магнитный конструктор Rainbow transport 50 деталей",
+   "old_price": 1795.0,
+   "price": 1795.0,
+   "sale_until": "",
+   "seen": {
+    "Магнитные конструкторы": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/promo/reduceri-de-craciun/r00050tr-connetix-constructor-magnetic-rainbow-transport-50-detalii-00-L1176006"
+  },
+  "00-L1176039": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Connetix",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     1295.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1176039_02/00-L1176039_02_medium.jpg",
+   "name": "Магнитный конструктор Pastel Geometry 40 деталей",
+   "old_price": 1295.0,
+   "price": 1295.0,
+   "sale_until": "",
+   "seen": {
+    "Магнитные конструкторы": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-constructie/seturi-magnetice/p00040ge-connetix-constructor-magnetic-pastel-geometry-40-detalii-00-L1176039"
+  },
+  "00-L1176061": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Magformers",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     885.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1176061_02/00-L1176061_02_medium.jpg",
+   "name": "Магнитный конструктор Magformers Базовый 26 деталей",
+   "old_price": 885.0,
+   "price": 885.0,
+   "sale_until": "",
+   "seen": {
+    "Магнитные конструкторы": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-constructie/seturi-magnetice/715014-mgf-constructor-magnetic-magformers-basic-26-piese-cod-60830-00-L1176061"
+  },
+  "00-L1176066": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Magformers",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     795.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1176066_02/00-L1176066_02_medium.jpg",
+   "name": "Магнитный конструктор Magformers Пастельный 30 деталей",
+   "old_price": 795.0,
+   "price": 795.0,
+   "sale_until": "",
+   "seen": {
+    "Магнитные конструкторы": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-constructie/seturi-magnetice/702013-mgf-constructor-magnetic-magformers-pastelnyy-30-piese-cod-60832-00-L1176066"
+  },
   "00-L1176076": {
    "ages": [
     "3+"
@@ -5503,6 +7127,27 @@
     "Творчество": "2026-12-19"
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/brand-uri-populare/play-doh/g0028-hb-set-play-doh-inghetata-curcubeu-00-L1176088"
+  },
+  "00-L1176119": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Connetix",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     795.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1176119_02/00-L1176119_02_medium.jpg",
+   "name": "Магнитный конструктор Rainbow Mini 24 детали",
+   "old_price": 795.0,
+   "price": 795.0,
+   "sale_until": "",
+   "seen": {
+    "Магнитные конструкторы": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-constructie/seturi-magnetice/r00024mi-connetix-constructor-magnetic-rainbow-mini-24-detalii-00-L1176119"
   },
   "00-L1176271": {
    "ages": [
@@ -5734,6 +7379,29 @@
    },
    "url": "https://jucarenia.md/ru/catalog/puzzle-uri-i-jocuri-de-societate/puzzle-uri/26593-cl-puzzle-60-batwheels-26593-00-L1176485"
   },
+  "00-L1176486": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": false,
+   "brand": "Clementoni",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     69.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1176486_02/00-L1176486_02_medium.jpg",
+   "name": "Пазл \"60\" Avengers",
+   "old_price": 69.0,
+   "price": 69.0,
+   "sale_until": "",
+   "seen": {
+    "Пазлы": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/puzzle-uri-i-jocuri-de-societate/puzzle-uri/26193-cl-puzzle-60-avengers--26193-00-L1176486"
+  },
   "00-L1176487": {
    "ages": [
     "2-5"
@@ -5826,6 +7494,52 @@
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-creaie/5119-00-L1181048"
   },
+  "00-L1181442": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     1195.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1181442_02/00-L1181442_02_medium.jpg",
+   "name": "Портативная беспроводная колонка с микрофоном",
+   "old_price": 1195.0,
+   "price": 1195.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/491050-bt-difuzor-portabil-wireless-cu-microfon-sod-61392-00-L1181442"
+  },
+  "00-L1181443": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     425.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1181443_02/00-L1181443_02_medium.jpg",
+   "name": "Беспроводная колонка со световыми эффектами и USB",
+   "old_price": 425.0,
+   "price": 425.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/485800-bt-difuzor-wireless-cu-efecte-de-lumina-si-usb-cod-61391-00-L1181443"
+  },
   "00-L1181487": {
    "ages": [
     "2 - 5 лет"
@@ -5848,6 +7562,29 @@
     "Развивающие": "2026-12-19"
    },
    "url": "https://jucarenia.md/ru/catalog/promo/reduceri-de-craciun/jct13-mattel-jucarie-educativa-fisher-price-aligator-00-L1181487"
+  },
+  "00-L1181709": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "New World",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     495.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1181709_02/00-L1181709_02_medium.jpg",
+   "name": "Игрушка барабан, синяя",
+   "old_price": 495.0,
+   "price": 495.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/yl-08p-jucarie-tobaalbastrucod-822037-00-L1181709"
   },
   "00-L1181758": {
    "ages": [
@@ -6654,6 +8391,29 @@
    },
    "url": "https://jucarenia.md/ru/catalog/puzzle-uri-i-jocuri-de-societate/puzzle-uri/20277-tf-puzzle-50-wooden-contour-puzzle---adventures-with-paw-patrol--paw-patrol-cod-00-L1185147"
   },
+  "00-L1185148": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": false,
+   "brand": "Trefl",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     65.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1185148_02/00-L1185148_02_medium.jpg",
+   "name": "Пазлы \"60\" Экскаватор погрузчик трактор",
+   "old_price": 65.0,
+   "price": 65.0,
+   "sale_until": "",
+   "seen": {
+    "Пазлы": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/puzzle-uri-i-jocuri-de-societate/puzzle-uri/17406-tf-puzzle-60-excavator-incarcator-tractor-cod-00-L1185148"
+  },
   "00-L1185149": {
    "ages": [
     "2 - 5 лет"
@@ -6906,6 +8666,29 @@
     "Магнитные конструкторы": "2026-12-19"
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-constructie/seturi-magnetice/ck111-2-set-de-constructii-masini-magnetice-4-buc-cod-852005-00-L1186451"
+  },
+  "00-L1186627": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "Battat",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     425.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1186627_02/00-L1186627_02_medium.jpg",
+   "name": "Игрушка Гитара",
+   "old_price": 425.0,
+   "price": 425.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/bt1831g-btt-jucarie-chitara-cod--61704-00-L1186627"
   },
   "00-L1186631": {
    "ages": [
@@ -7160,6 +8943,282 @@
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-constructie/seturi-magnetice/ck111-3-set-de-constructii-cu-magnetpropeller-roz-cod-851036-00-L1187200"
   },
+  "00-L1187385": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     225.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1187385_02/00-L1187385_02_medium.jpg",
+   "name": "Мини колонка Розовая",
+   "old_price": 225.0,
+   "price": 225.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/490110-bt-mini-kolonka-rozovaya-kod-00-L1187385"
+  },
+  "00-L1187386": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     225.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1187386_02/00-L1187386_02_medium.jpg",
+   "name": "Мини колонка Золотая",
+   "old_price": 225.0,
+   "price": 225.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/490110-bt-mini-kolonka-zolotaya-kod-00-L1187386"
+  },
+  "00-L1187387": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     265.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1187387_02/00-L1187387_02_medium.jpg",
+   "name": "Мини колонка Лев",
+   "old_price": 265.0,
+   "price": 265.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/490100-bt-mini-kolonka-lev-kod-00-L1187387"
+  },
+  "00-L1187388": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     275.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1187388_02/00-L1187388_02_medium.jpg",
+   "name": "Набор караоке с микрофоном, светом и подставкой под телефон",
+   "old_price": 275.0,
+   "price": 275.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/491000-bt-nabor-karaoke-s-mikrofonom-svetom-i-podstavkoy-pod-telefon-kod-00-L1187388"
+  },
+  "00-L1187389": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     355.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1187389_02/00-L1187389_02_medium.jpg",
+   "name": "Барабан красный",
+   "old_price": 355.0,
+   "price": 355.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/503030-bt-baraban-krasnyy-kod-00-L1187389"
+  },
+  "00-L1187390": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     1995.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1187390_02/00-L1187390_02_medium.jpg",
+   "name": "Набор караоке с микрофоном и светом передвижной",
+   "old_price": 1995.0,
+   "price": 1995.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/491080-bt-nabor-karaoke-s-mikrofonom-i-svetom-peredvizhnoy-kod-00-L1187390"
+  },
+  "00-L1187391": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     265.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1187391_02/00-L1187391_02_medium.jpg",
+   "name": "Мини колонка Единорог",
+   "old_price": 265.0,
+   "price": 265.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/490100-bt-mini-kolonka-edinorog-kod-00-L1187391"
+  },
+  "00-L1187392": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     265.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1187392_02/00-L1187392_02_medium.jpg",
+   "name": "Мини колонка Дракон",
+   "old_price": 265.0,
+   "price": 265.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/490100-bt-mini-kolonka-drakon-kod-00-L1187392"
+  },
+  "00-L1187393": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     225.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1187393_02/00-L1187393_02_medium.jpg",
+   "name": "Мини колонка Голубая",
+   "old_price": 225.0,
+   "price": 225.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/490110-bt-mini-kolonka-golubaya-kod-00-L1187393"
+  },
+  "00-L1187396": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     265.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1187396_02/00-L1187396_02_medium.jpg",
+   "name": "Мини колонка Корова",
+   "old_price": 265.0,
+   "price": 265.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/490100-bt-mini-kolonka-korova-kod-00-L1187396"
+  },
+  "00-L1187397": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     225.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1187397_02/00-L1187397_02_medium.jpg",
+   "name": "Мини колонка Черная",
+   "old_price": 225.0,
+   "price": 225.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/490110-bt-mini-kolonka-chernaya-kod-00-L1187397"
+  },
+  "00-L1187398": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     695.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1187398_02/00-L1187398_02_medium.jpg",
+   "name": "Барабаны электронные",
+   "old_price": 695.0,
+   "price": 695.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/180510-bt-barabany-elektronnye-kod-00-L1187398"
+  },
   "00-L1187420": {
    "ages": [
     "2 - 5 лет"
@@ -7413,6 +9472,98 @@
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-creaie/ts248265-av-set-cristale-autoadezive-p-u-fata-printesa-fluture-cu-sabloane-si-culori-00-L1188456"
   },
+  "00-L1191665": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "New World",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     115.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1191665_02/00-L1191665_02_medium.jpg",
+   "name": "Труба со светом и звуком",
+   "old_price": 115.0,
+   "price": 115.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/by243-trompeta-roz-cu-lumina-si-sunet-cod-902034-00-L1191665"
+  },
+  "00-L1191717": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "New World",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     495.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1191717_02/00-L1191717_02_medium.jpg",
+   "name": "Электронное пианино с микрофоном, цвет синий",
+   "old_price": 495.0,
+   "price": 495.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/mtk005b-pian-electronic-cu-microfon-cul-albastra-cod-902041-00-L1191717"
+  },
+  "00-L1191725": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "New World",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     115.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1191725_02/00-L1191725_02_medium.jpg",
+   "name": "Гитара розовая со светом и звуком",
+   "old_price": 115.0,
+   "price": 115.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/by241-chitara-roz-cu-lumina-si-sunet-cod-902033-00-L1191725"
+  },
+  "00-L1191746": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "New World",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     115.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1191746_02/00-L1191746_02_medium.jpg",
+   "name": "Саксофон со светом и звуком",
+   "old_price": 115.0,
+   "price": 115.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/by245-saxofon-cu-lumina-si-sunet-cod-902035-00-L1191746"
+  },
   "00-L1191784": {
    "ages": [
     "2 - 5 лет"
@@ -7527,6 +9678,29 @@
     "Развивающие": "2026-12-19"
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/jucarii-educative/028-31-set-de-perne-multifunctionale-elefant-cod-910006-00-L1192125"
+  },
+  "00-L1192143": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "New World",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     185.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1192143_02/00-L1192143_02_medium.jpg",
+   "name": "Ксилофон с 8 клавишами Утка",
+   "old_price": 185.0,
+   "price": 185.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/s210-19-xilofon-cu-8-clape-rata-cod-910050-00-L1192143"
   },
   "00-L1192167": {
    "ages": [
@@ -8447,6 +10621,121 @@
     "Творчество": "2026-12-19"
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-creaie/gh-133-00-L1195297"
+  },
+  "00-L1195448": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     125.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1195448_02/00-L1195448_02_medium.jpg",
+   "name": "Губная гармошка Bontempi металлическая в кейсе",
+   "old_price": 125.0,
+   "price": 125.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/301021-bontempi-muzicuta-metalica-intr-o-husa-00-L1195448"
+  },
+  "00-L1195449": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     215.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1195449_02/00-L1195449_02_medium.jpg",
+   "name": "Мини колонка Bontempi Christmas",
+   "old_price": 215.0,
+   "price": 215.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/490100n-bontempi-mini-difuzor-craciun-00-L1195449"
+  },
+  "00-L1195570": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     125.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1195570_02/00-L1195570_02_medium.jpg",
+   "name": "Музыкальная игрушка Bontempi гибкая на брелоке Синтезатор",
+   "old_price": 125.0,
+   "price": 125.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/605420-bontempi-jucarie-muzicala-flexibila-pe-breloc-sintezator-00-L1195570"
+  },
+  "00-L1195571": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     125.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1195571_02/00-L1195571_02_medium.jpg",
+   "name": "Музыкальная игрушка Bontempi гибкая на брелоке Гитара",
+   "old_price": 125.0,
+   "price": 125.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/605420-bontempi-jucarie-muzicala-flexibila-pe-breloc-chitara-00-L1195571"
+  },
+  "00-L1195573": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     125.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1195573_02/00-L1195573_02_medium.jpg",
+   "name": "Музыкальная игрушка Bontempi гибкая на брелоке Барабаны",
+   "old_price": 125.0,
+   "price": 125.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/605420-bontempi-jucarie-muzicala-flexibila-pe-breloc-tobe-00-L1195573"
   },
   "00-L1195782": {
    "ages": [
@@ -10748,6 +13037,29 @@
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/jucarii-educative/5192di-00-L1198075"
   },
+  "00-L1200108": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "Battat",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     460.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1200108_02/00-L1200108_02_medium.jpg",
+   "name": "Микрофон Battat со светом и звуком",
+   "old_price": 575.0,
+   "price": 460.0,
+   "sale_until": "2027-01-14",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/promo/reduceri-de-craciun-battat/bt4523z-battat-microfon-cu-lumina-si-sunet-cod-2004d-battat-lumina-sunet-karaoke-3-00-L1200108"
+  },
   "00-L1200132": {
    "ages": [
     "2 - 5 лет"
@@ -12128,6 +14440,29 @@
    },
    "url": "https://jucarenia.md/ru/catalog/promo/reduceri-de-craciun/h2510-82-tableta-lcd-pentru-desen-panda-9-alba-cod-962109-00-L1203518"
   },
+  "00-L1203537": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     465.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1203537_02/00-L1203537_02_medium.jpg",
+   "name": "Электронный синтезатор с микрофоном, 37 клавиш",
+   "old_price": 465.0,
+   "price": 465.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/221-sintetizator-electronic-cu-microfon-37-clape-cod-962020-00-L1203537"
+  },
   "00-L1203812": {
    "ages": [
     "2 - 5 лет"
@@ -12219,6 +14554,75 @@
     "Творчество": "2026-12-19"
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-creaie/g1355-set-hasbro--play-doh-barbie-designer-00-L1203851"
+  },
+  "00-L1204111": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "New World",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     499.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1204111_02/00-L1204111_02_medium.jpg",
+   "name": "Многофункциональная гитара \"Динозавр\"",
+   "old_price": 499.0,
+   "price": 499.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/366c-chitara-multifunctionala-dinozaur-cod-990087-00-L1204111"
+  },
+  "00-L1204170": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "New World",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     499.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1204170_02/00-L1204170_02_medium.jpg",
+   "name": "Многофункциональная игрушка Электронная гитара",
+   "old_price": 499.0,
+   "price": 499.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/1459b-jucarie-multifunctionala-chitara-electronica-cod-990088-00-L1204170"
+  },
+  "00-L1204183": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "New World",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     655.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1204183_02/00-L1204183_02_medium.jpg",
+   "name": "Электронное пианино с микрофоном, свет, звук",
+   "old_price": 655.0,
+   "price": 655.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/226a-pian-electronic-cu-microfon-lumina-sunet-cod-990050-00-L1204183"
   },
   "00-L1204195": {
    "ages": [
@@ -12841,6 +15245,29 @@
     "Развивающие": "2026-12-19"
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/jucarii-educative/824-12z-joc-cu-apa-capibara-asortate-cod-982045-00-L1206435"
+  },
+  "00-L1207640": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "New World",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     65.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1207640_02/00-L1207640_02_medium.jpg",
+   "name": "Барабан односторонний «Жираф», желтый",
+   "old_price": 65.0,
+   "price": 65.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/klq666d-10-toba-unilaterala-girafa-galben-cod-980120-00-L1207640"
   },
   "00-L1207686": {
    "ages": [
@@ -13716,6 +16143,52 @@
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-creaie/117499-lsc-set-de-desen-in-rucsac-care-bears-00-L1210474"
   },
+  "00-L1210476": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "LISCIANI",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     645.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1210476_02/00-L1210476_02_medium.jpg",
+   "name": "Мини-колонка Care Bears",
+   "old_price": 645.0,
+   "price": 645.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/117451-lsc-mini-boxa-care-bears-00-L1210476"
+  },
+  "00-L1210479": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "LISCIANI",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     445.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1210479_02/00-L1210479_02_medium.jpg",
+   "name": "Наушники Care Bears",
+   "old_price": 445.0,
+   "price": 445.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/117468-lsc-casti-care-bears-00-L1210479"
+  },
   "00-L1210480": {
    "ages": [
     "2 - 5 лет"
@@ -13876,6 +16349,52 @@
     "Магнитные конструкторы": "2026-12-19"
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-constructie/seturi-magnetice/f-64-constructor-magnetic-cu-bete-64-piese-cod-10173a-00-L1210968"
+  },
+  "00-L1213391": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "New World",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     145.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1213391_02/00-L1213391_02_medium.jpg",
+   "name": "Гитара со струнами, Little Stummer, голубая",
+   "old_price": 145.0,
+   "price": 145.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/9355-chitara-cu-corzi-little-stummer-albastra-cod-10110b-00-L1213391"
+  },
+  "00-L1213392": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "New World",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     145.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1213392_02/00-L1213392_02_medium.jpg",
+   "name": "Гитара со струнами, Little Stummer, розовая",
+   "old_price": 145.0,
+   "price": 145.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/9355-chitara-cu-corzi-little-stummer-roz-cod-10109b-00-L1213392"
   },
   "00-L1213402": {
    "ages": [
@@ -14268,6 +16787,29 @@
    },
    "url": "https://jucarenia.md/ru/catalog/puzzle-uri-i-jocuri-de-societate/puzzle-uri/37108-cl-puzzle-1000-the-hunters-path-2026-37108-00-L1214437"
   },
+  "00-L1214438": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": false,
+   "brand": "New World",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     179.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1214438_02/00-L1214438_02_medium.jpg",
+   "name": "Пазл Clementoni, IT Horror Movies , 1000 элементов",
+   "old_price": 179.0,
+   "price": 179.0,
+   "sale_until": "",
+   "seen": {
+    "Пазлы": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/puzzle-uri-i-jocuri-de-societate/puzzle-uri/37097-cl-puzzle-1000-it-horror-movies-37097-00-L1214438"
+  },
   "00-L1214443": {
    "ages": [
     "2 - 5 лет"
@@ -14451,6 +16993,29 @@
     "Развивающие": "2026-12-19"
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/brand-uri-populare/fisher-price/hyh26-mattel-set-medical-de-joaca-fisher-price-00-L1216309"
+  },
+  "00-L1216447": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "New World",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     145.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1216447_02/00-L1216447_02_medium.jpg",
+   "name": "Набор инструментов 7 шт, код 10277a",
+   "old_price": 145.0,
+   "price": 145.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/8636f-set-unelte-7-buccod10277a-00-L1216447"
   },
   "00-L1216739": {
    "ages": [
@@ -14751,6 +17316,52 @@
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-creaie/20030-okto-set-de-creatie-cu-plastilina-lama-2929-cm-00-L1218615"
   },
+  "00-L1218621": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": false,
+   "brand": "OktoClay",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     95.2
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1218621_02/00-L1218621_02_medium.jpg",
+   "name": "Объемная 3D картина из воздушного пластилина Okto, 15×15 см, Цветы \"Сад\"",
+   "old_price": 119.0,
+   "price": 95.2,
+   "sale_until": "2027-01-14",
+   "seen": {
+    "Творчество": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-creaie/25011-okto-set-de-creatie-cu-plastilina-flori-gradina-1515-cm-00-L1218621"
+  },
+  "00-L1218622": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": false,
+   "brand": "OktoClay",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     143.2
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1218622_02/00-L1218622_02_medium.jpg",
+   "name": "Набор воздушного пластилина Okto Air Clay 36 цветов",
+   "old_price": 179.0,
+   "price": 143.2,
+   "sale_until": "2027-01-14",
+   "seen": {
+    "Творчество": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-creaie/25003-okto-set-de-plastilina-usoara-air-clay-36-culori-00-L1218622"
+  },
   "00-L1218625": {
    "ages": [
     "2 - 5 лет"
@@ -14774,6 +17385,29 @@
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-creaie/20024-okto-set-de-plastilina-usoara-24-culori--alb-si-pastel-00-L1218625"
   },
+  "00-L1218626": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": false,
+   "brand": "OktoClay",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     175.2
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1218626_02/00-L1218626_02_medium.jpg",
+   "name": "Набор воздушного пластилина Okto Air Clay 72 пакета",
+   "old_price": 219.0,
+   "price": 175.2,
+   "sale_until": "2027-01-14",
+   "seen": {
+    "Творчество": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-creaie/25004-okto-set-de-plastilina-usoara-air-clay-72-pachete-00-L1218626"
+  },
   "00-L1218634": {
    "ages": [
     "2 - 5 лет"
@@ -14796,6 +17430,52 @@
     "Творчество": "2026-12-19"
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-creaie/20002-okto-set-de-creatie-cu-plastilina-raton-2929-cm-00-L1218634"
+  },
+  "00-L1218635": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": false,
+   "brand": "OktoClay",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     111.2
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1218635_02/00-L1218635_02_medium.jpg",
+   "name": "Набор воздушного пластилина Okto Air Clay 24 цветов",
+   "old_price": 139.0,
+   "price": 111.2,
+   "sale_until": "2027-01-14",
+   "seen": {
+    "Творчество": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-creaie/25002-okto-set-de-plastilina-usoara-air-clay-24-culori-00-L1218635"
+  },
+  "00-L1218636": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": false,
+   "brand": "OktoClay",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     77.6
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1218636_02/00-L1218636_02_medium.jpg",
+   "name": "Набор воздушного пластилина Okto Air Clay 12 цветов",
+   "old_price": 97.0,
+   "price": 77.6,
+   "sale_until": "2027-01-14",
+   "seen": {
+    "Творчество": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-creaie/25001-okto-set-de-plastilina-usoara-air-clay-12-culori-00-L1218636"
   },
   "00-L1219638": {
    "ages": [
@@ -15142,6 +17822,29 @@
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/jucarii-educative/fbp-001-rucsac-educativ-din-fetru-roz-cod-2932d-00-L1219653"
   },
+  "00-L1220372": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "New World",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     645.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1220372_02/00-L1220372_02_medium.jpg",
+   "name": "Электронное пианино 25 клавиш со стулом и микрофоном",
+   "old_price": 645.0,
+   "price": 645.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/328-27-pian-electronic-cu-25-clape-scaun-i-microfon-cod-10405a-00-L1220372"
+  },
   "00-L1221517": {
    "ages": [
     "2 - 5 лет"
@@ -15210,6 +17913,29 @@
     "Развивающие": "2026-12-19"
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/jucarii-educative/jhd309-clopotei-zornaitori-set-4-buc-cod-10557a-00-L1221521"
+  },
+  "00-L1221651": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "New World",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     445.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1221651_02/00-L1221651_02_medium.jpg",
+   "name": "Большой детский джазовый барабан",
+   "old_price": 445.0,
+   "price": 445.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/773-11-toba-mare-pentru-copii-tip-jazz-cod-10585a-00-L1221651"
   },
   "00-L1221659": {
    "ages": [
@@ -15533,6 +18259,236 @@
    },
    "url": "https://jucarenia.md/ru/catalog/puzzle-uri-i-jocuri-de-societate/puzzle-uri/16609-tf-puzzle-100---countryside-friends-kod-3133d-00-L1221726"
   },
+  "00-L1224560": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "JohnToy",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     195.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1224560_02/00-L1224560_02_medium.jpg",
+   "name": "Гитара пластиковая K-pop",
+   "old_price": 195.0,
+   "price": 195.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/27750-jt-chitara-din-plastic-k-pop-00-L1224560"
+  },
+  "00-L1224561": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "JohnToy",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     265.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1224561_02/00-L1224561_02_medium.jpg",
+   "name": "Микрофон K-pop",
+   "old_price": 265.0,
+   "price": 265.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/27751-jt-microfon-k-pop-00-L1224561"
+  },
+  "00-L1224698": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     675.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1224698_02/00-L1224698_02_medium.jpg",
+   "name": "Гитара электронная Bontempi рок со стойкой и микрофоном розовая",
+   "old_price": 675.0,
+   "price": 675.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/245874-bt-chitara-electronica-rock-cu-suport-si-microfon-roz-00-L1224698"
+  },
+  "00-L1224699": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     675.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1224699_02/00-L1224699_02_medium.jpg",
+   "name": "Гитара электронная Bontempi рок со стойкой и микрофоном красная",
+   "old_price": 675.0,
+   "price": 675.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/245834-bt-chitara-electronica-rock-cu-suport-si-microfon-rosie-00-L1224699"
+  },
+  "00-L1224701": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "Bontempi",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     425.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1224701_02/00-L1224701_02_medium.jpg",
+   "name": "Электронный синтезатор Bontempi 37 клавиш с микрофоном",
+   "old_price": 425.0,
+   "price": 425.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/123730-bt-sintetizator-electronic-cu-37-de-clape-si-microfon-00-L1224701"
+  },
+  "00-L1224932": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "New World",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     65.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1224932_02/00-L1224932_02_medium.jpg",
+   "name": "Барабан односторонний «Жираф» зеленый",
+   "old_price": 65.0,
+   "price": 65.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/klq666d-10-baraban-odnostoronniy-zhiraf-zelenyy-kod-10592a-00-L1224932"
+  },
+  "00-L1225308": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "New World",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     345.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1225308_02/00-L1225308_02_medium.jpg",
+   "name": "Гитара детская бежевая",
+   "old_price": 345.0,
+   "price": 345.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/2026-chitara-pentru-copii-art-2026-bej-cod-10598a-00-L1225308"
+  },
+  "00-L1225309": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "New World",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     345.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1225309_02/00-L1225309_02_medium.jpg",
+   "name": "Гитара детская коричневая",
+   "old_price": 345.0,
+   "price": 345.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/2026-chitara-pentru-copii-art-2026-maro-cod-10597a-00-L1225309"
+  },
+  "00-L1225310": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "New World",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     345.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1225310_02/00-L1225310_02_medium.jpg",
+   "name": "Гитара детская желтая",
+   "old_price": 345.0,
+   "price": 345.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/2026-chitara-pentru-copii-art-2026-galbena-cod-10596a-00-L1225310"
+  },
+  "00-L1225311": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "New World",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     345.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1225311_02/00-L1225311_02_medium.jpg",
+   "name": "Гитара детская красная",
+   "old_price": 345.0,
+   "price": 345.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/2026-chitara-pentru-copii-art-2026-rosie-cod-10595a-00-L1225311"
+  },
   "00-L1225406": {
    "ages": [
     "2 - 5 лет"
@@ -15809,6 +18765,29 @@
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/jucarii-educative/bt1940-pietre-senzoriale-pentru-echilibru-battat-6-buc-cod-3461d-00-L1226055"
   },
+  "00-L1226056": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "Battat",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     795.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1226056_02/00-L1226056_02_medium.jpg",
+   "name": "Пианино «Котик» с микрофоном",
+   "old_price": 795.0,
+   "price": 795.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/bt1936-pian-pisicuta-cu-microfon-cod-3460d-00-L1226056"
+  },
   "00-L1226057": {
    "ages": [
     "2 - 5 лет"
@@ -15923,6 +18902,75 @@
     "Творчество": "2026-12-19"
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-creaie/15916-zr-set-de-joaca---pentru-prepararea-slime-ului-slime-mart-shopping-basket-00-L1227049"
+  },
+  "00-L1227161": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "New World",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     685.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1227161_02/00-L1227161_02_medium.jpg",
+   "name": "Электронный ситнезатор, с 61 клавишами, с микрофоном и USB",
+   "old_price": 685.0,
+   "price": 685.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/bf-730a2-sintetizator-electronic-cu-61-de-clape-microfon-si-conexiune-usb-cod--10756a-00-L1227161"
+  },
+  "00-L1227227": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "New World",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     195.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1227227_02/00-L1227227_02_medium.jpg",
+   "name": "Танцующий джазовый барабан",
+   "old_price": 195.0,
+   "price": 195.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/ld-178a-toba-jazz-dansatoare-cod--10763a-00-L1227227"
+  },
+  "00-L1227618": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "New World",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     395.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1227618_02/00-L1227618_02_medium.jpg",
+   "name": "Электронный синтезатор, 49 клавиш, с микрофоном, кабелем, USB",
+   "old_price": 395.0,
+   "price": 395.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/bf-530c2-sintetizator-electronic-cu-49-de-clape-microfon-cablu-usb-cod-10969a-00-L1227618"
   },
   "00-L1227620": {
    "ages": [
@@ -16085,6 +19133,29 @@
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-constructie/seturi-magnetice/f-136-set-de-constructie-magnetic-cu-betisoare-136-de-piese-cod-10883a-00-L1229726"
   },
+  "00-L1229728": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "New World",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     345.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1229728_02/00-L1229728_02_medium.jpg",
+   "name": "Гитара со светом и музыкой KPOP demon hunters",
+   "old_price": 345.0,
+   "price": 345.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/345-19ad-chitara-cu-lumini-si-muzica-kpop-demon-hunters-cod-10845a-00-L1229728"
+  },
   "00-L1229754": {
    "ages": [
     "2 - 5 лет"
@@ -16107,6 +19178,29 @@
     "Магнитные конструкторы": "2026-12-19"
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-constructie/seturi-magnetice/f-42-set-de-constructie-magnetic-cu-betisoare-42-de-piese-cod-10882a-00-L1229754"
+  },
+  "00-L1229760": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": true,
+   "brand": "New World",
+   "first_seen": "2026-12-19",
+   "history": [
+    [
+     "2026-12-19",
+     395.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1229760_02/00-L1229760_02_medium.jpg",
+   "name": "Гитара с подсветкой и микрофоном голубая",
+   "old_price": 395.0,
+   "price": 395.0,
+   "sale_until": "",
+   "seen": {
+    "Музыкальные инструменты": "2026-12-19"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/instrumente-muzicale/hd-s02-chitara-cu-iluminare-si-microfon-albastra-cod-10815a-00-L1229760"
   },
   "00-L1231693": {
    "ages": [
@@ -16178,6 +19272,6 @@
    "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-creaie/k02sx701-set-de-tatuaje-si-autocolante-six-seven-00-L1233037"
   }
  },
- "updated": "2026-12-19T13:22+00:00",
+ "updated": "2026-12-19T14:32+00:00",
  "warnings": []
 }
