@@ -1,0 +1,48 @@
+name: Обновить игрушки
+on:
+  schedule:
+    - cron: "17 3 * * *"   # UTC; в Кишинёве 5:17 зимой, 6:17 летом
+  workflow_dispatch:
+  push:   # сразу после загрузки файлов или правки настроек
+    branches: [main]
+    paths: [".github/workflows/daily.yml", config.json, scrape.py, template.html]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: daily
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover tests
+      - name: Собрать товары
+        id: scrape
+        run: |
+          code=0
+          python scrape.py || code=$?
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          if [ "$code" -ne 0 ] && [ "$code" -ne 2 ]; then exit "$code"; fi
+      - name: Сохранить историю
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data docs
+          git diff --cached --quiet || { git commit -m "Обновление данных"; git push; }
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - uses: actions/deploy-pages@v4
+      - name: Сообщить о сбое сбора
+        if: steps.scrape.outputs.code == '2'
+        run: |
+          echo "::error::Часть категорий не обновилась, подробности в шаге «Собрать товары»"
+          exit 1
