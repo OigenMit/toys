@@ -16,6 +16,14 @@
    "no_age_since": "2026-12-20",
    "total": 41
   },
+  "Toyland: Магнитные конструкторы": {
+   "baseline": "2026-12-20",
+   "count": 7,
+   "last_ok": "2026-12-20",
+   "no_age": 0,
+   "no_age_since": "2026-12-20",
+   "total": 7
+  },
   "Toyland: Музыкальные инструменты": {
    "baseline": "2026-12-20",
    "count": 20,
@@ -40,6 +48,14 @@
    "no_age_since": "2026-12-20",
    "total": 136
   },
+  "Toyland: Развивающие": {
+   "baseline": "2026-12-20",
+   "count": 61,
+   "last_ok": "2026-12-20",
+   "no_age": 0,
+   "no_age_since": "2026-12-20",
+   "total": 61
+  },
   "Toyland: Слаймы и кинетический песок": {
    "baseline": "2026-12-20",
    "count": 27,
@@ -47,6 +63,14 @@
    "no_age": 0,
    "no_age_since": "2026-12-20",
    "total": 27
+  },
+  "Toyland: Творчество": {
+   "baseline": "2026-12-20",
+   "count": 86,
+   "last_ok": "2026-12-20",
+   "no_age": 0,
+   "no_age_since": "2026-12-20",
+   "total": 86
   },
   "Toys Toys: Детский супермаркет": {
    "baseline": "2026-12-20",
@@ -20265,6 +20289,31 @@
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-creaie/k02sx701-set-de-tatuaje-si-autocolante-six-seven-00-L1233037"
   },
+  "tl-10016": {
+   "age_read": true,
+   "ages": [
+    "12 мес+"
+   ],
+   "baseline": true,
+   "brand": "Big Tree",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     410.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img61489_1.jpg",
+   "name": "Деревянный сортировщик Формы 18x18x10см Big Tree",
+   "old_price": 0.0,
+   "price": 410.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/610065-derevyannyy-sortirovshchik-formy-18x18x10sm-big-tree"
+  },
   "tl-10023": {
    "age_read": true,
    "ages": [],
@@ -20309,6 +20358,31 @@
     "Toyland: Пазлы": "2026-12-20"
    },
    "url": "https://www.toyland.md/ru/item/35312z-metallicheskaya-golovolomka-12-vidov"
+  },
+  "tl-10295": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "LEARNING RESOURCES",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     330.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img62331_8.jpg",
+   "name": "Зеркальный игровой набор See my feelings Learning Resources",
+   "old_price": 0.0,
+   "price": 330.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/91294-zerkalnyy-igrovoy-nabor-see-my-feelings-learning-resources"
   },
   "tl-10430": {
    "ages": [],
@@ -20511,6 +20585,334 @@
    },
    "url": "https://www.toyland.md/ru/item/s01001111-upakovka-beloy-pasty-dlya-lepki-140-gr-crafy-dough"
   },
+  "tl-10451": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Crafy Fun Sand",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     95.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img62691_7.jpg",
+   "name": "Песок для лепки Натуральный 500 гр. Crafy Sand",
+   "old_price": 0.0,
+   "price": 95.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/s00002233-kineticheskiy-pesok-naturalnyy-500-gr-crafy-sand"
+  },
+  "tl-10452": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Crafy Fun Sand",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     105.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img62690_3.jpg",
+   "name": "Ведро песка для лепки, Оранжевый 350г. с 3 формами в комплекте Crafy Sand",
+   "old_price": 0.0,
+   "price": 105.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/s00000450-vedro-kineticheskogo-peska-oranzhevyy-350g-s-3-formami-v-komplekte-crafy-sand"
+  },
+  "tl-10453": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Crafy Fun Sand",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     95.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img62692_6.jpg",
+   "name": "Песок для лепки Красный 500гр. Crafy Sand",
+   "old_price": 0.0,
+   "price": 95.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/s00002234-kineticheskiy-pesok-krasnyy-500gr-crafy-sand"
+  },
+  "tl-10454": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Crafy Fun Sand",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     95.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img62693_5.jpg",
+   "name": "Песок для лепки Фиолетовый 500гр. Crafy Sand",
+   "old_price": 0.0,
+   "price": 95.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/s00002235-kineticheskiy-pesok-fioletovyy-500gr-crafy-sand"
+  },
+  "tl-10455": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Crafy Fun Sand",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     95.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img62697_4.jpg",
+   "name": "Песок для лепки Оранжевый 500гр. Crafy Sand",
+   "old_price": 0.0,
+   "price": 95.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/s00002239-kineticheskiy-pesok-oranzhevyy-500gr-crafy-sand"
+  },
+  "tl-10457": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Crafy Fun Sand",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     250.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img62683_4.jpg",
+   "name": "Наборпесок для лепки \"Строительство\" 14 эл. Crafy Sand 2 x 250 гр.",
+   "old_price": 0.0,
+   "price": 250.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/s00002789-nabor-kineticheskogo-peska-stroitelstvo-14-el-crafy-sand-2-x-250-gr"
+  },
+  "tl-10458": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Crafy Fun Sand",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     105.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img62684_3.jpg",
+   "name": "Ведро с песком для лепки Натуральным 350г. с 3 формами в комплекте Crafy Sand",
+   "old_price": 0.0,
+   "price": 105.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/s01000449-vedro-s-kineticheskim-peskom-naturalnym-350g-s-3-formami-v-komplekte-crafy-sand"
+  },
+  "tl-10459": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Crafy Fun Sand",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     105.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img62685_4.jpg",
+   "name": "Ведро с песком для лепки Красный 350гр. с 3 формами в комплекте Crafy Sand",
+   "old_price": 0.0,
+   "price": 105.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/s01000451-vedro-s-kineticheskim-peskom-krasnyy-350gr-s-3-formami-v-komplekte-crafy-sand"
+  },
+  "tl-10460": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Crafy Fun Sand",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     105.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img62687_3.jpg",
+   "name": "Ведро с песком для лепки Розовое 350гр. с 3 формами в комплекте Crafy Sand",
+   "old_price": 0.0,
+   "price": 105.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/s01000452-vedro-s-kineticheskim-peskom-rozovoe-350gr-s-3-formami-v-komplekte-crafy-sand"
+  },
+  "tl-10461": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Crafy Fun Sand",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     105.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img62689_3.jpg",
+   "name": "Ведро с песком для лепкиСиний 350гр. с 3 формами в комплекте Crafy Sand",
+   "old_price": 0.0,
+   "price": 105.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/s01000453-vedro-s-kineticheskim-peskom-siniy-350gr-s-3-formami-v-komplekte-crafy-sand"
+  },
+  "tl-10462": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Crafy Fun Sand",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     105.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img62688_3.jpg",
+   "name": "Ведро с песком для лепки Зеленый 350гр. с 3 формами в комплекте Crafy Sand",
+   "old_price": 0.0,
+   "price": 105.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/s01000454-vedro-s-kineticheskim-peskom-zelenyy-350gr-s-3-formami-v-komplekte-crafy-sand"
+  },
+  "tl-10463": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Crafy Fun Sand",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     95.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img62694_4.jpg",
+   "name": "Песок для лепки Розовый 500гр. Crafy Sand",
+   "old_price": 0.0,
+   "price": 95.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/s01002236-kineticheskiy-pesok-rozovyy-500gr-crafy-sand"
+  },
+  "tl-10464": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Crafy Fun Sand",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     95.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img62695_6.jpg",
+   "name": "Песок для лепки Зеленый 500гр. Crafy Sand",
+   "old_price": 0.0,
+   "price": 95.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/s01002237-kineticheskiy-pesok-zelenyy-500gr-crafy-sand"
+  },
+  "tl-10466": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Crafy Fun Sand",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     105.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img62686_3.jpg",
+   "name": "Ведро с песком для лепки Фиолетовое 350гр. с 3 формами в комплекте Crafy Sand",
+   "old_price": 0.0,
+   "price": 105.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/s02000455-vedro-s-kineticheskim-peskom-fioletovoe-350gr-s-3-formami-v-komplekte-crafy-sand"
+  },
   "tl-10493": {
    "ages": [],
    "baseline": true,
@@ -20602,6 +21004,122 @@
    },
    "url": "https://www.toyland.md/ru/item/s03002051-nabor-past-dlya-modelirovaniya-sunday-brunch-24-el-crafy-dough-6kh50gr"
   },
+  "tl-10973": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Toi Toys",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     50.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img63733_3.jpg",
+   "name": "Наклейки Динозавры, светящиеся в темноте",
+   "old_price": 0.0,
+   "price": 50.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/35050a-nakleyki-dinozavry-svetyashchiesya-v-temnote"
+  },
+  "tl-10974": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Toi Toys",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     50.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img63735_3.jpg",
+   "name": "Наклейки Звезды, которые светятся в темноте",
+   "old_price": 0.0,
+   "price": 50.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/35050c-nakleyki-zvezdy-kotorye-svetyatsya-v-temnote"
+  },
+  "tl-11321": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Leantoys",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     489.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img64232_6.jpg",
+   "name": "Набор деревянных кубиков и пазл Dragon Castle 66 эл.",
+   "old_price": 940.0,
+   "price": 489.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/10130-nabor-derevyannykh-kubikov-i-pazl-dragon-castle-66-el"
+  },
+  "tl-11795": {
+   "age_read": true,
+   "ages": [
+    "7+"
+   ],
+   "baseline": true,
+   "brand": "Blocki",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     160.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img65591_1.jpg",
+   "name": "7166447 Креативный набор бус в коробке Единорог 1 шт.",
+   "old_price": 0.0,
+   "price": 160.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/7166447-kreativnyy-nabor-bus-v-korobke-edinorog"
+  },
+  "tl-13144": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Bino",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     690.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img67714_7.jpg",
+   "name": "Деревянный трактор с прицепом и кубиками ABC, 17 предметов.",
+   "old_price": 0.0,
+   "price": 690.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/82077-derevyannyy-traktor-s-pritsepom-i-kubikami-abc-17-predmetov"
+  },
   "tl-13174": {
    "age_read": true,
    "ages": [
@@ -20651,6 +21169,28 @@
     "Toyland: Кухни, посуда и техника": "2026-12-20"
    },
    "url": "https://www.toyland.md/ru/item/83412-derevyannyy-nabor-dlya-pitstsy-205x35x205-sm"
+  },
+  "tl-13211": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Bino",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     790.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img67785_7.jpg",
+   "name": "Поезд - Сортировщик, Зоопарк - с нитками и фигурками животных, 14 штук, 55x12x12 см",
+   "old_price": 0.0,
+   "price": 790.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/poezd-sortirovshchik-zoopark-s-nitkami-i-figurkami-zhivotnykh-14-shtuk-55x12x12-sm"
   },
   "tl-13236": {
    "age_read": true,
@@ -20845,6 +21385,29 @@
     "Toyland: Наборы по профессиям": "2026-12-20"
    },
    "url": "https://www.toyland.md/ru/item/politseyskiy-komplekt-s-pistoletom-naruchnikami-znachkom-svistkom-koburoy-24321"
+  },
+  "tl-13586": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Unika toy",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     170.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img68218_2.jpg",
+   "name": "Набор для создания эластичного браслета с фурнитурой Loom Band 25574",
+   "old_price": 0.0,
+   "price": 170.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/nabor-dlya-sozdaniya-elastichnogo-brasleta-s-furnituroy-loom-band-25574"
   },
   "tl-13753": {
    "ages": [],
@@ -21052,6 +21615,122 @@
     "Toyland: Пазлы": "2026-12-20"
    },
    "url": "https://www.toyland.md/ru/item/200457-puzzle-cu-efect-soft-touch-transformers-windblade-250-el-dodo"
+  },
+  "tl-13970": {
+   "age_read": true,
+   "ages": [
+    "6+"
+   ],
+   "baseline": true,
+   "brand": "Craft Buddy",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     140.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img69162_8.jpg",
+   "name": "Набор для творчества Mirabel Craft Buddy, Crystal Art",
+   "old_price": 0.0,
+   "price": 140.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/nabor-dlya-tvorchestva-mirabel-craft-buddy-crystal-art"
+  },
+  "tl-14006": {
+   "age_read": true,
+   "ages": [
+    "4+"
+   ],
+   "baseline": true,
+   "brand": "ZURU OOSH",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     110.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img69346_5.jpg",
+   "name": "Слайм Oosh Putty, Green Bean, 50г",
+   "old_price": 0.0,
+   "price": 110.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/8615sq1-3-slime-in-cutie-cu-capac-50g-oosh-putty-s4-zuru-liquid-glass"
+  },
+  "tl-14012": {
+   "ages": [],
+   "baseline": true,
+   "brand": "ZURU OOSH",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     69.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img69352_3.jpg",
+   "name": "Слайм ароматный Cotton Candy OOSH SLIME, Желтый 30г",
+   "old_price": 140.0,
+   "price": 69.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/8699tq2-1-slime-parfumat-cotton-candy-30g-in-pachet-zip-oosh-slime-zuru-galben"
+  },
+  "tl-14013": {
+   "ages": [],
+   "baseline": true,
+   "brand": "ZURU OOSH",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     69.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img69353_3.jpg",
+   "name": "Слайм ароматный Cotton Candy OOSH SLIME, Синий 30г",
+   "old_price": 140.0,
+   "price": 69.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/8699tq2-2-slime-parfumat-cotton-candy-30g-in-pachet-zip-oosh-slime-zuru-albastru"
+  },
+  "tl-14014": {
+   "ages": [],
+   "baseline": true,
+   "brand": "ZURU OOSH",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     69.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img69354_3.jpg",
+   "name": "Слайм ароматный Cotton Candy OOSH SLIME, Violet 30г",
+   "old_price": 140.0,
+   "price": 69.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/8699tq2-3-slime-parfumat-cotton-candy-30g-in-pachet-zip-oosh-slime-zuru-violet"
   },
   "tl-14155": {
    "age_read": true,
@@ -21582,6 +22261,56 @@
    },
    "url": "https://www.toyland.md/ru/item/300404-puzzle-promenada-printeselor-100-el-dodo"
   },
+  "tl-14991": {
+   "age_read": true,
+   "ages": [
+    "8+"
+   ],
+   "baseline": true,
+   "brand": "Miniverse",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     285.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img71036_9.jpg",
+   "name": "Игровой набор Miniverse серии Mini Lifestyle - Создай уют",
+   "old_price": 0.0,
+   "price": 285.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabor-miniverse-serii-mini-lifestyle-sozday-uyut"
+  },
+  "tl-15104": {
+   "age_read": true,
+   "ages": [
+    "8+"
+   ],
+   "baseline": true,
+   "brand": "Miniverse",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     230.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img71745_8.jpg",
+   "name": "Игровой набор Miniverse серии Mini Food 3 - Создай кафе",
+   "old_price": 0.0,
+   "price": 230.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabor-miniverse-serii-mini-food-3-sozday-kafe"
+  },
   "tl-15176": {
    "age_read": true,
    "ages": [
@@ -21628,6 +22357,28 @@
     "Toyland: Наборы по профессиям": "2026-12-20"
    },
    "url": "https://www.toyland.md/ru/item/igrovoy-nabor-doktor-3-v-1-v-chemodane-bolnitsa-38-el-so-svetom-i-vodyanym-nasosom"
+  },
+  "tl-15432": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     670.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img73449_3.jpg",
+   "name": "Магнитный конструктор светящийся 52 детали",
+   "old_price": 0.0,
+   "price": 670.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Магнитные конструкторы": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/magnitnyy-konstruktor-svetyashchiysya-52-detali"
   },
   "tl-15437": {
    "age_read": true,
@@ -21678,6 +22429,169 @@
     "Toyland: Кухни, посуда и техника": "2026-12-20"
    },
    "url": "https://www.toyland.md/ru/item/rozovaya-igrushka-skovoroda-s-aksessuarami-i-podsvetkoy-zja343945"
+  },
+  "tl-15465": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     99.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img73438_2.jpg",
+   "name": "Планшет цветной с LCD-экраном 27 см Енот ZJA347418",
+   "old_price": 270.0,
+   "price": 99.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/6676-tableta-cu-ecran-lcd-color-27-cm-raton-zja347418"
+  },
+  "tl-15466": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     99.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img73439_2.jpg",
+   "name": "Планшет цветной с LCD-экраном 27 см Лось ZJA347421",
+   "old_price": 270.0,
+   "price": 99.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/6679-tableta-cu-ecran-lcd-color-27-cm-elan-zja347421"
+  },
+  "tl-15472": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     240.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img73459_4.jpg",
+   "name": "Искусственный снег в коробке 500 г ZJA356603",
+   "old_price": 0.0,
+   "price": 240.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/iskusstvennyy-sneg-v-korobke-500-g-zja356603"
+  },
+  "tl-15473": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     240.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img73460_4.jpg",
+   "name": "Игровой набор с искусственным снегом 300 г и 8 аксессуарами в коробке, ZJA356604",
+   "old_price": 0.0,
+   "price": 240.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/sn-11-set-de-joaca-cu-zapada-artificiala-300-g-si-8-accesorii-in-cutie-zja356604"
+  },
+  "tl-15474": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     299.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img73461_4.jpg",
+   "name": "Игровой набор с искусственным снегом в чемодане весом 700 г и аксессуарами для снеговика, ZJA356608",
+   "old_price": 540.0,
+   "price": 299.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/sn-02-set-de-joaca-cu-zapada-artificiala-in-valiza-700-g-si-accesorii-om-de-zapada-zja356608"
+  },
+  "tl-15475": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     29.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img73462_14.jpg",
+   "name": "Мелкий Песок для лепки 100 г Air Sand (разные цвета), ZJA357774",
+   "old_price": 80.0,
+   "price": 29.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/ls-100g-nisip-kinetic-fin-in-tub-100-g-air-sand-diverse-culori-zja357774"
+  },
+  "tl-15476": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     99.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img73463_5.jpg",
+   "name": "Песок для лепки в коробке 1000 г Motion Sand, ZJA357773",
+   "old_price": 160.0,
+   "price": 99.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/ms-1000g-nisip-kinetic-in-cutie-1000-g-motion-sand-rezerva-zja357773"
   },
   "tl-15551": {
    "age_read": true,
@@ -21998,6 +22912,53 @@
    },
    "url": "https://www.toyland.md/ru/item/igrovoy-nabor-kukhonnaya-posuda-i-inventar-8-sht-zja341309"
   },
+  "tl-16347": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     49.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img74886_2.jpg",
+   "name": "Планшет с LCD-экраном 21 см монохромный Единорог, ZJA347424",
+   "old_price": 170.0,
+   "price": 49.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/planshet-s-lcd-ekranom-21-sm-monokhromnyy-edinorog-zja347424"
+  },
+  "tl-16373": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     180.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75299_2.jpg",
+   "name": "Тарелка с пиццей и игрушечными аксессуарами 15 шт., ZJA323769",
+   "old_price": 0.0,
+   "price": 180.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/tarelka-s-pitstsey-i-igrushechnymi-aksessuarami-15-sht-zja323769"
+  },
   "tl-16407": {
    "age_read": true,
    "ages": [
@@ -22095,6 +23056,53 @@
    },
    "url": "https://www.toyland.md/ru/item/igrovoy-nabor-so-skovorodkami-i-kukhonnymi-prinadlezhnostyami-zja347544"
   },
+  "tl-16515": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     1090.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img76103_3.jpg",
+   "name": "Магнитный конструктор 116 предметов, Рай для животных, ZJA354931",
+   "old_price": 0.0,
+   "price": 1090.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Магнитные конструкторы": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/magnitnyy-konstruktor-116-predmetov-ray-dlya-zhivotnykh-zja354931"
+  },
+  "tl-16516": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     590.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img76104_3.jpg",
+   "name": "Магнитный конструктор с подсветкой 69 предметов, шариковая дорожка, ZJA354950",
+   "old_price": 0.0,
+   "price": 590.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Магнитные конструкторы": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/magnitnyy-konstruktor-s-podsvetkoy-69-predmetov-sharikovaya-dorozhka-zja354950"
+  },
   "tl-16518": {
    "age_read": true,
    "ages": [
@@ -22141,6 +23149,80 @@
     "Toyland: Кухни, посуда и техника": "2026-12-20"
    },
    "url": "https://www.toyland.md/ru/item/igrovoy-nabor-kukhnya-iz-50-predmetov-zja350510"
+  },
+  "tl-16799": {
+   "age_read": true,
+   "ages": [
+    "2+"
+   ],
+   "baseline": true,
+   "brand": "Battat",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     520.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img76548_11.jpg",
+   "name": "Развивающая игрушка-сортер - Умный домик (12 форм)",
+   "old_price": 0.0,
+   "price": 520.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/razvivayushchaya-igrushka-sorter-umnyy-domik-12-form"
+  },
+  "tl-17356": {
+   "age_read": true,
+   "ages": [
+    "8+"
+   ],
+   "baseline": true,
+   "brand": "Miniverse",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     250.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img77463_9.jpg",
+   "name": "Miniverse Nature 2 - набор для создания мини-сада и декора",
+   "old_price": 0.0,
+   "price": 250.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/miniverse-nature-2-nabor-dlya-sozdaniya-mini-sada-i-dekora"
+  },
+  "tl-17364": {
+   "ages": [
+    "8+"
+   ],
+   "baseline": true,
+   "brand": "Miniverse",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     350.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img77464_11.jpg",
+   "name": "Miniverse Harry Potter Hogwarts - Набор для создания волшебных миниатюр, 8+",
+   "old_price": 0.0,
+   "price": 350.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/547150-set-de-joaca-miniverse-seria-harry-potter-hogwarts"
   },
   "tl-17404": {
    "ages": [],
@@ -22277,6 +23359,78 @@
    },
    "url": "https://www.toyland.md/ru/item/mega-sinyaya-derevyannaya-kukhnya-s-kholodilnikom-stiralnoy-mashinoy-mikrovolnovoy-pechyu-i-drugimi-aksessuarami-zja35966938ec7ea5e736ee854bf6b31dd8dbdd64"
   },
+  "tl-17555": {
+   "age_read": true,
+   "ages": [
+    "2+"
+   ],
+   "baseline": true,
+   "brand": "JELLY BLOX",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     289.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img78175_11.jpg",
+   "name": "Сенсорный конструктор Jelly Blox - Стартовый набор",
+   "old_price": 420.0,
+   "price": 289.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/sensornyy-konstruktor-jelly-blox-startovyy-nabor"
+  },
+  "tl-17558": {
+   "ages": [],
+   "baseline": true,
+   "brand": "JELLY BLOX",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     649.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img78178_10.jpg",
+   "name": "Сенсорный конструктор Jelly Blox - Машинка Врум-врум!",
+   "old_price": 1140.0,
+   "price": 649.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/sensornyy-konstruktor-jelly-blox-mashinka-vrum-vrum"
+  },
+  "tl-17559": {
+   "age_read": true,
+   "ages": [
+    "2+"
+   ],
+   "baseline": true,
+   "brand": "JELLY BLOX",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     199.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img78179_10.jpg",
+   "name": "Сенсорный конструктор Jelly Blox - Красочный трактор",
+   "old_price": 390.0,
+   "price": 199.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/sensornyy-konstruktor-jelly-blox-krasochnyy-traktor"
+  },
   "tl-17589": {
    "age_read": true,
    "ages": [
@@ -22301,6 +23455,174 @@
     "Toyland: Музыкальные инструменты": "2026-12-20"
    },
    "url": "https://www.toyland.md/ru/item/detskiy-karaoke-mikrofon-so-svetovymi-effektami-zja316270"
+  },
+  "tl-17601": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     270.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img78089_3.jpg",
+   "name": "Цветной LCD планшет для рисования в форме единорога, ZJA377431",
+   "old_price": 0.0,
+   "price": 270.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/tsvetnoy-lcd-planshet-dlya-risovaniya-v-forme-edinoroga-zja377431"
+  },
+  "tl-17602": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     270.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img78090_2.jpg",
+   "name": "Цветной LCD планшет для рисования в форме динозавра, ZJA377432",
+   "old_price": 0.0,
+   "price": 270.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/tsvetnoy-lcd-planshet-dlya-risovaniya-v-forme-dinozavra-zja377432"
+  },
+  "tl-17619": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     280.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img78098_2.jpg",
+   "name": "СТОЛИК С ПРОЕКТОРОМ В ЧЕМОДАНЕ, ZJA331065",
+   "old_price": 0.0,
+   "price": 280.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/stolik-s-proektorom-v-chemodane-zja3310656aceecd5020c535ee88e953809f03211"
+  },
+  "tl-17747": {
+   "ages": [],
+   "baseline": true,
+   "brand": "DOKA",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     720.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img78618_5.jpg",
+   "name": "Конструктор электронный Doka 162 схемы\"",
+   "old_price": 0.0,
+   "price": 720.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/konstruktor-elektronnyy-doka-162-skhemy"
+  },
+  "tl-18037": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Clementoni",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     340.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img79215_6.jpg",
+   "name": "Сенсорный куб с мягкими элементами Clemmy - Soft Cube Sensory",
+   "old_price": 0.0,
+   "price": 340.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/sensornyy-kub-s-myagkimi-elementami-clemmy-soft-cube-sensory"
+  },
+  "tl-1852": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "POMSIES",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     239.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img45463_1.jpg",
+   "name": "Игровой набор с интерактивным дракончиком POMSIES S2 - ЗОИ",
+   "old_price": 453.0,
+   "price": 239.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/01958-dz-jucarie-interactiva-pomsies-s2-dragon-zoisunetlumini"
+  },
+  "tl-20292": {
+   "age_read": true,
+   "ages": [
+    "6+"
+   ],
+   "baseline": true,
+   "brand": "Clementoni",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     590.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img82906_3.jpg",
+   "name": "Творческий набор Clementoni Idea Pen Creator Studio Gabby's Dollhouse",
+   "old_price": 0.0,
+   "price": 590.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/271163-set-creativ-clementoni-idea-pen-creator-studio-gabbys-dollhouse"
   },
   "tl-20300": {
    "age_read": true,
@@ -22377,6 +23699,131 @@
    },
    "url": "https://www.toyland.md/ru/item/nabor-iz-3-pazlov-supercolor-clementoni-gabbys-dollhouse-48-detaley"
   },
+  "tl-20841": {
+   "age_read": true,
+   "ages": [
+    "5+"
+   ],
+   "baseline": true,
+   "brand": "Shakems",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     335.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83620_3.jpg",
+   "name": "Лепящееся слайм Shakems Pixie Pops, формат 20 см",
+   "old_price": 0.0,
+   "price": 335.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/680028-slime-modelabil-shakems-pixie-pops-format-20-cm-90706"
+  },
+  "tl-20842": {
+   "age_read": true,
+   "ages": [
+    "5+"
+   ],
+   "baseline": true,
+   "brand": "Shakems",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     335.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83621_4.jpg",
+   "name": "Моделируемый слайм Shakems TMechs Raptor Lava, формат 20 см",
+   "old_price": 0.0,
+   "price": 335.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/680029-slime-modelabil-shakems-tmechs-raptor-lava-format-20-cm-90704"
+  },
+  "tl-20843": {
+   "age_read": true,
+   "ages": [
+    "5+"
+   ],
+   "baseline": true,
+   "brand": "Shakems",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     173.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83622_3.jpg",
+   "name": "Моделируемый слайм Shakems Dream Cloud, формат 13 см",
+   "old_price": 0.0,
+   "price": 173.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/680030-slime-modelabil-shakems-dream-cloud-format-13-cm-90698"
+  },
+  "tl-20844": {
+   "age_read": true,
+   "ages": [
+    "5+"
+   ],
+   "baseline": true,
+   "brand": "Shakems",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     173.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83623_4.jpg",
+   "name": "Моделируемый слайм Shakems TMechs Dino, формат 13 см",
+   "old_price": 0.0,
+   "price": 173.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/680031-slime-modelabil-shakems-tmechs-dino-format-13-cm-90700"
+  },
+  "tl-20845": {
+   "age_read": true,
+   "ages": [
+    "5+"
+   ],
+   "baseline": true,
+   "brand": "Shakems",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     173.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83624_4.jpg",
+   "name": "Пластичный слайм Shakems TMechs Dino Ice, формат 13 см",
+   "old_price": 0.0,
+   "price": 173.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/680032-slime-modelabil-shakems-tmechs-dino-ice-format-13-cm-90702"
+  },
   "tl-20846": {
    "age_read": true,
    "ages": [
@@ -22451,6 +23898,156 @@
     "Toyland: Наборы по профессиям": "2026-12-20"
    },
    "url": "https://www.toyland.md/ru/item/911826-set-pompier-unikatoy-cu-casca-si-accesorii-24465"
+  },
+  "tl-20869": {
+   "age_read": true,
+   "ages": [
+    "6+"
+   ],
+   "baseline": true,
+   "brand": "Unika toy",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     204.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83648_2.jpg",
+   "name": "Набор для создания украшений Unika Beads Series, 25641",
+   "old_price": 0.0,
+   "price": 204.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/912515-set-bijuterii-de-jucarie-cu-colier-25641"
+  },
+  "tl-20870": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Unika toy",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     183.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83649_4.jpg",
+   "name": "Набор магнитных кубиков Yougood Blocks, 50 шт.",
+   "old_price": 0.0,
+   "price": 183.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Магнитные конструкторы": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/912567-set-cuburi-magnetice-pentru-constructii-unikatoy-50-piese-25838"
+  },
+  "tl-20871": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Unika toy",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     330.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83650_5.jpg",
+   "name": "Набор магнитных кубиков Yougood Blocks, 100 шт.",
+   "old_price": 0.0,
+   "price": 330.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Магнитные конструкторы": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/912570-set-cuburi-magnetice-pentru-constructii-unikatoy-100-piese-25841"
+  },
+  "tl-20872": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Unika toy",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     466.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83651_6.jpg",
+   "name": "Набор магнитных кубиков Yougood Blocks, 150 шт.",
+   "old_price": 0.0,
+   "price": 466.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Магнитные конструкторы": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/912575-set-cuburi-magnetice-pentru-constructii-unikatoy-150-piese-25855"
+  },
+  "tl-20873": {
+   "age_read": true,
+   "ages": [
+    "6-36 мес"
+   ],
+   "baseline": true,
+   "brand": "Clementoni",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     377.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83652_6.jpg",
+   "name": "Набор мягких кубиков Clementoni Soft Clemmy Sweet Animals",
+   "old_price": 0.0,
+   "price": 377.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/271290-set-clementoni-clemmy-sweet-animals-6-cuburi-si-3-figurine-cu-carticica-17849"
+  },
+  "tl-20874": {
+   "age_read": true,
+   "ages": [
+    "6-36 мес"
+   ],
+   "baseline": true,
+   "brand": "Clementoni",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     466.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83653_3.jpg",
+   "name": "Набор мягких кубиков Clementoni Soft Clemmy Bag 20 шт.",
+   "old_price": 0.0,
+   "price": 466.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/271291-set-20-cuburi-moi-clementoni-clemmy-intr-o-geanta-17877"
   },
   "tl-20875": {
    "age_read": true,
@@ -22546,6 +24143,144 @@
    },
    "url": "https://www.toyland.md/ru/item/750497-set-de-stampilare-spin-master-kinetic-sand-stamp-n-roll-nisip-85-g-10670"
   },
+  "tl-20900": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Slime mart",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     370.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83879_8.jpg",
+   "name": "15913A Set de joaca cu slime Zuru Slime Mart Disney Shopping Bag - Briose Stitch",
+   "old_price": 0.0,
+   "price": 370.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/15913a-set-de-joaca-cu-slime-zuru-slime-mart-disney-shopping-bag-briose-stitch"
+  },
+  "tl-20901": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Slime mart",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     370.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83880_8.jpg",
+   "name": "15913B Set de joaca cu slime Zuru Slime Mart Disney Shopping Bag - Macaron Mouse",
+   "old_price": 0.0,
+   "price": 370.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/15913b-set-de-joaca-cu-slime-zuru-slime-mart-disney-shopping-bag-macaron-mouse"
+  },
+  "tl-20902": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Slime mart",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     370.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83881_8.jpg",
+   "name": "15913D Set de joaca cu slime Zuru Slime Mart Disney Shopping Bag - Gogosi Winnie",
+   "old_price": 0.0,
+   "price": 370.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/15913d-set-de-joaca-cu-slime-zuru-slime-mart-disney-shopping-bag-gogosi-winnie"
+  },
+  "tl-20903": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Slime mart",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     295.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83882_8.jpg",
+   "name": "15915A Set de joaca cu slime Zuru Slime Mart Shopping Bag S2 - Tort festiv*",
+   "old_price": 0.0,
+   "price": 295.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/15915a-set-de-joaca-cu-slime-zuru-slime-mart-shopping-bag-s2-tort-festiv"
+  },
+  "tl-20905": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Slime mart",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     295.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83884_8.jpg",
+   "name": "15915D Set de joaca cu slime Zuru Slime Mart Shopping Bag S2 - Betisoare de cascaval pane",
+   "old_price": 0.0,
+   "price": 295.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/15915d-set-de-joaca-cu-slime-zuru-slime-mart-shopping-bag-s2-betisoare-de-cascaval-pane"
+  },
+  "tl-20906": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Slime mart",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     295.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83885_6.jpg",
+   "name": "15915E Set de joaca cu slime Zuru Slime Mart Shopping Bag S2 - Tarta cu visine",
+   "old_price": 0.0,
+   "price": 295.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/15915e-set-de-joaca-cu-slime-zuru-slime-mart-shopping-bag-s2-tarta-cu-visine"
+  },
   "tl-20912": {
    "ages": [],
    "baseline": true,
@@ -22567,6 +24302,31 @@
     "Toyland: Детский супермаркет": "2026-12-20"
    },
    "url": "https://www.toyland.md/ru/item/bt1815c2z-set-de-joaca-battat-lite-magazin-de-inghetata-cu-accesorii"
+  },
+  "tl-20925": {
+   "age_read": true,
+   "ages": [
+    "6 мес+"
+   ],
+   "baseline": true,
+   "brand": "JELLY BLOX",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     480.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83714_5.jpg",
+   "name": "937839 Set senzorial Jelly Blox Lil Jellies Autobuz, 4 piese moi",
+   "old_price": 0.0,
+   "price": 480.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/937839-set-senzorial-jelly-blox-lil-jellies-autobuz-4-piese-moi"
   },
   "tl-20929": {
    "age_read": true,
@@ -22592,6 +24352,56 @@
     "Toyland: Музыкальные инструменты": "2026-12-20"
    },
    "url": "https://www.toyland.md/ru/item/928602im-microfon-interactiv-de-jucarie-k-pop-idol-cu-inregistrare-si-efecte-sonore"
+  },
+  "tl-20930": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Kiddi Smart",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     440.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83721_3.jpg",
+   "name": "162187 Joc educativ magnetic Kiddi Smart Numaratoare la ferma, cu stilou",
+   "old_price": 0.0,
+   "price": 440.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/162187-joc-educativ-magnetic-kiddi-smart-numaratoare-la-ferma-cu-stilou"
+  },
+  "tl-20931": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Kiddi Smart",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     440.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83722_3.jpg",
+   "name": "162101 Joc educativ magnetic Kiddi Smart Culorile marii, cu stilou",
+   "old_price": 0.0,
+   "price": 440.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/162101-joc-educativ-magnetic-kiddi-smart-culorile-marii-cu-stilou"
   },
   "tl-20979": {
    "ages": [],
@@ -22683,6 +24493,31 @@
     "Toyland: Пазлы": "2026-12-20"
    },
    "url": "https://www.toyland.md/ru/item/300691-puzzle-duo-cine-ce-mananca-24-elem"
+  },
+  "tl-21611": {
+   "age_read": true,
+   "ages": [
+    "4+"
+   ],
+   "baseline": true,
+   "brand": "NORIEL",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     401.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2045892_1.jpg",
+   "name": "S00005634 Joc creativ \"Invatam sa desenam\"",
+   "old_price": 0.0,
+   "price": 401.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/s00005634-joc-creativ-invatam-sa-desenam"
   },
   "tl-21886": {
    "age_read": true,
@@ -22853,6 +24688,31 @@
    },
    "url": "https://www.toyland.md/ru/item/e0623-muzicuta-invata-cu-lumina"
   },
+  "tl-22151": {
+   "age_read": true,
+   "ages": [
+    "3-6 лет"
+   ],
+   "baseline": true,
+   "brand": "HAPE",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     210.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2046575_1.jpg",
+   "name": "848099 Experiment stiintific \"Annie suparata\"",
+   "old_price": 0.0,
+   "price": 210.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/848099-experiment-stiintific-annie-suparata"
+  },
   "tl-22152": {
    "age_read": true,
    "ages": [
@@ -22877,6 +24737,75 @@
     "Toyland: Музыкальные инструменты": "2026-12-20"
    },
    "url": "https://www.toyland.md/ru/item/e8534-xilofon-catelusa-xenia"
+  },
+  "tl-22178": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Mideer",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     65.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2046613_1.jpg",
+   "name": "MD1246 Origami \"Geometrie Versatila\", Nivelul 2",
+   "old_price": 0.0,
+   "price": 65.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/md1246-origami-geometrie-versatila-nivelul-2"
+  },
+  "tl-22179": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Mideer",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     65.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2046614_1.jpg",
+   "name": "MD1242 Origami \"Geometrie Versatila\", Nivelul 1",
+   "old_price": 0.0,
+   "price": 65.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/md1242-origami-geometrie-versatila-nivelul-1"
+  },
+  "tl-22183": {
+   "age_read": true,
+   "ages": [
+    "5+"
+   ],
+   "baseline": true,
+   "brand": "Mideer",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     146.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2046627_1.jpg",
+   "name": "MD4118 Masti din hartie \"Petrecere in padure\"",
+   "old_price": 0.0,
+   "price": 146.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/md4118-masti-din-hartie-petrecere-in-padure"
   },
   "tl-22189": {
    "age_read": true,
@@ -22977,6 +24906,56 @@
     "Toyland: Кухни, посуда и техника": "2026-12-20"
    },
    "url": "https://www.toyland.md/ru/item/44212-set-de-joaca-legume-de-taiat"
+  },
+  "tl-22199": {
+   "age_read": true,
+   "ages": [
+    "1-3 лет"
+   ],
+   "baseline": true,
+   "brand": "PolarB",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     184.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2046667_1.jpg",
+   "name": "44024 Puzzle-cuburi \"Animalute\"",
+   "old_price": 0.0,
+   "price": 184.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/44024-puzzle-cuburi-animalute"
+  },
+  "tl-22204": {
+   "age_read": true,
+   "ages": [
+    "6-12 лет"
+   ],
+   "baseline": true,
+   "brand": "Dodo",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     367.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2046677_1.jpg",
+   "name": "300953 Set de creatie \"Chloe\"",
+   "old_price": 0.0,
+   "price": 367.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/300953-set-de-creatie-chloe"
   },
   "tl-22275": {
    "ages": [],
@@ -23110,6 +25089,28 @@
    },
    "url": "https://www.toyland.md/ru/item/47183z-set-de-plastilina-cu-forma-in-caldarusa"
   },
+  "tl-22348": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Toi-Toys",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     97.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2046895_1.jpg",
+   "name": "35171A Set pentru realizarea bratarilor \"Neon\"",
+   "old_price": 0.0,
+   "price": 97.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/35171a-set-pentru-realizarea-bratarilor-neon"
+  },
   "tl-22356": {
    "age_read": true,
    "ages": [
@@ -23209,6 +25210,81 @@
     "Toyland: Наборы по профессиям": "2026-12-20"
    },
    "url": "https://www.toyland.md/ru/item/29167-set-de-joc-unelte"
+  },
+  "tl-22366": {
+   "age_read": true,
+   "ages": [
+    "6-12 лет"
+   ],
+   "baseline": true,
+   "brand": "Essa Toys",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     231.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2046919_1.jpg",
+   "name": "MM2307 Set creativ cu accesorii pentru crearea bratarilor",
+   "old_price": 0.0,
+   "price": 231.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/mm2307-set-creativ-cu-accesorii-pentru-crearea-bratarilor"
+  },
+  "tl-22384": {
+   "age_read": true,
+   "ages": [
+    "3-6 лет"
+   ],
+   "baseline": true,
+   "brand": "Dodo",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     146.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2046939_1.jpg",
+   "name": "301047 Set de desen pentru calatorii \"Animale\"",
+   "old_price": 0.0,
+   "price": 146.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/301047-set-de-desen-pentru-calatorii-animale"
+  },
+  "tl-22385": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Dodo",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     146.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2046940_1.jpg",
+   "name": "301046 Set de desen pentru calatorii \"Transport\"",
+   "old_price": 0.0,
+   "price": 146.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/301046-set-de-desen-pentru-calatorii-transport"
   },
   "tl-22386": {
    "age_read": true,
@@ -23686,6 +25762,54 @@
    },
    "url": "https://www.toyland.md/ru/item/e1621-puzzle-tactil-animale-din-padure"
   },
+  "tl-22480": {
+   "age_read": true,
+   "ages": [
+    "1-3 лет"
+   ],
+   "baseline": true,
+   "brand": "HAPE",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     419.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2047092_1.jpg",
+   "name": "E0515 Sorter \"Casuta cu animale\"",
+   "old_price": 0.0,
+   "price": 419.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/e0515-sorter-casuta-cu-animale"
+  },
+  "tl-22481": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "HAPE",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     389.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2047093_1.jpg",
+   "name": "E0131 Blocuri din lemn cu margini de silicon, 10 buc.",
+   "old_price": 0.0,
+   "price": 389.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/e0131-blocuri-din-lemn-cu-margini-de-silicon-10-buc"
+  },
   "tl-22483": {
    "age_read": true,
    "ages": [
@@ -23711,6 +25835,78 @@
    },
    "url": "https://www.toyland.md/ru/item/e8536-puzzle-cu-animale-forme-geometrice"
   },
+  "tl-22485": {
+   "age_read": true,
+   "ages": [
+    "3-6 лет"
+   ],
+   "baseline": true,
+   "brand": "HAPE",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     210.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2047103_1.jpg",
+   "name": "848103 Experiment stiintific Gradinarul \"Gradinarul Monstru Capricios cu iarba - Mary\"",
+   "old_price": 0.0,
+   "price": 210.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/848103-experiment-stiintific-gradinarul-gradinarul-monstru-capricios-cu-iarba-mary"
+  },
+  "tl-22487": {
+   "ages": [],
+   "baseline": true,
+   "brand": "HAPE",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     820.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2047105_1.jpg",
+   "name": "800913 Sorter \"Cosul magic pentru cumparaturi\"",
+   "old_price": 0.0,
+   "price": 820.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/800913-sorter-cosul-magic-pentru-cumparaturi"
+  },
+  "tl-22493": {
+   "age_read": true,
+   "ages": [
+    "6-12 лет"
+   ],
+   "baseline": true,
+   "brand": "Essa Toys",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     264.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2047115_1.jpg",
+   "name": "708B-70 Set creativ \"Fa-ti singur: jucarii antistres\", 6 buc.",
+   "old_price": 0.0,
+   "price": 264.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/708b-70-set-creativ-fa-ti-singur-jucarii-antistres-6-buc"
+  },
   "tl-22517": {
    "age_read": true,
    "ages": [
@@ -23735,6 +25931,31 @@
     "Toyland: Наборы по профессиям": "2026-12-20"
    },
    "url": "https://www.toyland.md/ru/item/3288-a10-set-de-unelte-de-gradinarit-ajutorul-meu-cel-mai-bun"
+  },
+  "tl-22526": {
+   "age_read": true,
+   "ages": [
+    "6+"
+   ],
+   "baseline": true,
+   "brand": "Essa Toys",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     114.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2047154_1.jpg",
+   "name": "KSY894-1 DIY Ochelari (Fa-ti singur)",
+   "old_price": 0.0,
+   "price": 114.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/ksy894-1-diy-ochelari-fa-ti-singur"
   },
   "tl-22585": {
    "age_read": true,
@@ -23835,6 +26056,56 @@
     "Toyland: Пазлы": "2026-12-20"
    },
    "url": "https://www.toyland.md/ru/item/md1462-primul-puzzle-animalute-6-in-1"
+  },
+  "tl-22788": {
+   "age_read": true,
+   "ages": [
+    "12+"
+   ],
+   "baseline": true,
+   "brand": "BrushMe",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     221.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048077_1.jpg",
+   "name": "BSB0020FC BSB0030FC BSB0019FC BSB0025FC BSB0022FC BSB0029FC BSB0028FC BSB0021FC BSB0031FC BSB0024FC BSB0016FC BSB0014FC BSB0010FC Pictura pe numere 40*50 сm (panza neagra/fara cutie) - Misterele din adancuri",
+   "old_price": 0.0,
+   "price": 221.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/bsb0020fc-bsb0030fc-bsb0019fc-bsb0025fc-bsb0022fc-bsb0029fc-bsb0028fc-bsb0021fc-bsb0031fc-bsb0024fc-bsb0016fc-bsb0014fc-bsb0010fc-pictura-pe-numere-4050-sm-panza-neagrafara-cutie-misterele-din-adancuri"
+  },
+  "tl-22792": {
+   "age_read": true,
+   "ages": [
+    "3-6 лет"
+   ],
+   "baseline": true,
+   "brand": "HAPE",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     210.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048103_1.jpg",
+   "name": "848098 Experiment stiintific \"Hank fericit\"",
+   "old_price": 0.0,
+   "price": 210.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/848098-experiment-stiintific-hank-fericit"
   },
   "tl-22802": {
    "ages": [],
@@ -24078,6 +26349,53 @@
    },
    "url": "https://www.toyland.md/ru/item/750312-set-de-joaca-rubble-crew-atelierul-lui-rubble-spin-master-6067082-figurina-unelte-si-nisip-kinetic"
   },
+  "tl-23149": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Maximus",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     77.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048897_1.jpg",
+   "name": "MX5473 Set de joc \"Mozaica-puzzle\" 40 elem.",
+   "old_price": 0.0,
+   "price": 77.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/mx5473-set-de-joc-mozaica-puzzle-40-elem"
+  },
+  "tl-23217": {
+   "age_read": true,
+   "ages": [
+    "1-3 лет"
+   ],
+   "baseline": true,
+   "brand": "HTI",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     273.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2047659_1.jpg",
+   "name": "1500029 Tableta \"Purcelusa Peppa\"",
+   "old_price": 0.0,
+   "price": 273.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/1500029-tableta-purcelusa-peppa"
+  },
   "tl-23230": {
    "age_read": true,
    "ages": [
@@ -24215,6 +26533,53 @@
     "Toyland: Пазлы": "2026-12-20"
    },
    "url": "https://www.toyland.md/ru/item/200535-puzzle-gata-de-actiune-seria-patrula-catelusilor"
+  },
+  "tl-23349": {
+   "age_read": true,
+   "ages": [
+    "1-3 лет"
+   ],
+   "baseline": true,
+   "brand": "Hola Toys",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     202.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048151_1.jpg",
+   "name": "E7990 Jucarie de dezvoltare sorter \"Cub logic\"",
+   "old_price": 0.0,
+   "price": 202.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/e7990-jucarie-de-dezvoltare-sorter-cub-logic"
+  },
+  "tl-23432": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Dodo",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     87.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048308_1.jpg",
+   "name": "200193 Set de gravuri \"Racer, Marshal si Tough Guy\", seria Patrula catelusilor",
+   "old_price": 0.0,
+   "price": 87.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/200193-set-de-gravuri-racer-marshal-si-tough-guy-seria-patrula-catelusilor"
   },
   "tl-23435": {
    "age_read": true,
@@ -24418,6 +26783,31 @@
    },
    "url": "https://www.toyland.md/ru/item/200496-puzzle-dinastia-de-vrajitori-draco-seria-harry-potter-250-elem"
   },
+  "tl-23455": {
+   "age_read": true,
+   "ages": [
+    "3-6 лет"
+   ],
+   "baseline": true,
+   "brand": "VIGA",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     458.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048346_1.jpg",
+   "name": "50642 Setul de joc din lemn \"Mozaic magnetic\" de la Viga",
+   "old_price": 0.0,
+   "price": 458.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/50642-setul-de-joc-din-lemn-mozaic-magnetic-de-la-viga"
+  },
   "tl-23464": {
    "ages": [],
    "baseline": true,
@@ -24490,6 +26880,179 @@
    },
    "url": "https://www.toyland.md/ru/item/md1092-xilofon-pentru-copii"
   },
+  "tl-23517": {
+   "age_read": true,
+   "ages": [
+    "3-6 лет"
+   ],
+   "baseline": true,
+   "brand": "Mideer",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     289.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048456_1.jpg",
+   "name": "MD6397 Set de constructie magnetic \"Forme geometrice\", (nuante reci, 20 buc.)",
+   "old_price": 0.0,
+   "price": 289.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Магнитные конструкторы": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/md6397-set-de-constructie-magnetic-forme-geometrice-nuante-reci-20-buc"
+  },
+  "tl-23518": {
+   "age_read": true,
+   "ages": [
+    "6-12 лет"
+   ],
+   "baseline": true,
+   "brand": "Mideer",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     248.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048460_1.jpg",
+   "name": "MD0129 Set de experimente stiintifice \"Oceanul fantastic\"",
+   "old_price": 0.0,
+   "price": 248.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/md0129-set-de-experimente-stiintifice-oceanul-fantastic"
+  },
+  "tl-23519": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Mideer",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     280.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048461_1.jpg",
+   "name": "MD0174 Set creativ pentru fabricarea sapunului",
+   "old_price": 0.0,
+   "price": 280.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/md0174-set-creativ-pentru-fabricarea-sapunului"
+  },
+  "tl-23520": {
+   "age_read": true,
+   "ages": [
+    "6-12 лет"
+   ],
+   "baseline": true,
+   "brand": "Mideer",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     375.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048462_1.jpg",
+   "name": "MD0178 Setul micului arheolog \"Revelarea Triceratopsului\"",
+   "old_price": 0.0,
+   "price": 375.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/md0178-setul-micului-arheolog-revelarea-triceratopsului"
+  },
+  "tl-23521": {
+   "age_read": true,
+   "ages": [
+    "6-12 лет"
+   ],
+   "baseline": true,
+   "brand": "Mideer",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     375.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048463_1.jpg",
+   "name": "MD0177 Setul micului arheolog \"Revelarea Apatosaurului\"",
+   "old_price": 0.0,
+   "price": 375.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/md0177-setul-micului-arheolog-revelarea-apatosaurului"
+  },
+  "tl-23522": {
+   "age_read": true,
+   "ages": [
+    "6-12 лет"
+   ],
+   "baseline": true,
+   "brand": "Mideer",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     375.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048464_1.jpg",
+   "name": "MD0176 Setul micului arheolog \"Revelarea Pterosaurului\"",
+   "old_price": 0.0,
+   "price": 375.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/md0176-setul-micului-arheolog-revelarea-pterosaurului"
+  },
+  "tl-23523": {
+   "age_read": true,
+   "ages": [
+    "6-12 лет"
+   ],
+   "baseline": true,
+   "brand": "Mideer",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     538.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048466_1.jpg",
+   "name": "MD0138 Set pentru experimente stiintifice \"Laborator spa\"",
+   "old_price": 0.0,
+   "price": 538.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/md0138-set-pentru-experimente-stiintifice-laborator-spa"
+  },
   "tl-23538": {
    "age_read": true,
    "ages": [
@@ -24514,6 +27077,31 @@
     "Toyland: Музыкальные инструменты": "2026-12-20"
    },
    "url": "https://www.toyland.md/ru/item/5006-microfon-roz-cu-25-melodii"
+  },
+  "tl-23540": {
+   "age_read": true,
+   "ages": [
+    "3-6 лет"
+   ],
+   "baseline": true,
+   "brand": "Essa Toys",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     203.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048656_1.jpg",
+   "name": "K9866A Set pentru creativitate cu margele \"Rucsacul fermecat\"",
+   "old_price": 0.0,
+   "price": 203.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/k9866a-set-pentru-creativitate-cu-margele-rucsacul-fermecat"
   },
   "tl-23545": {
    "age_read": true,
@@ -24678,6 +27266,28 @@
    },
    "url": "https://www.toyland.md/ru/item/e1627-puzzle-alfabet-din-lemn-parada-animalelor"
   },
+  "tl-23582": {
+   "ages": [],
+   "baseline": true,
+   "brand": "HAPE",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     3236.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048722_1.jpg",
+   "name": "E1073 Cub Montessori educativ \"Exploreaza si invata\"",
+   "old_price": 0.0,
+   "price": 3236.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/e1073-cub-montessori-educativ-exploreaza-si-invata"
+  },
   "tl-23588": {
    "age_read": true,
    "ages": [
@@ -24702,6 +27312,53 @@
     "Toyland: Пазлы": "2026-12-20"
    },
    "url": "https://www.toyland.md/ru/item/44674-joc-de-puzzle-antinomic-24-elem"
+  },
+  "tl-23615": {
+   "age_read": true,
+   "ages": [
+    "12+"
+   ],
+   "baseline": true,
+   "brand": "BrushMe",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     221.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048789_1.jpg",
+   "name": "PGX37951FC PGX37565FC Pictura pe numere 40*50 сm (fara cutie) PREMIUM - Femeie in rosu",
+   "old_price": 0.0,
+   "price": 221.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/pgx37951fc-pgx37565fc-pictura-pe-numere-4050-sm-fara-cutie-premium-femeie-in-rosu"
+  },
+  "tl-23624": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Maximus",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     46.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048798_1.jpg",
+   "name": "MX5303 Set de joc \"Mozaica pentru cei mai mici\" 30 elem.",
+   "old_price": 0.0,
+   "price": 46.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/mx5303-set-de-joc-mozaica-pentru-cei-mai-mici-30-elem"
   },
   "tl-23666": {
    "age_read": true,
@@ -24773,6 +27430,213 @@
    },
    "url": "https://www.toyland.md/ru/item/mx5118-set-de-instrumente-mesterul-vesel"
   },
+  "tl-23700": {
+   "age_read": true,
+   "ages": [
+    "1-3 лет"
+   ],
+   "baseline": true,
+   "brand": "Maximus",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     114.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048888_1.jpg",
+   "name": "MX5336 Jucarie-sorter \"Sfera 3D roz\" 12 elem.",
+   "old_price": 0.0,
+   "price": 114.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/mx5336-jucarie-sorter-sfera-3d-roz-12-elem"
+  },
+  "tl-23701": {
+   "age_read": true,
+   "ages": [
+    "1-3 лет"
+   ],
+   "baseline": true,
+   "brand": "Maximus",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     101.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048889_1.jpg",
+   "name": "MX5334 Jucarie-sorter \"Cub roz\" 12 elem.",
+   "old_price": 0.0,
+   "price": 101.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/mx5334-jucarie-sorter-cub-roz-12-elem"
+  },
+  "tl-23702": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Maximus",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     54.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048890_1.jpg",
+   "name": "MX9012 Jucarie-sorter \"Cubul logic\" din 12 elem.",
+   "old_price": 0.0,
+   "price": 54.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/mx9012-jucarie-sorter-cubul-logic-din-12-elem"
+  },
+  "tl-23705": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Maximus",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     82.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048893_1.jpg",
+   "name": "MX5307 Set de joc \"Mozaica-puzzle\" 60 elem.",
+   "old_price": 0.0,
+   "price": 82.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/mx5307-set-de-joc-mozaica-puzzle-60-elem"
+  },
+  "tl-23706": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Maximus",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     55.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048894_1.jpg",
+   "name": "MX5306 Set de joc \"Mozaica-puzzle\" 40 elem.",
+   "old_price": 0.0,
+   "price": 55.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/mx5306-set-de-joc-mozaica-puzzle-40-elem"
+  },
+  "tl-23708": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Maximus",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     49.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048898_1.jpg",
+   "name": "MX5304 Set de joc \"Mozaica 1/2 pentru micuti\" 175 elem.",
+   "old_price": 0.0,
+   "price": 49.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/mx5304-set-de-joc-mozaica-12-pentru-micuti-175-elem"
+  },
+  "tl-23709": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Maximus",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     75.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048899_1.jpg",
+   "name": "MX5131 Set de joc mozaica \"Fluturas\" 54 elem.",
+   "old_price": 0.0,
+   "price": 75.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/mx5131-set-de-joc-mozaica-fluturas-54-elem"
+  },
+  "tl-23710": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Maximus",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     97.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048900_1.jpg",
+   "name": "MX5232 Set de joc in valiza \"Mozaica pentru micuti\" 350 elem.",
+   "old_price": 0.0,
+   "price": 97.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/mx5232-set-de-joc-in-valiza-mozaica-pentru-micuti-350-elem"
+  },
+  "tl-23713": {
+   "age_read": true,
+   "ages": [
+    "3-6 лет"
+   ],
+   "baseline": true,
+   "brand": "Maximus",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     188.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048903_1.jpg",
+   "name": "MX5422 Set de joc cu mozaica \"Art Puzzle\"",
+   "old_price": 0.0,
+   "price": 188.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/mx5422-set-de-joc-cu-mozaica-art-puzzle"
+  },
   "tl-23919": {
    "age_read": true,
    "ages": [
@@ -24822,6 +27686,328 @@
     "Toyland: Пазлы": "2026-12-20"
    },
    "url": "https://www.toyland.md/ru/item/s01003022-puzzle-fructe-si-legume-36-elem"
+  },
+  "tl-24152": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Mideer",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     91.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2047867_1.jpg",
+   "name": "MD1244 Set de Stickere Gelatinoase Reutilizabile \"Oras Aglomerat al Animalelor\"",
+   "old_price": 0.0,
+   "price": 91.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/md1244-set-de-stickere-gelatinoase-reutilizabile-oras-aglomerat-al-animalelor"
+  },
+  "tl-24220": {
+   "age_read": true,
+   "ages": [
+    "4+"
+   ],
+   "baseline": true,
+   "brand": "HAPE",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     360.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048056_1.jpg",
+   "name": "E1078 Set magnetic \"Expeditia pe Marte\"",
+   "old_price": 0.0,
+   "price": 360.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/e1078-set-magnetic-expeditia-pe-marte"
+  },
+  "tl-24238": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "HAPE",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     309.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048090_1.jpg",
+   "name": "E1069 Set pentru desen \"Amestec de culori\"",
+   "old_price": 0.0,
+   "price": 309.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/e1069-set-pentru-desen-amestec-de-culori"
+  },
+  "tl-24239": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "HAPE",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     297.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048091_1.jpg",
+   "name": "E1068 Set pentru desen si creativitate \"Desenare cu creta\"",
+   "old_price": 0.0,
+   "price": 297.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/e1068-set-pentru-desen-si-creativitate-desenare-cu-creta"
+  },
+  "tl-24241": {
+   "age_read": true,
+   "ages": [
+    "1-3 лет"
+   ],
+   "baseline": true,
+   "brand": "HAPE",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     400.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048094_1.jpg",
+   "name": "E0516 Sorter din lemn \"Forme\"",
+   "old_price": 0.0,
+   "price": 400.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/e0516-sorter-din-lemn-forme"
+  },
+  "tl-24242": {
+   "age_read": true,
+   "ages": [
+    "2+"
+   ],
+   "baseline": true,
+   "brand": "HAPE",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     340.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048096_1.jpg",
+   "name": "E0490 Piramida din lemn \"Ursulet polar\"",
+   "old_price": 0.0,
+   "price": 340.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/e0490-piramida-din-lemn-ursulet-polar"
+  },
+  "tl-24245": {
+   "age_read": true,
+   "ages": [
+    "3-6 лет"
+   ],
+   "baseline": true,
+   "brand": "HAPE",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     210.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048102_1.jpg",
+   "name": "848100 Experiment stiintific \"Sam Infricosator\"",
+   "old_price": 0.0,
+   "price": 210.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/848100-experiment-stiintific-sam-infricosator"
+  },
+  "tl-24260": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Mideer",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     196.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048488_1.jpg",
+   "name": "MD6301 Set de instrumente pentru pictura",
+   "old_price": 0.0,
+   "price": 196.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/md6301-set-de-instrumente-pentru-pictura"
+  },
+  "tl-24261": {
+   "age_read": true,
+   "ages": [
+    "3-6 лет"
+   ],
+   "baseline": true,
+   "brand": "Mideer",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     166.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048489_1.jpg",
+   "name": "CT6359 Set de creatie \"Inventeaza-ti primul basm\"",
+   "old_price": 0.0,
+   "price": 166.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/ct6359-set-de-creatie-inventeaza-ti-primul-basm"
+  },
+  "tl-24262": {
+   "age_read": true,
+   "ages": [
+    "5+"
+   ],
+   "baseline": true,
+   "brand": "Mideer",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     200.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048490_1.jpg",
+   "name": "MD2206 Setul micului designer \"Legenda cautatorului\"",
+   "old_price": 0.0,
+   "price": 200.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/md2206-setul-micului-designer-legenda-cautatorului"
+  },
+  "tl-24267": {
+   "age_read": true,
+   "ages": [
+    "3-6 лет"
+   ],
+   "baseline": true,
+   "brand": "Mideer",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     493.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048499_1.jpg",
+   "name": "MD6362 Set de creatie \"Rochii pentru printesa\"",
+   "old_price": 0.0,
+   "price": 493.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/md6362-set-de-creatie-rochii-pentru-printesa"
+  },
+  "tl-24289": {
+   "age_read": true,
+   "ages": [
+    "3-6 лет"
+   ],
+   "baseline": true,
+   "brand": "Mideer",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     259.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048531_1.jpg",
+   "name": "MD1039 Set de joaca magnetic \"Vestiar\", 50 elem.",
+   "old_price": 0.0,
+   "price": 259.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/md1039-set-de-joaca-magnetic-vestiar-50-elem"
+  },
+  "tl-24290": {
+   "age_read": true,
+   "ages": [
+    "3-6 лет"
+   ],
+   "baseline": true,
+   "brand": "Mideer",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     284.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048532_1.jpg",
+   "name": "MD1038 Set de joaca magnetic \"Fata amuzanta\"",
+   "old_price": 0.0,
+   "price": 284.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/md1038-set-de-joaca-magnetic-fata-amuzanta"
   },
   "tl-24291": {
    "ages": [],
@@ -25296,6 +28482,31 @@
    },
    "url": "https://www.toyland.md/ru/item/md3275-puzzle-paradisul-piersicului-serie-de-buzunar-216-elem"
   },
+  "tl-24329": {
+   "age_read": true,
+   "ages": [
+    "3-6 лет"
+   ],
+   "baseline": true,
+   "brand": "Essa Toys",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     221.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2048590_1.jpg",
+   "name": "MBK-515 Set pentru creativitate cu fire",
+   "old_price": 0.0,
+   "price": 221.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/mbk-515-set-pentru-creativitate-cu-fire"
+  },
   "tl-24365": {
    "age_read": true,
    "ages": [],
@@ -25634,6 +28845,31 @@
    },
    "url": "https://www.toyland.md/ru/item/44071-puzzle-din-lemn-numere-si-animale"
   },
+  "tl-24400": {
+   "age_read": true,
+   "ages": [
+    "1-3 лет"
+   ],
+   "baseline": true,
+   "brand": "PolarB",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     339.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2049039_1.jpg",
+   "name": "44041 Jucarie-sorter de tras, cu siret \"Camion cu cifre si forme\"",
+   "old_price": 0.0,
+   "price": 339.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/44041-jucarie-sorter-de-tras-cu-siret-camion-cu-cifre-si-forme"
+  },
   "tl-24444": {
    "age_read": true,
    "ages": [
@@ -25681,6 +28917,53 @@
    },
    "url": "https://www.toyland.md/ru/item/b001-4-set-de-joc-primul-meu-mecanic-auto-59-piese"
   },
+  "tl-3633": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "L.O.L. Surprise!",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     128.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img51045_2.jpg",
+   "name": "Набор наклеек с блёстками серии L.O.L SURPRISE! - Глиттер",
+   "old_price": 0.0,
+   "price": 128.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/14191s-nabor-nakleek-s-blestkami-serii-lol-surprise-glitter"
+  },
+  "tl-4157": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Ses Creative",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     245.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img52107_4.jpg",
+   "name": "Развивающая игрушка - DYNO IN EGG (4 в ассортименте)",
+   "old_price": 0.0,
+   "price": 245.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20",
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/25063s-razvivayushchaya-igrushka-dyno-in-egg-4-v-assortimente"
+  },
   "tl-4442": {
    "age_read": true,
    "ages": [],
@@ -25704,6 +28987,31 @@
    },
    "url": "https://www.toyland.md/ru/item/rk1202-05-myagkie-pazly-monstry-roter-kafer-vladi-toys"
   },
+  "tl-4807": {
+   "age_read": true,
+   "ages": [
+    "4+"
+   ],
+   "baseline": true,
+   "brand": "3Doodler Start",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     170.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img51015_1.jpg",
+   "name": "3DS-ECO06-ORANGE-24 Set de tije 3Doodler Start",
+   "old_price": 0.0,
+   "price": 170.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/3ds-eco06-orange-24-set-de-tije-3doodler-start"
+  },
   "tl-6412": {
    "age_read": true,
    "ages": [],
@@ -25726,6 +29034,169 @@
     "Toyland: Музыкальные инструменты": "2026-12-20"
    },
    "url": "https://www.toyland.md/ru/item/muzykalnaya-igrushka-kvakvafon-s2"
+  },
+  "tl-6471": {
+   "age_read": true,
+   "ages": [
+    "7+"
+   ],
+   "baseline": true,
+   "brand": "Nebulous Stars",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     339.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img53880_3.jpg",
+   "name": "Nebulous Stars Альбом для творчества \"Затмение\"",
+   "old_price": 0.0,
+   "price": 339.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/11121-creative-sketchbook-zentangle-black-pages-eclipsia"
+  },
+  "tl-6619": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Magneticus",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     360.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img54024_4.jpg",
+   "name": "Конструктор Magneticus - \"Пожарная машина\"",
+   "old_price": 0.0,
+   "price": 360.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/blo-002-01-magneticus-constructorauto-pompieri"
+  },
+  "tl-6624": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Magneticus",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     350.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img54029_6.jpg",
+   "name": "Magneticus Набор для творчества \"Английский алфавит, цифры\"",
+   "old_price": 0.0,
+   "price": 350.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/ma-085-magneticus-set-creatie-alfabetul-englez-cifre"
+  },
+  "tl-6632": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Magneticus",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     75.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img54037_5.jpg",
+   "name": "Magneticus Набор для творчества \"Миди цветочная мозаика\"",
+   "old_price": 0.0,
+   "price": 75.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/mm-012-magneticus-set-creatie-midi-mozayka-flori"
+  },
+  "tl-6640": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Magneticus",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     90.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img54046_3.jpg",
+   "name": "Магнитная конструкция \"Лодочка\"",
+   "old_price": 0.0,
+   "price": 90.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/tcn-007-magneticus-constructorbarca"
+  },
+  "tl-6653": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Magneticus",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     310.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img54124_4.jpg",
+   "name": "Набор для творчества Magneticus \"Логика\"",
+   "old_price": 0.0,
+   "price": 310.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/pol-013-magneticus-set-creatie-logica"
+  },
+  "tl-754": {
+   "age_read": true,
+   "ages": [
+    "8+"
+   ],
+   "baseline": true,
+   "brand": "3Doodler Start",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     170.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img41255_1.jpg",
+   "name": "3DS-ECO08-GRAY-24 3D-PIX Набор стержней (серый 24 шт)",
+   "old_price": 0.0,
+   "price": 170.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/3ds-eco08-grey-24-set-de-tije-pentru-3d-pix-3doodler-start-gri-24-buc"
   },
   "tl-809": {
    "age_read": true,
@@ -25752,6 +29223,103 @@
    },
    "url": "https://www.toyland.md/ru/item/bx1206z-jucarie-muzicala-caine-chitarist-sunet"
   },
+  "tl-814": {
+   "age_read": true,
+   "ages": [
+    "6 мес+"
+   ],
+   "baseline": true,
+   "brand": "Battat",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     510.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img41428_6.jpg",
+   "name": "Развивающие силиконовые кубики - ПОСЧИТАЙ-КА!",
+   "old_price": 0.0,
+   "price": 510.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/bx1002z-jucarie-educationala-cuburi-de-silicon-numaratoarea-vesela-10-cuburi-in-poseta"
+  },
+  "tl-821": {
+   "age_read": true,
+   "ages": [
+    "4+"
+   ],
+   "baseline": true,
+   "brand": "Battat",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     410.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img41436_4.jpg",
+   "name": "Набор для изготовления украшений Поп-Арт (150 деталей)",
+   "old_price": 0.0,
+   "price": 410.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/bx1373z-set-pentru-confectionarea-bijuteriilor-pop-art-150-articole-in-tub"
+  },
+  "tl-822": {
+   "age_read": true,
+   "ages": [
+    "6 мес+"
+   ],
+   "baseline": true,
+   "brand": "Battat",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     510.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img41437_2.jpg",
+   "name": "BX1384Z Игровой набор - сортер-лабиринт СОВУШКА УГУ-ГУ",
+   "old_price": 0.0,
+   "price": 510.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/bx1384z-labirint-sorter-bufnita-ugu-gu-sunet"
+  },
+  "tl-8533": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Unika toy",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     25.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img58083_2.jpg",
+   "name": "Набор эластичных лент для ткацкого станка pentru bratari 300buc",
+   "old_price": 0.0,
+   "price": 25.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/902047-pentru-bratari-300buc"
+  },
   "tl-8537": {
    "age_read": true,
    "ages": [
@@ -25776,6 +29344,76 @@
     "Toyland: Наборы по профессиям": "2026-12-20"
    },
    "url": "https://www.toyland.md/ru/item/911773-igrushka-binok"
+  },
+  "tl-9404": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Battat",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     470.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img60334_3.jpg",
+   "name": "Игровой набор-сортер - Грузовик Сафари (цвет море)",
+   "old_price": 0.0,
+   "price": 470.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/bx2024z-igrovoy-nabor-sorter-gruzovik-safari-tsvet-more"
+  },
+  "tl-9487": {
+   "age_read": true,
+   "ages": [
+    "6 мес+"
+   ],
+   "baseline": true,
+   "brand": "Clementoni",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     480.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img60421_3.jpg",
+   "name": "Набор мягких блоков CLEMMY АВТОМОБИЛЬ 17315",
+   "old_price": 0.0,
+   "price": 480.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/270664-nabor-myagkikh-blokov-clemmy-avtomobilb-17315"
+  },
+  "tl-9509": {
+   "ages": [],
+   "baseline": true,
+   "brand": "SCENTOS",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     25.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img60539_4.jpg",
+   "name": "Набор ароматических маркеров со штампом 2 шт. Аромат разных цветов",
+   "old_price": 0.0,
+   "price": 25.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/11637-2-nabor-aromaticheskikh-markerov-so-shtampom-2-sht-aromat-raznykh-tsvetov"
   },
   "tl-9588": {
    "age_read": true,
@@ -25947,6 +29585,54 @@
     "Toyland: Пазлы": "2026-12-20"
    },
    "url": "https://www.toyland.md/ru/item/9-ll229-derevyannyy-pazl-transport-6-detaley-lucy-leo"
+  },
+  "tl-9849": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Paradiso Toys",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     215.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img61343_2.jpg",
+   "name": "Набор средних блоков для сборки в сумке 50 шт.",
+   "old_price": 0.0,
+   "price": 215.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Развивающие": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/t00165-nabor-srednikh-blokov-dlya-sborki-v-sumke-50-sht"
+  },
+  "tl-9865": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Jocuri Educative",
+   "code": "",
+   "first_seen": "2026-12-20",
+   "history": [
+    [
+     "2026-12-20",
+     380.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img60625_3.jpg",
+   "name": "BILDITS СТРОИТЕЛЬНАЯ ИГРУШКА",
+   "old_price": 0.0,
+   "price": 380.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Творчество": "2026-12-20"
+   },
+   "url": "https://www.toyland.md/ru/item/bildits-stroitelbnaya-igrushka"
   },
   "tl-9950": {
    "ages": [],
@@ -131829,10 +135515,6 @@
    "url": "https://toystoys.md/ru/catalog-produse/carte-magnetica-adnacul-marii-janod/"
   }
  },
- "updated": "2026-12-20T19:55+00:00",
- "warnings": [
-  "Toyland: Развивающие: не обновилось, показаны прошлые данные",
-  "Toyland: Творчество: не обновилось, показаны прошлые данные",
-  "Toyland: Магнитные конструкторы: не обновилось, показаны прошлые данные"
- ]
+ "updated": "2026-12-20T20:29+00:00",
+ "warnings": []
 }
