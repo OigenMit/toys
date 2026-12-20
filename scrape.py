@@ -26,8 +26,11 @@ TOYS_API = TOYS_SITE + "/ru/wp-json/wc/store/v1/products"
 LAND_SHOP = "Toyland"
 LAND_SITE = "https://www.toyland.md"
 SHOP_DELAY = 2
+RETRY_PAUSE = 60  # секунд перед повтором категорий с ошибкой
 SHOPS = {"tt": TOYS_SHOP, "tl": LAND_SHOP}  # начало номера товара -> магазин
 HISTORY_DAYS = 30
+PUZZLES = "Пазлы"
+PUZZLE_WORD = re.compile(r"пазл|puzzle", re.I)  # такие игрушки всегда в категории «Пазлы»
 
 CARD = re.compile(r"listing__no-spinner-card\">\s*<product-card :product='(?=\{)")
 AGE_FILTER = re.compile(
@@ -98,8 +101,8 @@ def parse_age_filters(page):
 
 
 class Client:
-    def __init__(self, delay):
-        self.delay, self.last, self.count = delay, 0.0, 0
+    def __init__(self, delay, timeout=40):
+        self.delay, self.timeout, self.last, self.count = delay, timeout, 0.0, 0
 
     def get(self, url):
         error = None
@@ -111,7 +114,7 @@ class Client:
                 req = urllib.request.Request(url, headers={
                     "User-Agent": "Mozilla/5.0 (compatible; ToyWatch/1.0)",
                     "Accept-Language": "ru"})
-                with urllib.request.urlopen(req, timeout=40) as r:
+                with urllib.request.urlopen(req, timeout=self.timeout) as r:
                     return r.read().decode("utf-8", "replace")
             except OSError as e:
                 error = e
@@ -389,6 +392,8 @@ def select(state, cfg, today):
                if any(c in by_name and day == state["categories"][c]["last_ok"]
                       for c, day in p["seen"].items())}
     same = same_toys(current)
+    puzzle_max = min([c["max_pieces"] for c in cfg["categories"]
+                      if c["name"] == PUZZLES and c.get("max_pieces")] or [float("inf")])
     out = []
     for uid, p in current.items():
         twins = [(shop_of(u), current[u]) for u in same.get(uid, [])]
@@ -398,7 +403,10 @@ def select(state, cfg, today):
                 and price_ok(p["price"], by_name[c], cfg)
                 and pieces(p["name"]) <= (by_name[c].get("max_pieces") or float("inf"))
                 and (pieces(p["name"]) or not by_name[c].get("need_pieces"))]
-        if (not cats
+        names = {by_name[c]["name"] for c in cats}
+        if cats and PUZZLE_WORD.search(p["name"]):
+            names = {PUZZLES}
+        if (not cats or (names == {PUZZLES} and pieces(p["name"]) > puzzle_max)
                 or not (any(age_ok(a, cfg["age_from"], cfg["age_to"]) for a in ages)
                         or (not ages and no_age_ok.intersection(cats)))
                 or excluded(p["name"], p["brand"], cfg)
@@ -410,7 +418,7 @@ def select(state, cfg, today):
             "id": uid, "name": p["name"], "brand": p["brand"], "url": p["url"], "image": p["image"],
             "ages": ages, "price": p["price"], "before": before if off else 0,
             "off": off, "until": p["sale_until"] if off else "",
-            "cats": sorted({by_name[c]["name"] for c in cats}),
+            "cats": sorted(names),
             "shop": shop_of(uid), "other": [[shop, t["price"]] for shop, t in twins], "first": p["first_seen"],
             "new": not p["baseline"] and p["first_seen"] >= oldest_new})
     out.sort(key=lambda p: (p["new"], p["first"] if p["new"] else "", p["off"], bool(p["ages"])),
@@ -443,8 +451,10 @@ def main():
     today = now.date().isoformat()
     if "--build" not in sys.argv:
         client, warnings = Client(cfg["delay_seconds"]), []
-        toys, land = Client(SHOP_DELAY), Client(SHOP_DELAY)
-        for c in cfg["categories"]:
+        # сайт Toyland иногда долго отвечает на первые запросы
+        toys, land = Client(SHOP_DELAY), Client(SHOP_DELAY, timeout=90)
+
+        def update(c):
             key = category_key(c)
             print(key, flush=True)
             try:
@@ -463,9 +473,17 @@ def main():
                                        % (len(found), before))
                 merge(state, key, found, today)
                 state["categories"][key].update(total=total, no_age=no_age)
+                return True
             except Exception as e:  # сбой одной категории не мешает остальным
                 print("  ОШИБКА:", e, flush=True)
-                warnings.append("%s: не обновилось, показаны прошлые данные" % key)
+                return False
+
+        failed = [c for c in cfg["categories"] if not update(c)]
+        if failed:
+            print("Повтор категорий с ошибкой", flush=True)
+            time.sleep(RETRY_PAUSE)
+            failed = [c for c in failed if not update(c)]
+        warnings = ["%s: не обновилось, показаны прошлые данные" % category_key(c) for c in failed]
         state["warnings"] = warnings
         if len(warnings) < len(cfg["categories"]):
             state["updated"] = now.isoformat(timespec="minutes")
