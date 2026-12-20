@@ -17,14 +17,18 @@ h1{font-size:22px;margin:4px 0}
 .dim{color:var(--dim);font-size:14px;margin:0}
 .warn{border:1px solid var(--sale);color:var(--sale);border-radius:8px;padding:8px 12px;margin:10px 0 0;font-size:14px}
 nav{position:sticky;top:0;z-index:1;background:var(--bg);border-bottom:1px solid var(--line)}
-.tabs{max-width:1000px;margin:auto;display:flex;padding:8px 16px;gap:8px}
-.tabs button{flex:1;min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--text);font:inherit;cursor:pointer}
+.tabs{max-width:1000px;margin:auto;display:flex;padding:8px 16px;gap:6px}
+.tabs button{flex:1 1 auto;min-height:44px;padding:0 4px;font-size:15px!important;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--text);font:inherit;cursor:pointer}
 .tabs button[aria-pressed=true]{background:var(--accent);color:var(--on);border-color:var(--accent);font-weight:600}
-.tools{display:flex;gap:8px;margin-bottom:12px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
 select{flex:1;min-width:0;min-height:44px;font:inherit;padding:0 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--text)}
 .count{margin-bottom:10px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:12px}
-.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;color:inherit;text-decoration:none}
+.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.card a{display:flex;flex-direction:column;flex:1;color:inherit;text-decoration:none}
+.hide{min-height:44px;border:0;border-top:1px solid var(--line);background:none;color:var(--dim);font:inherit;font-size:15px;cursor:pointer}
+.toast{position:fixed;left:16px;right:16px;bottom:16px;z-index:2;max-width:420px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:4px 8px 4px 16px;border-radius:10px;background:var(--text);color:var(--bg)}
+.toast button{min-height:44px;padding:0 12px;border:0;background:none;color:inherit;font:inherit;font-weight:700;text-decoration:underline;cursor:pointer}
 .card img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff}
 .body{padding:10px;display:flex;flex-direction:column;gap:4px;flex:1}
 .name{font-size:15px;overflow-wrap:anywhere}
@@ -33,7 +37,7 @@ select{flex:1;min-width:0;min-height:44px;font:inherit;padding:0 8px;border:1px 
 .tag{font-size:14px;font-weight:600;color:var(--accent)}
 .tag.sale{color:var(--sale)}
 .more{display:block;width:100%;min-height:48px;margin:16px 0;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--text);font:inherit;cursor:pointer}
-:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
 </style>
 </head>
 <body>
@@ -41,6 +45,7 @@ select{flex:1;min-width:0;min-height:44px;font:inherit;padding:0 8px;border:1px 
 <nav><div class="tabs" id="tabs"></div></nav>
 <main>
 <div class="tools">
+<select id="shop" aria-label="Магазин" style="flex-basis:100%"></select>
 <select id="cat" aria-label="Категория"></select>
 <select id="sort" aria-label="Сортировка"><option value="">Сначала новые</option><option value="cheap">Сначала дешёвые</option><option value="off">Больше скидка</option></select>
 </div>
@@ -49,42 +54,60 @@ select{flex:1;min-width:0;min-height:44px;font:inherit;padding:0 8px;border:1px 
 <p class="dim" id="empty" hidden></p>
 <button class="more" id="more" hidden>Показать ещё</button>
 </main>
+<div class="toast" id="toast" role="status" hidden><span>Игрушка скрыта</span><button id="undo">Вернуть</button></div>
 <script id="data" type="application/json">__DATA__</script>
 <script>
 const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i);
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 const money=n=>n.toLocaleString('ru-RU',{maximumFractionDigits:2})+' лей';
-const tabs=[['new','Новинки',p=>p.new],['sale','Скидки',p=>p.off>0],['all','Всё',()=>true]];
-let tab=D.items.some(p=>p.new)?'new':'all',shown=40;
-$('info').textContent=(D.updated?'Обновлено '+new Date(D.updated).toLocaleString('ru-RU',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'}):'Ещё не обновлялось')+(D.no_age?'. Скрыто товаров без указанного возраста: примерно '+D.no_age:'');
+// скрытые игрушки хранятся в этом браузере
+let hidden=new Set();try{hidden=new Set(JSON.parse(localStorage.getItem('hidden')||'[]'))}catch(e){}
+const vis=p=>!hidden.has(p.id);
+const tabs=[['new','Новинки',p=>vis(p)&&p.new],['sale','Скидки',p=>vis(p)&&p.off>0],['all','Всё',vis],['hidden','Скрытые',p=>!vis(p)]];
+let tab='all',shown=40,timer;
+function setHidden(id,on){
+  on?hidden.add(id):hidden.delete(id);
+  try{localStorage.setItem('hidden',JSON.stringify([...hidden]))}catch(e){}
+  clearTimeout(timer);$('toast').hidden=!on;
+  if(on){$('undo').onclick=()=>{setHidden(id,false);draw()};timer=setTimeout(()=>$('toast').hidden=true,6000)}}
+$('info').textContent=(D.updated?'Обновлено '+new Date(D.updated).toLocaleString('ru-RU',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'}):'Ещё не обновлялось')+(D.no_age?'. Не показаны товары без указанного возраста: примерно '+D.no_age:'');
 D.warnings.forEach(w=>$('warn').append(el('p','warn',w)));
 if(D.updated&&Date.now()-new Date(D.updated)>2*864e5)$('warn').append(el('p','warn','Данные не обновлялись больше двух дней.'));
+$('shop').append(new Option('',''),...D.shops.map(c=>new Option(c,c)));$('shop').hidden=D.shops.length<2;if(D.shops.length>1)$('shop').value=D.shops[0];
+const inShop=p=>!$('shop').value||p.shop===$('shop').value;
 $('cat').append(new Option('',''),...D.cats.map(c=>new Option(c,c)));
-tabs.forEach(([id,name,f])=>{const b=el('button','',name+' '+D.items.filter(f).length);b.dataset.id=id;b.onclick=()=>{tab=id;shown=40;draw()};$('tabs').append(b)});
+tabs.forEach(([id,name,f])=>{const b=el('button');b.dataset.id=id;b.onclick=()=>{tab=id;shown=40;draw()};$('tabs').append(b)});
 function card(p){
-  const a=el('a','card');a.href=p.url;a.target='_blank';a.rel='noopener noreferrer';
+  const box=el('div','card'),a=el('a');a.href=p.url;a.target='_blank';a.rel='noopener noreferrer';
   if(p.image){const i=el('img');i.loading='lazy';i.alt='';i.onerror=()=>{i.onerror=null;i.src=p.image.replace(/\/[^/]+_medium(\.\w+)$/,'$1')};i.src=p.image;a.append(i)}
   const b=el('div','body');
   if(p.new)b.append(el('span','tag','Новинка'));
   if(p.off)b.append(el('span','tag sale','−'+p.off+'%'+(p.until?' до '+p.until.slice(8)+'.'+p.until.slice(5,7):'')));
   b.append(el('span','name',p.name),el('span','dim',(p.ages.join(', ')||'возраст не указан')+(p.brand?' · '+p.brand:'')));
+  if(D.shops.length>1)b.append(el('span','dim',p.shop));
+  p.other.forEach(([shop,price])=>b.append(el('span','tag','В '+shop+': '+money(price))));
   const r=el('span','price',money(p.price));if(p.off)r.append(el('s','',money(p.before)));
-  b.append(r);a.append(b);return a}
+  b.append(r);a.append(b);
+  const h=el('button','hide',vis(p)?'Скрыть':'Вернуть');h.setAttribute('aria-label',h.textContent+': '+p.name);
+  h.onclick=()=>{setHidden(p.id,vis(p));box.remove();draw(true)};
+  box.append(a,h);return box}
 function draw(more){
   const c=$('cat').value,s=$('sort').value;
-  const inTab=D.items.filter(tabs.find(t=>t[0]===tab)[2]),by=n=>n?inTab.filter(p=>p.cats.includes(n)):inTab;
-  for(const o of $('cat').options)o.textContent=(o.value||'Все категории')+' ('+by(o.value).length+')';
+  const all=D.items.filter(tabs.find(t=>t[0]===tab)[2]),inTab=all.filter(inShop),by=n=>n?inTab.filter(p=>p.cats.includes(n)):inTab;
+  for(const o of $('cat').options)o.textContent=(o.value||'Все')+' ('+by(o.value).length+')';
+  for(const o of $('shop').options)o.textContent=(o.value||'Все магазины')+' ('+all.filter(p=>!o.value||p.shop===o.value).length+')';
   const l=[...by(c)];
   if(s==='cheap')l.sort((a,b)=>a.price-b.price);if(s==='off')l.sort((a,b)=>b.off-a.off);
-  document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.id===tab));
+  document.querySelectorAll('.tabs button').forEach(b=>{b.setAttribute('aria-pressed',b.dataset.id===tab);const[,n,f]=tabs.find(t=>t[0]===b.dataset.id);b.textContent=n+' '+D.items.filter(p=>inShop(p)&&f(p)).length});
   const grid=$('grid');if(!more)grid.replaceChildren();
   grid.append(...l.slice(grid.children.length,shown).map(card));
   $('count').textContent=l.length?'Показано '+Math.min(shown,l.length)+' из '+l.length:'';
   $('more').hidden=l.length<=shown;$('empty').hidden=l.length>0;
-  $('empty').textContent=tab==='new'?'Новинок пока нет. Они появятся, когда магазин добавит подходящие товары.':'Ничего не найдено.'}
+  $('empty').textContent=tab==='new'?'Новинок пока нет. Они появятся, когда магазин добавит подходящие товары.':tab==='hidden'?'Скрытых игрушек нет. Чтобы убрать игрушку из списка, нажмите «Скрыть» на карточке.':'Ничего не найдено.'}
 $('more').onclick=()=>{shown+=40;draw(true)};
 if('IntersectionObserver' in window)new IntersectionObserver(e=>{if(e[0].isIntersecting&&!$('more').hidden)$('more').click()},{rootMargin:'600px'}).observe($('more'));
-$('cat').onchange=$('sort').onchange=()=>{shown=40;draw()};
+$('shop').onchange=$('cat').onchange=$('sort').onchange=()=>{shown=40;draw()};
+if(D.items.some(p=>vis(p)&&p.new&&inShop(p)))tab='new';
 draw();
 </script>
 </body>

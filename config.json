@@ -11,7 +11,28 @@
     {"name": "Творчество", "path": "jucarii/seturi-de-creaie"},
     {"name": "Магнитные конструкторы", "path": "jucarii/seturi-de-constructie/seturi-magnetice", "show_no_age": true},
     {"name": "Пазлы", "path": "puzzle-uri-i-jocuri-de-societate/puzzle-uri", "max_pieces": 120},
-    {"name": "Музыкальные инструменты", "path": "jucarii/instrumente-muzicale", "price_min": 0, "price_max": null}
+    {"name": "Музыкальные инструменты", "path": "jucarii/instrumente-muzicale", "price_min": 0, "price_max": null},
+    {"shop": "Toys Toys", "name": "Развивающие", "ids": [1168], "show_no_age": true},
+    {"shop": "Toys Toys", "name": "Творчество", "ids": [1173, 1247, 1172, 1153], "show_no_age": true},
+    {"shop": "Toys Toys", "name": "Магнитные конструкторы", "ids": [1141], "name_has": "магн", "show_no_age": true},
+    {"shop": "Toys Toys", "name": "Пазлы", "ids": [1148], "max_pieces": 120, "need_pieces": true, "show_no_age": true},
+    {"shop": "Toys Toys", "name": "Музыкальные инструменты", "ids": [1217, 1332], "price_min": 0, "price_max": null, "show_no_age": true},
+    {"shop": "Toys Toys", "name": "Логические игры", "ids": [1208], "show_no_age": true},
+    {"shop": "Toys Toys", "name": "Наклейки и штампы", "ids": [1210], "show_no_age": true},
+    {"shop": "Toys Toys", "name": "Слаймы и кинетический песок", "ids": [1248], "show_no_age": true},
+    {"shop": "Toys Toys", "name": "Кухни, посуда и техника", "ids": [1162], "show_no_age": true},
+    {"shop": "Toys Toys", "name": "Наборы по профессиям", "ids": [1156], "show_no_age": true},
+    {"shop": "Toys Toys", "name": "Детский супермаркет", "ids": [1285], "show_no_age": true},
+    {"shop": "Toys Toys", "name": "Театральные игрушки", "ids": [1155], "show_no_age": true},
+    {"shop": "Toyland", "name": "Развивающие", "paths": ["mozaica", "cuburi-si-sortere", "tablete-si-calculatoare", "seturi-pentru-experimente"], "show_no_age": true},
+    {"shop": "Toyland", "name": "Творчество", "paths": ["seturi-de-creatie"], "show_no_age": true},
+    {"shop": "Toyland", "name": "Магнитные конструкторы", "paths": ["magnetice"], "show_no_age": true},
+    {"shop": "Toyland", "name": "Пазлы", "paths": ["puzzle", "puzzle-magnetice"], "max_pieces": 120, "show_no_age": true},
+    {"shop": "Toyland", "name": "Музыкальные инструменты", "paths": ["instrumente-muzicale"], "price_min": 0, "price_max": null, "show_no_age": true},
+    {"shop": "Toyland", "name": "Слаймы и кинетический песок", "paths": ["seturi-pentru-modelare"], "show_no_age": true},
+    {"shop": "Toyland", "name": "Кухни, посуда и техника", "paths": ["vesela-si-accesorii", "bucatarii-si-tehnica-de-uz-casnic", "legume-si-fructe"], "show_no_age": true},
+    {"shop": "Toyland", "name": "Наборы по профессиям", "paths": ["profesii"], "show_no_age": true},
+    {"shop": "Toyland", "name": "Детский супермаркет", "paths": ["supermarket"], "show_no_age": true}
   ],
-  "exclude_words": ["погремуш", "пистолет", "бластер", "geomag"]
+  "exclude_words": ["погремуш", "пистолет", "бластер", "geomag", "supermag", "для взрослых", "pistol"]
 }
