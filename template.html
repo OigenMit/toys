@@ -17,7 +17,7 @@ h1{font-size:22px;margin:4px 0}
 .dim{color:var(--dim);font-size:14px;margin:0}
 .warn{border:1px solid var(--sale);color:var(--sale);border-radius:8px;padding:8px 12px;margin:10px 0 0;font-size:14px}
 nav{position:sticky;top:0;z-index:1;background:var(--bg);border-bottom:1px solid var(--line)}
-.tabs{max-width:1000px;margin:auto;display:flex;padding:8px 16px;gap:6px}
+.tabs{max-width:1000px;margin:auto;display:flex;flex-wrap:wrap;padding:8px 16px;gap:6px}
 .tabs button{flex:1 1 auto;min-height:44px;padding:0 4px;font-size:15px!important;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--text);font:inherit;cursor:pointer}
 .tabs button[aria-pressed=true]{background:var(--accent);color:var(--on);border-color:var(--accent);font-weight:600}
 .tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
@@ -26,7 +26,10 @@ select{flex:1;min-width:0;min-height:44px;font:inherit;padding:0 8px;border:1px 
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:12px}
 .card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .card a{display:flex;flex-direction:column;flex:1;color:inherit;text-decoration:none}
-.hide{min-height:44px;border:0;border-top:1px solid var(--line);background:none;color:var(--dim);font:inherit;font-size:15px;cursor:pointer}
+.acts{display:flex;border-top:1px solid var(--line)}
+.fav{min-width:52px;min-height:44px;border:0;border-right:1px solid var(--line);background:none;color:var(--dim);font-size:22px;line-height:1;cursor:pointer}
+.fav[aria-pressed=true]{color:#e0a100}
+.hide{flex:1;min-height:44px;border:0;background:none;color:var(--dim);font:inherit;font-size:15px;cursor:pointer}
 .toast{position:fixed;left:16px;right:16px;bottom:16px;z-index:2;max-width:420px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:4px 8px 4px 16px;border-radius:10px;background:var(--text);color:var(--bg)}
 .toast button{min-height:44px;padding:0 12px;border:0;background:none;color:inherit;font:inherit;font-weight:700;text-decoration:underline;cursor:pointer}
 .card img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff}
@@ -63,7 +66,11 @@ const money=n=>n.toLocaleString('ru-RU',{maximumFractionDigits:2})+' лей';
 // скрытые игрушки хранятся в этом браузере
 let hidden=new Set();try{hidden=new Set(JSON.parse(localStorage.getItem('hidden')||'[]'))}catch(e){}
 const vis=p=>!hidden.has(p.id);
-const tabs=[['new','Новинки',p=>vis(p)&&p.new],['sale','Скидки',p=>vis(p)&&p.off>0],['all','Всё',vis],['hidden','Скрытые',p=>!vis(p)]];
+// избранное тоже хранится в этом браузере
+let fav=new Set();try{fav=new Set(JSON.parse(localStorage.getItem('fav')||'[]'))}catch(e){}
+const isFav=p=>fav.has(p.id);
+function setFav(id,on){on?fav.add(id):fav.delete(id);try{localStorage.setItem('fav',JSON.stringify([...fav]))}catch(e){}}
+const tabs=[['new','Новинки',p=>vis(p)&&p.new],['sale','Скидки',p=>vis(p)&&p.off>0],['all','Всё',vis],['fav','★ Избранное',isFav],['hidden','Скрытые',p=>!vis(p)]];
 let tab='all',shown=40,timer;
 function setHidden(id,on){
   on?hidden.add(id):hidden.delete(id);
@@ -74,7 +81,8 @@ $('info').textContent=(D.updated?'Обновлено '+new Date(D.updated).toLoc
 D.warnings.forEach(w=>$('warn').append(el('p','warn',w)));
 if(D.updated&&Date.now()-new Date(D.updated)>2*864e5)$('warn').append(el('p','warn','Данные не обновлялись больше двух дней.'));
 $('shop').append(new Option('',''),...D.shops.map(c=>new Option(c,c)));$('shop').hidden=D.shops.length<2;if(D.shops.length>1)$('shop').value=D.shops[0];
-const inShop=p=>!$('shop').value||p.shop===$('shop').value;
+// в избранном видны игрушки всех магазинов
+const inShop=(p,t=tab)=>t==='fav'||!$('shop').value||p.shop===$('shop').value;
 $('cat').append(new Option('',''),...D.cats.map(c=>new Option(c,c)));
 tabs.forEach(([id,name,f])=>{const b=el('button');b.dataset.id=id;b.onclick=()=>{tab=id;shown=40;draw()};$('tabs').append(b)});
 function card(p){
@@ -90,20 +98,23 @@ function card(p){
   b.append(r);a.append(b);
   const h=el('button','hide',vis(p)?'Скрыть':'Вернуть');h.setAttribute('aria-label',h.textContent+': '+p.name);
   h.onclick=()=>{setHidden(p.id,vis(p));box.remove();draw(true)};
-  box.append(a,h);return box}
+  const s=el('button','fav');const mark=()=>{s.textContent=isFav(p)?'★':'☆';s.setAttribute('aria-pressed',isFav(p));s.setAttribute('aria-label',(isFav(p)?'Убрать из избранного: ':'В избранное: ')+p.name)};mark();
+  s.onclick=()=>{setFav(p.id,!isFav(p));if(tab==='fav'){box.remove();draw(true)}else{mark();draw(true)}};
+  const acts=el('div','acts');acts.append(s,h);box.append(a,acts);return box}
 function draw(more){
   const c=$('cat').value,s=$('sort').value;
-  const all=D.items.filter(tabs.find(t=>t[0]===tab)[2]),inTab=all.filter(inShop),by=n=>n?inTab.filter(p=>p.cats.includes(n)):inTab;
+  const all=D.items.filter(tabs.find(t=>t[0]===tab)[2]),inTab=all.filter(p=>inShop(p)),by=n=>n?inTab.filter(p=>p.cats.includes(n)):inTab;
   for(const o of $('cat').options)o.textContent=(o.value||'Все')+' ('+by(o.value).length+')';
   for(const o of $('shop').options)o.textContent=(o.value||'Все магазины')+' ('+all.filter(p=>!o.value||p.shop===o.value).length+')';
   const l=[...by(c)];
   if(s==='cheap')l.sort((a,b)=>a.price-b.price);if(s==='off')l.sort((a,b)=>b.off-a.off);
-  document.querySelectorAll('.tabs button').forEach(b=>{b.setAttribute('aria-pressed',b.dataset.id===tab);const[,n,f]=tabs.find(t=>t[0]===b.dataset.id);b.textContent=n+' '+D.items.filter(p=>inShop(p)&&f(p)).length});
+  document.querySelectorAll('.tabs button').forEach(b=>{b.setAttribute('aria-pressed',b.dataset.id===tab);const[,n,f]=tabs.find(t=>t[0]===b.dataset.id);b.textContent=n+' '+D.items.filter(p=>inShop(p,b.dataset.id)&&f(p)).length});
+  $('shop').hidden=D.shops.length<2||tab==='fav';
   const grid=$('grid');if(!more)grid.replaceChildren();
   grid.append(...l.slice(grid.children.length,shown).map(card));
   $('count').textContent=l.length?'Показано '+Math.min(shown,l.length)+' из '+l.length:'';
   $('more').hidden=l.length<=shown;$('empty').hidden=l.length>0;
-  $('empty').textContent=tab==='new'?'Новинок пока нет. Они появятся, когда магазин добавит подходящие товары.':tab==='hidden'?'Скрытых игрушек нет. Чтобы убрать игрушку из списка, нажмите «Скрыть» на карточке.':'Ничего не найдено.'}
+  $('empty').textContent=tab==='new'?'Новинок пока нет. Они появятся, когда магазин добавит подходящие товары.':tab==='fav'?'В избранном пока пусто. Чтобы добавить игрушку, нажмите ☆ на карточке, а чтобы убрать — ★.':tab==='hidden'?'Скрытых игрушек нет. Чтобы убрать игрушку из списка, нажмите «Скрыть» на карточке.':'Ничего не найдено.'}
 $('more').onclick=()=>{shown+=40;draw(true)};
 if('IntersectionObserver' in window)new IntersectionObserver(e=>{if(e[0].isIntersecting&&!$('more').hidden)$('more').click()},{rootMargin:'600px'}).observe($('more'));
 $('shop').onchange=$('cat').onchange=$('sort').onchange=()=>{shown=40;draw()};
