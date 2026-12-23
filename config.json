@@ -32,7 +32,11 @@
     {"shop": "Toyland", "name": "Слаймы и кинетический песок", "paths": ["seturi-pentru-modelare"], "show_no_age": true},
     {"shop": "Toyland", "name": "Кухни, посуда и техника", "paths": ["vesela-si-accesorii", "bucatarii-si-tehnica-de-uz-casnic", "legume-si-fructe"], "show_no_age": true},
     {"shop": "Toyland", "name": "Наборы по профессиям", "paths": ["profesii"], "show_no_age": true},
-    {"shop": "Toyland", "name": "Детский супермаркет", "paths": ["supermarket"], "show_no_age": true}
+    {"shop": "Toyland", "name": "Детский супермаркет", "paths": ["supermarket"], "show_no_age": true},
+    {"shop": "Toyland", "name": "Интерактивные наборы", "paths": ["jucarii-interactive"], "show_no_age": true,
+     "exclude_words": ["мягк", "плюш", "plus", "plush", "furreal", "furryville", "baby paws", "rainbocorn", "squizi",
+                       "сквиш", "оруж", "arma", "arme", "pistol", "пистолет", "бластер", "blaster", "меч", "saber", "sabie",
+                       "skateboard", "скейтборд", "fingerboard"]}
   ],
   "exclude_words": ["погремуш", "пистолет", "бластер", "geomag", "supermag", "для взрослых", "pistol"]
 }

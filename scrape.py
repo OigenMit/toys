@@ -261,7 +261,8 @@ def crawl_toyland(client, c, cfg, known):
     for uid, (p, ages) in list(found.items()):
         if (ages or known.get(uid, {}).get("age_read") or not price_ok(p["price"], c, cfg)
                 or pieces(p["name"]) > (c.get("max_pieces") or float("inf"))
-                or excluded(p["name"], p["brand"]["name"], cfg)):
+                or excluded(p["name"], p["brand"]["name"], cfg)
+                or excluded(p["name"], p["brand"]["name"], c)):  # свои исключения категории
             continue
         try:
             page = client.get(p["url"])
@@ -278,7 +279,7 @@ def crawl_toyland(client, c, cfg, known):
 
 def excluded(name, brand, cfg):
     low = (name + " " + brand).lower()
-    return any(w in low for w in cfg["exclude_words"])
+    return any(w in low for w in cfg.get("exclude_words", []))
 
 
 def pieces(name):
@@ -401,6 +402,7 @@ def select(state, cfg, today):
         cats = [c for c, day in p["seen"].items()
                 if c in by_name and day == state["categories"][c]["last_ok"]
                 and price_ok(p["price"], by_name[c], cfg)
+                and not excluded(p["name"], p["brand"], by_name[c])
                 and pieces(p["name"]) <= (by_name[c].get("max_pieces") or float("inf"))
                 and (pieces(p["name"]) or not by_name[c].get("need_pieces"))]
         names = {by_name[c]["name"] for c in cats}

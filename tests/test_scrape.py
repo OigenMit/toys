@@ -87,6 +87,13 @@ class Tests(unittest.TestCase):
         self.assertEqual(len(s.select(st, CFG, "2026-12-01")), 1)
         self.assertEqual(s.select(st, dict(CFG, exclude_words=["geomag"]), "2026-12-01"), [])
 
+    def test_category_exclude_words(self):
+        st = empty()
+        s.merge(st, "A", {"1": (dict(product(), name="Мягкий щенок"), ["3+"])}, "2026-12-01")
+        cfg = dict(CFG, categories=[{"name": "A", "exclude_words": ["мягк"]}])
+        self.assertEqual(s.select(st, cfg, "2026-12-01"), [])
+        self.assertEqual(len(s.select(st, CFG, "2026-12-01")), 1)
+
     def toys_raw(self, number=7, name="Пазл 60 деталей CLEMENTONI", price="164", sku="8005125264438"):
         return {"id": number, "name": name, "permalink": "https://toystoys.md/ru/p-%d/" % number,
                 "prices": {"price": price, "regular_price": price, "currency_minor_unit": 0},
