@@ -36,7 +36,8 @@
     {"shop": "Toyland", "name": "Интерактивные наборы", "paths": ["jucarii-interactive"], "show_no_age": true,
      "exclude_words": ["мягк", "плюш", "plus", "plush", "furreal", "furryville", "baby paws", "rainbocorn", "squizi",
                        "сквиш", "оруж", "arma", "arme", "pistol", "пистолет", "бластер", "blaster", "меч", "saber", "sabie",
-                       "skateboard", "скейтборд", "fingerboard"]}
+                       "skateboard", "скейтборд", "fingerboard",
+                       "pomsies", "мама уточка", "игривый щенок", "игривые котята"]}
   ],
   "exclude_words": ["погремуш", "пистолет", "бластер", "geomag", "supermag", "для взрослых", "pistol"]
 }
