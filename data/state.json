@@ -8,6 +8,14 @@
    "no_age_since": "2026-12-20",
    "total": 4
   },
+  "Toyland: Интерактивные наборы": {
+   "baseline": "2026-12-23",
+   "count": 206,
+   "last_ok": "2026-12-23",
+   "no_age": 0,
+   "no_age_since": "2026-12-23",
+   "total": 206
+  },
   "Toyland: Кухни, посуда и техника": {
    "baseline": "2026-12-20",
    "count": 41,
@@ -34,11 +42,11 @@
   },
   "Toyland: Наборы по профессиям": {
    "baseline": "2026-12-20",
-   "count": 19,
+   "count": 18,
    "last_ok": "2026-12-23",
    "no_age": 0,
    "no_age_since": "2026-12-20",
-   "total": 19
+   "total": 18
   },
   "Toyland: Пазлы": {
    "baseline": "2026-12-20",
@@ -58,11 +66,11 @@
   },
   "Toyland: Слаймы и кинетический песок": {
    "baseline": "2026-12-20",
-   "count": 27,
+   "count": 26,
    "last_ok": "2026-12-23",
    "no_age": 0,
    "no_age_since": "2026-12-20",
-   "total": 27
+   "total": 26
   },
   "Toyland: Творчество": {
    "baseline": "2026-12-20",
@@ -106,11 +114,11 @@
   },
   "Toys Toys: Музыкальные инструменты": {
    "baseline": "2026-12-20",
-   "count": 336,
+   "count": 335,
    "last_ok": "2026-12-23",
    "no_age": 0,
    "no_age_since": "2026-12-20",
-   "total": 336
+   "total": 335
   },
   "Toys Toys: Наборы по профессиям": {
    "baseline": "2026-12-20",
@@ -170,39 +178,39 @@
   },
   "Магнитные конструкторы": {
    "baseline": "2026-12-19",
-   "count": 30,
+   "count": 31,
    "last_ok": "2026-12-23",
    "no_age": 0,
    "no_age_since": "2026-12-19",
-   "total": 30
+   "total": 31
   },
   "Музыкальные инструменты": {
    "baseline": "2026-12-19",
-   "count": 103,
+   "count": 102,
    "last_ok": "2026-12-23",
    "no_age": 11,
-   "total": 160
+   "total": 156
   },
   "Пазлы": {
    "baseline": "2026-12-19",
-   "count": 226,
+   "count": 230,
    "last_ok": "2026-12-23",
-   "no_age": 244,
-   "total": 769
+   "no_age": 238,
+   "total": 752
   },
   "Развивающие": {
    "baseline": "2026-12-19",
    "count": 219,
    "last_ok": "2026-12-23",
    "no_age": 13,
-   "total": 349
+   "total": 347
   },
   "Творчество": {
    "baseline": "2026-12-19",
-   "count": 233,
+   "count": 231,
    "last_ok": "2026-12-23",
-   "no_age": 226,
-   "total": 629
+   "no_age": 225,
+   "total": 625
   }
  },
  "products": {
@@ -1162,7 +1170,7 @@
    "price": 65.0,
    "sale_until": "",
    "seen": {
-    "Творчество": "2026-12-22"
+    "Творчество": "2026-12-23"
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-creaie/l8418-6-unelte-set-de-instrumente-pentru-modelare-00-L1017654"
   },
@@ -2098,7 +2106,7 @@
    "price": 139.0,
    "sale_until": "",
    "seen": {
-    "Пазлы": "2026-12-22"
+    "Пазлы": "2026-12-23"
    },
    "url": "https://jucarenia.md/ru/catalog/puzzle-uri-i-jocuri-de-societate/puzzle-uri/20813-printesele-puzzle-4-in-1-00-L1046692"
   },
@@ -2309,7 +2317,7 @@
    "price": 69.0,
    "sale_until": "",
    "seen": {
-    "Пазлы": "2026-12-22"
+    "Пазлы": "2026-12-23"
    },
    "url": "https://jucarenia.md/ru/catalog/puzzle-uri-i-jocuri-de-societate/puzzle-uri/26064-disney-printese-puzzle-60-elemente-00-L1058585"
   },
@@ -4713,7 +4721,7 @@
    "price": 129.0,
    "sale_until": "",
    "seen": {
-    "Пазлы": "2026-12-22"
+    "Пазлы": "2026-12-23"
    },
    "url": "https://jucarenia.md/ru/catalog/puzzle-uri-i-jocuri-de-societate/puzzle-uri/s00003023-smile-games---puzzle-animale-36-bucati-00-L1145889"
   },
@@ -6172,7 +6180,7 @@
    "price": 135.0,
    "sale_until": "",
    "seen": {
-    "Пазлы": "2026-12-22"
+    "Пазлы": "2026-12-23"
    },
    "url": "https://jucarenia.md/ru/catalog/puzzle-uri-i-jocuri-de-societate/puzzle-uri/s02001406-nor-smile-games---puzzle-sa-invatam-alfabetul-00-L1159093"
   },
@@ -6220,7 +6228,7 @@
    "price": 135.0,
    "sale_until": "",
    "seen": {
-    "Пазлы": "2026-12-22"
+    "Пазлы": "2026-12-23"
    },
    "url": "https://jucarenia.md/ru/catalog/puzzle-uri-i-jocuri-de-societate/puzzle-uri/s01001444-nor-smile-games---sa-invatam-numere-culori-si-forme-00-L1159095"
   },
@@ -7060,7 +7068,7 @@
    "price": 195.0,
    "sale_until": "",
    "seen": {
-    "Пазлы": "2026-12-22"
+    "Пазлы": "2026-12-23"
    },
    "url": "https://jucarenia.md/ru/catalog/puzzle-uri-i-jocuri-de-societate/puzzle-uri/20258-tf-puzzle-50-wooden-contour-puzzle---a-cheerful-group-of-pupies--viacom-paw-patrol-cod-60553-00-L1172372"
   },
@@ -8507,7 +8515,7 @@
    "price": 125.0,
    "sale_until": "",
    "seen": {
-    "Пазлы": "2026-12-22"
+    "Пазлы": "2026-12-23"
    },
    "url": "https://jucarenia.md/ru/catalog/puzzle-uri-i-jocuri-de-societate/puzzle-uri/14374-tf-puzzle-24-maxi----smurf-day--the-smurfs-cod-61435-00-L1182738"
   },
@@ -8963,7 +8971,7 @@
    "price": 195.0,
    "sale_until": "",
    "seen": {
-    "Пазлы": "2026-12-22"
+    "Пазлы": "2026-12-23"
    },
    "url": "https://jucarenia.md/ru/catalog/puzzle-uri-i-jocuri-de-societate/puzzle-uri/20277-tf-puzzle-50-wooden-contour-puzzle---adventures-with-paw-patrol--paw-patrol-cod-00-L1185147"
   },
@@ -9082,7 +9090,7 @@
    "price": 195.0,
    "sale_until": "",
    "seen": {
-    "Пазлы": "2026-12-22"
+    "Пазлы": "2026-12-23"
    },
    "url": "https://jucarenia.md/ru/catalog/puzzle-uri-i-jocuri-de-societate/puzzle-uri/20259-tf-puzzle-50-wooden-contour-puzzle---happy-trefliks-family-cod-00-L1185165"
   },
@@ -12370,7 +12378,7 @@
    "price": 19.95,
    "sale_until": "",
    "seen": {
-    "Пазлы": "2026-12-22"
+    "Пазлы": "2026-12-23"
    },
    "url": "https://jucarenia.md/ru/catalog/puzzle-uri-i-jocuri-de-societate/puzzle-uri/54218-tf-puzzle-54-mini---unusual-abilities-of-the-avengers--disney-marvel-the-avengers-cod-1748d-00-L1196981"
   },
@@ -12825,7 +12833,7 @@
    "price": 119.0,
    "sale_until": "",
    "seen": {
-    "Пазлы": "2026-12-22"
+    "Пазлы": "2026-12-23"
    },
    "url": "https://jucarenia.md/ru/catalog/puzzle-uri-i-jocuri-de-societate/puzzle-uri/34669-tf-puzzle-4v1---funny-happenings-of-mickey-mouse--disney-mickey-mouse-and-friends-cod-1720d-00-L1197049"
   },
@@ -15270,7 +15278,7 @@
    "price": 149.0,
    "sale_until": "",
    "seen": {
-    "Пазлы": "2026-12-22"
+    "Пазлы": "2026-12-23"
    },
    "url": "https://jucarenia.md/ru/catalog/puzzle-uri-i-jocuri-de-societate/puzzle-uri/26315-puzzle-clementoni-60-maxi-iron-man-2025-26315-00-L1203085"
   },
@@ -20553,6 +20561,30 @@
    },
    "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-creaie/k02sx701-set-de-tatuaje-si-autocolante-six-seven-00-L1233037"
   },
+  "00-L1235600": {
+   "ages": [
+    "2 - 5 лет"
+   ],
+   "baseline": false,
+   "brand": "Toi-Toys",
+   "code": "51220Z",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     245.0
+    ]
+   ],
+   "image": "https://jucarenia.md/images/x/00-L1235600_02/00-L1235600_02_medium.jpg",
+   "name": "Набор магнитных кубиков 48 шт. в ассортименте",
+   "old_price": 245.0,
+   "price": 245.0,
+   "sale_until": "",
+   "seen": {
+    "Магнитные конструкторы": "2026-12-23"
+   },
+   "url": "https://jucarenia.md/ru/catalog/jucarii/seturi-de-constructie/seturi-magnetice/51220z-tt-set-cuburi-magnetice-48-buc-in-asortiment-00-L1235600"
+  },
   "00-L1236198": {
    "ages": [
     "2 - 5 лет"
@@ -21580,6 +21612,78 @@
    },
    "url": "https://www.toyland.md/ru/item/s03002051-nabor-past-dlya-modelirovaniya-sunday-brunch-24-el-crafy-dough-6kh50gr"
   },
+  "tl-10779": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Raspundel Istetel",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     1690.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img62892_3.jpg",
+   "name": "PACHET interactiv ENGLEZA SI JOC, IN ACELASI LOC Include carte si creion electronic",
+   "old_price": 0.0,
+   "price": 1690.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/69364-pachet-interactiv-engleza-si-joc-in-acelasi-loc-include-carte-si-creion-electronic"
+  },
+  "tl-10826": {
+   "age_read": true,
+   "ages": [
+    "8+"
+   ],
+   "baseline": true,
+   "brand": "Rubik's",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     277.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img63348_3.jpg",
+   "name": "Кубик Рубика 3х3 серия 2, 08025",
+   "old_price": 0.0,
+   "price": 277.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/310020-kubik-rubika-3kh3-seriya-2-08025"
+  },
+  "tl-10948": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     180.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img63758_1.jpg",
+   "name": "Игрушечный светофор Kids Globe, со светом и звуком",
+   "old_price": 0.0,
+   "price": 180.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/570011-igrushka-svetofor-so-zvukami-i-ognyami"
+  },
   "tl-10973": {
    "ages": [],
    "baseline": true,
@@ -21623,6 +21727,31 @@
     "Toyland: Творчество": "2026-12-23"
    },
    "url": "https://www.toyland.md/ru/item/35050c-nakleyki-zvezdy-kotorye-svetyatsya-v-temnote"
+  },
+  "tl-11007": {
+   "age_read": true,
+   "ages": [
+    "8+"
+   ],
+   "baseline": true,
+   "brand": "Unika toy",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     489.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img63775_6.jpg",
+   "name": "Кубик Рубик 5x5 08021",
+   "old_price": 780.0,
+   "price": 489.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/310023-kubik-rubik-5x5-08021"
   },
   "tl-11150": {
    "age_read": true,
@@ -21672,6 +21801,31 @@
    },
    "url": "https://www.toyland.md/ru/item/10130-nabor-derevyannykh-kubikov-i-pazl-dragon-castle-66-el"
   },
+  "tl-11499": {
+   "age_read": true,
+   "ages": [
+    "6 мес+"
+   ],
+   "baseline": true,
+   "brand": "Battat",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     510.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img65146_5.jpg",
+   "name": "Музыкальная игрушка – Колесо-кружилка",
+   "old_price": 0.0,
+   "price": 510.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/bx1975z-muzykalnaya-igrushka-koleso-kruzhilka"
+  },
   "tl-11795": {
    "age_read": true,
    "ages": [
@@ -21696,6 +21850,152 @@
     "Toyland: Творчество": "2026-12-23"
    },
    "url": "https://www.toyland.md/ru/item/7166447-kreativnyy-nabor-bus-v-korobke-edinorog"
+  },
+  "tl-11849": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Pets and Robo Alive",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     220.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img65761_8.jpg",
+   "name": "Интерактивная игрушка Robo Alive S2 - Паук",
+   "old_price": 0.0,
+   "price": 220.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/7151-interaktivnaya-igrushka-robo-alive-s2-pauk"
+  },
+  "tl-11852": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Pets and Robo Alive",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     189.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img65764_7.jpg",
+   "name": "Интерактивная игрушка Pets Alive - Игривый щенок",
+   "old_price": 280.0,
+   "price": 189.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/9530sq1-interaktivnaya-igrushka-pets-alive-igrivyy-shchenok"
+  },
+  "tl-12653": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Raspundel Istetel",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     240.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img66932_4.jpg",
+   "name": "Raspundel Istetel, книга Дикие животные и их детеныши",
+   "old_price": 0.0,
+   "price": 240.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/63119-raspundel-istetel-kniga-dikie-zhivotnye-i-ikh-detenyshi"
+  },
+  "tl-12654": {
+   "age_read": true,
+   "ages": [
+    "2+"
+   ],
+   "baseline": true,
+   "brand": "Raspundel Istetel",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     540.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img66933_4.jpg",
+   "name": "Raspundel Istetel, книга Мои первые формы и цвета",
+   "old_price": 0.0,
+   "price": 540.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/19586-raspundel-istetel-kniga-moi-pervye-formy-i-tsveta"
+  },
+  "tl-12655": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Raspundel Istetel",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     540.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img66934_4.jpg",
+   "name": "Raspundel Istetel, книга «Учимся с рассказами»",
+   "old_price": 0.0,
+   "price": 540.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/63360-raspundel-istetel-kniga-uchimsya-s-rasskazami"
+  },
+  "tl-12656": {
+   "age_read": true,
+   "ages": [
+    "2+"
+   ],
+   "baseline": true,
+   "brand": "Raspundel Istetel",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     540.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img66935_2.jpg",
+   "name": "Raspundel Istetel, книга Животные с фермы",
+   "old_price": 0.0,
+   "price": 540.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/63361-raspundel-istetel-kniga-zhivotnye-s-fermy"
   },
   "tl-13144": {
    "ages": [],
@@ -21985,6 +22285,30 @@
    },
    "url": "https://www.toyland.md/ru/item/politseyskiy-komplekt-s-pistoletom-naruchnikami-znachkom-svistkom-koburoy-24321"
   },
+  "tl-13318": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Raspundel Istetel",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     540.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img67963_3.jpg",
+   "name": "Интерактивная книга Raspundel Istetel \"Веселый счет\", учим цифры до 20, более 2100 звуков, 3+",
+   "old_price": 0.0,
+   "price": 540.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/93775-raspundel-istetel-carte-numaram-si-ne-distram"
+  },
   "tl-13586": {
    "age_read": true,
    "ages": [],
@@ -22007,6 +22331,181 @@
     "Toyland: Творчество": "2026-12-23"
    },
    "url": "https://www.toyland.md/ru/item/nabor-dlya-sozdaniya-elastichnogo-brasleta-s-furnituroy-loom-band-25574"
+  },
+  "tl-13625": {
+   "age_read": true,
+   "ages": [
+    "5+"
+   ],
+   "baseline": true,
+   "brand": "Infinity Nado",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     420.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img68446_4.jpg",
+   "name": "Игровой набор Nado Starter — Дракон Ярости Волны 42498",
+   "old_price": 0.0,
+   "price": 420.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabor-nado-starter-drakon-yarosti-volny-42498"
+  },
+  "tl-13626": {
+   "age_read": true,
+   "ages": [
+    "5+"
+   ],
+   "baseline": true,
+   "brand": "Infinity Nado",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     420.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img68447_5.jpg",
+   "name": "Игровой набор Nado Starter — Пылающий боевой медведь 42499",
+   "old_price": 0.0,
+   "price": 420.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabor-nado-starter-pylayushchiy-boevoy-medved-42499"
+  },
+  "tl-13627": {
+   "age_read": true,
+   "ages": [
+    "5+"
+   ],
+   "baseline": true,
+   "brand": "Infinity Nado",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     420.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img68448_4.jpg",
+   "name": "Стартовый игровой набор Надо — Золотой Воин Феникс 42500",
+   "old_price": 0.0,
+   "price": 420.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/startovyy-igrovoy-nabor-nado-zolotoy-voin-feniks-42500"
+  },
+  "tl-13628": {
+   "age_read": true,
+   "ages": [
+    "5+"
+   ],
+   "baseline": true,
+   "brand": "Infinity Nado",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     420.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img68449_5.jpg",
+   "name": "Игровой набор Nado Starter — Lightning Leopard 42501",
+   "old_price": 0.0,
+   "price": 420.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabor-nado-starter-lightning-leopard-42501"
+  },
+  "tl-13642": {
+   "age_read": true,
+   "ages": [
+    "6+"
+   ],
+   "baseline": true,
+   "brand": "Raspundel Istetel",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     540.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img68475_3.jpg",
+   "name": "Raspundel Istetel, книга Естественные науки-Приключения на природе",
+   "old_price": 0.0,
+   "price": 540.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/raspundel-istetel-kniga-estestvennye-nauki-priklyucheniya-na-prirode"
+  },
+  "tl-13643": {
+   "age_read": true,
+   "ages": [
+    "5+"
+   ],
+   "baseline": true,
+   "brand": "Raspundel Istetel",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     540.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img68478_2.jpg",
+   "name": "Raspundel Istetel,книга Пираты - охота за сокровищами",
+   "old_price": 0.0,
+   "price": 540.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/raspundel-istetelkniga-piraty-okhota-za-sokrovishchami"
+  },
+  "tl-13646": {
+   "age_read": true,
+   "ages": [
+    "4+"
+   ],
+   "baseline": true,
+   "brand": "Goliath",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     570.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img68473_2.jpg",
+   "name": "Игра Белка Рица",
+   "old_price": 0.0,
+   "price": 570.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igra-belka-ritsa"
   },
   "tl-13753": {
    "ages": [],
@@ -22214,6 +22713,28 @@
     "Toyland: Пазлы": "2026-12-23"
    },
    "url": "https://www.toyland.md/ru/item/200457-puzzle-cu-efect-soft-touch-transformers-windblade-250-el-dodo"
+  },
+  "tl-13918": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Pets and Robo Alive",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     510.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img69051_9.jpg",
+   "name": "Интерактивный игровой набор PETS ALIVE - Повторюшка-сплюшка",
+   "old_price": 0.0,
+   "price": 510.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/interaktivnyy-igrovoy-nabor-pets-alive-povtoryushka-splyushka"
   },
   "tl-13970": {
    "age_read": true,
@@ -22431,6 +22952,50 @@
    },
    "url": "https://www.toyland.md/ru/item/nabor-pasty-dlya-lepki-stomatolog-drtoothy-crafy-fun-6kh50-gr-9-aksessuarov"
   },
+  "tl-14393": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Kiddi Smart",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     840.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img69946_8.jpg",
+   "name": "Интерактивная двуязычная игрушка - Smart-Горшочек",
+   "old_price": 0.0,
+   "price": 840.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/interaktivnaya-dvuyazychnaya-igrushka-smart-gorshochek"
+  },
+  "tl-14394": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Kiddi Smart",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     840.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img69947_8.jpg",
+   "name": "Интерактивная двуязычная игрушка - Smart-Звездолет",
+   "old_price": 0.0,
+   "price": 840.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/interaktivnaya-dvuyazychnaya-igrushka-smart-zvezdolet"
+  },
   "tl-14395": {
    "age_read": true,
    "ages": [
@@ -22455,6 +23020,30 @@
     "Toyland: Кухни, посуда и техника": "2026-12-23"
    },
    "url": "https://www.toyland.md/ru/item/igrovoy-nabor-dlya-dvoikh-ovoshchi-frukty-na-lipuchkakh"
+  },
+  "tl-14437": {
+   "ages": [
+    "8+"
+   ],
+   "baseline": true,
+   "brand": "Goliath",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     400.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img70032_3.jpg",
+   "name": "Настольная игра Goliath Волшебная Ручка (Stiloul Fermecat), 520 заданий, игра на скорость рисования, 8+",
+   "old_price": 0.0,
+   "price": 400.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igra-zacharovannaya-ruchka"
   },
   "tl-14552": {
    "age_read": true,
@@ -22935,6 +23524,30 @@
    },
    "url": "https://www.toyland.md/ru/item/magnitnyy-derevyannyy-pazl-akvarium-s-rybkami"
   },
+  "tl-15183": {
+   "ages": [
+    "6+"
+   ],
+   "baseline": true,
+   "brand": "Raspundel Istetel",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     1690.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img72579_2.jpg",
+   "name": "Набор Raspundel Istetel, Интерактивная ручка и книга Путешествие во Вселенную, 6+",
+   "old_price": 0.0,
+   "price": 1690.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/pachet-raspundel-istetel-creion-si-carte-calatorie-in-univers"
+  },
   "tl-15355": {
    "ages": [],
    "baseline": true,
@@ -22956,6 +23569,138 @@
     "Toyland: Наборы по профессиям": "2026-12-23"
    },
    "url": "https://www.toyland.md/ru/item/igrovoy-nabor-doktor-3-v-1-v-chemodane-bolnitsa-38-el-so-svetom-i-vodyanym-nasosom"
+  },
+  "tl-15358": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     1365.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img73039_1.jpg",
+   "name": "Игрушечный фотоаппарат в наборе (М9-У)",
+   "old_price": 0.0,
+   "price": 1365.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrushechnyy-fotoapparat-v-nabore-m9-u"
+  },
+  "tl-15359": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     1085.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img73040_1.jpg",
+   "name": "Набор игрушечной фотокамеры (M5-H2(L))",
+   "old_price": 0.0,
+   "price": 1085.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/nabor-igrushechnoy-fotokamery-m5-h2l"
+  },
+  "tl-15360": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     1085.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img73041_1.jpg",
+   "name": "Набор игрушечной фотокамеры (M5-D1(L))",
+   "old_price": 0.0,
+   "price": 1085.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/nabor-igrushechnoy-fotokamery-m5-d1l"
+  },
+  "tl-15361": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     1085.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img73042_1.jpg",
+   "name": "Набор игрушечной фотокамеры (M5-D2(L))",
+   "old_price": 0.0,
+   "price": 1085.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/nabor-igrushechnoy-fotokamery-m5-d2l"
+  },
+  "tl-15362": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     1085.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img73043_1.jpg",
+   "name": "Набор игрушечной фотокамеры (M5-Y(L))",
+   "old_price": 0.0,
+   "price": 1085.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/nabor-igrushechnoy-fotokamery-m5-yl"
+  },
+  "tl-15363": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     1085.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img73044_1.jpg",
+   "name": "Набор игрушечной фотокамеры (M5-K(L))",
+   "old_price": 0.0,
+   "price": 1085.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/nabor-igrushechnoy-fotokamery-m5-kl"
   },
   "tl-15432": {
    "ages": [],
@@ -23192,6 +23937,29 @@
    },
    "url": "https://www.toyland.md/ru/item/ms-1000g-nisip-kinetic-in-cutie-1000-g-motion-sand-rezerva-zja357773"
   },
+  "tl-15541": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Pets and Robo Alive",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     590.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img74068_9.jpg",
+   "name": "Интерактивный игровой набор Pets Alive - Мама уточка с сюрпризом Zuru",
+   "old_price": 899.0,
+   "price": 590.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/interaktivnyy-igrovoy-nabor-pets-alive-mama-utochka-s-syurprizom-zuru"
+  },
   "tl-15551": {
    "age_read": true,
    "ages": [
@@ -23414,6 +24182,31 @@
    },
    "url": "https://www.toyland.md/ru/item/igrovoy-nabor-rozovaya-sokovyzhimalka-s-aksessuarami-zja343960"
   },
+  "tl-15680": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     390.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img73986_1.jpg",
+   "name": "Деревянная корзина для фруктов, нарезка 12 шт., ZJA359678",
+   "old_price": 0.0,
+   "price": 390.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/derevyannaya-korzina-dlya-fruktov-narezka-12-sht-zja359678"
+  },
   "tl-15681": {
    "ages": [],
    "baseline": true,
@@ -23435,6 +24228,94 @@
     "Toyland: Пазлы": "2026-12-20"
    },
    "url": "https://www.toyland.md/ru/item/derevyannyy-pazl-zhivotnye-raznye-vidy-zja359681"
+  },
+  "tl-15920": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Fluffie Stuffiez",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     520.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img74503_3.jpg",
+   "name": "Антистрессовая игрушка для кошек серии Fluffie Stuffiez Small Plush ~ 20 см",
+   "old_price": 0.0,
+   "price": 520.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/antistressovaya-igrushka-dlya-koshek-serii-fluffie-stuffiez-small-plush-20-sm"
+  },
+  "tl-15922": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Fluffie Stuffiez",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     520.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img74505_3.jpg",
+   "name": "Игрушка-обезьянка-антистресс Серия Fluffie Stuffiez Small Plush ~ 20 см",
+   "old_price": 0.0,
+   "price": 520.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrushka-obezyanka-antistress-seriya-fluffie-stuffiez-small-plush-20-sm"
+  },
+  "tl-15923": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Fluffie Stuffiez",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     520.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img74506_3.jpg",
+   "name": "Игрушка-антистресс Лошадь Пегас Серия Fluffie Stuffiez Маленький Плюш ~ 20 см",
+   "old_price": 0.0,
+   "price": 520.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrushka-antistress-loshad-pegas-seriya-fluffie-stuffiez-malenkiy-plyush-20-sm"
+  },
+  "tl-15924": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Fluffie Stuffiez",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     520.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img74507_3.jpg",
+   "name": "Fluffie Stuffiez Small Plush серия игрушка-антистресс для щенков ~ 20 см",
+   "old_price": 0.0,
+   "price": 520.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/fluffie-stuffiez-small-plush-seriya-igrushka-antistress-dlya-shchenkov-20-sm"
   },
   "tl-16026": {
    "age_read": true,
@@ -23533,6 +24414,439 @@
    },
    "url": "https://www.toyland.md/ru/item/planshet-s-lcd-ekranom-21-sm-monokhromnyy-edinorog-zja347424"
   },
+  "tl-16349": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     220.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75276_2.jpg",
+   "name": "Корзина для пикника с игрушечным фастфудом 20 шт., ZJA350501",
+   "old_price": 0.0,
+   "price": 220.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/korzina-dlya-piknika-s-igrushechnym-fastfudom-20-sht-zja350501"
+  },
+  "tl-16350": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     220.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75277_2.jpg",
+   "name": "Корзина для пикника с игрушечным фастфудом 11 шт., ZJA350500",
+   "old_price": 0.0,
+   "price": 220.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/korzina-dlya-piknika-s-igrushechnym-fastfudom-11-sht-zja350500"
+  },
+  "tl-16354": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     49.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75279_1.jpg",
+   "name": "Игровой набор, Мороженое и пончики, с приборами, ZJA338393",
+   "old_price": 0.0,
+   "price": 49.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabor-morozhenoe-i-ponchiki-s-priborami-zja338393"
+  },
+  "tl-16355": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     49.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75280_1.jpg",
+   "name": "Игровой набор, Пицца и пончики, с посудой, ZJA338391",
+   "old_price": 0.0,
+   "price": 49.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabor-pitstsa-i-ponchiki-s-posudoy-zja338391"
+  },
+  "tl-16356": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     49.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75281_1.jpg",
+   "name": "Игровой набор, Мороженое и десерты, ZJA338386",
+   "old_price": 0.0,
+   "price": 49.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabor-morozhenoe-i-deserty-zja338386"
+  },
+  "tl-16357": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     49.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75282_1.jpg",
+   "name": "Игровой набор, Торт и мороженое, ZJA338383",
+   "old_price": 0.0,
+   "price": 49.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabor-tort-i-morozhenoe-zja338383"
+  },
+  "tl-16359": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     64.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75284_1.jpg",
+   "name": "Игровой набор, Вишневый торт, столовые приборы и аксессуары, ZJA332818",
+   "old_price": 0.0,
+   "price": 64.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabor-vishnevyy-tort-stolovye-pribory-i-aksessuary-zja332818"
+  },
+  "tl-16360": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     89.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75285_1.jpg",
+   "name": "Игровой набор,Торт и поднос с игрушечной едой, ZJA332823",
+   "old_price": 0.0,
+   "price": 89.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabortort-i-podnos-s-igrushechnoy-edoy-zja332823"
+  },
+  "tl-16362": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     59.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75287_1.jpg",
+   "name": "Детский чайный сервиз с десертами и аксессуарами, ZJA297456",
+   "old_price": 0.0,
+   "price": 59.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/detskiy-chaynyy-serviz-s-desertami-i-aksessuarami-zja297456"
+  },
+  "tl-16363": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     69.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75289_1.jpg",
+   "name": "Игровой набор,Пицца, хот-дог и мороженое, ZJA362372",
+   "old_price": 0.0,
+   "price": 69.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-naborpitstsa-khot-dog-i-morozhenoe-zja362372"
+  },
+  "tl-16364": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     69.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75290_1.jpg",
+   "name": "Детский чайный сервиз с тортом и аксессуарами, ZJA362374",
+   "old_price": 0.0,
+   "price": 69.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/detskiy-chaynyy-serviz-s-tortom-i-aksessuarami-zja362374"
+  },
+  "tl-16365": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     69.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75291_1.jpg",
+   "name": "Игровой набор,Торт с кексами и аксессуарами, ZJA362375",
+   "old_price": 0.0,
+   "price": 69.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabortort-s-keksami-i-aksessuarami-zja362375"
+  },
+  "tl-16366": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     69.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75292_1.jpg",
+   "name": "Игровой набор, Мороженое и аксессуары, ZJA362378",
+   "old_price": 0.0,
+   "price": 69.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabor-morozhenoe-i-aksessuary-zja362378"
+  },
+  "tl-16367": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     64.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75293_2.jpg",
+   "name": "Игровой набор, Создай десерт, ZJA288797",
+   "old_price": 0.0,
+   "price": 64.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabor-sozday-desert-zja288797"
+  },
+  "tl-16368": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     89.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75294_3.jpg",
+   "name": "Детский чайный сервиз с игрушечными десертами, ZJA288800",
+   "old_price": 0.0,
+   "price": 89.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/detskiy-chaynyy-serviz-s-igrushechnymi-desertami-zja288800"
+  },
+  "tl-16369": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     84.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75295_2.jpg",
+   "name": "Игровой набор, Пицца и фастфуд, ZJA288802",
+   "old_price": 0.0,
+   "price": 84.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabor-pitstsa-i-fastfud-zja288802"
+  },
+  "tl-16370": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     260.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75296_2.jpg",
+   "name": "Детский чайный сервиз с пирожным и пончиками, ZJA330127",
+   "old_price": 0.0,
+   "price": 260.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/detskiy-chaynyy-serviz-s-pirozhnym-i-ponchikami-zja330127"
+  },
+  "tl-16371": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     129.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75297_2.jpg",
+   "name": "Игровой набор, праздничный торт с аксессуарами, ZJA323784",
+   "old_price": 0.0,
+   "price": 129.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabor-prazdnichnyy-tort-s-aksessuarami-zja323784"
+  },
+  "tl-16372": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     149.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75298_2.jpg",
+   "name": "Детский чайный сервиз и духовка с подсветкой, ZJA323782",
+   "old_price": 0.0,
+   "price": 149.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabor-prazdnichnyy-tort-s-aksessuarami-zja323782"
+  },
   "tl-16373": {
    "age_read": true,
    "ages": [
@@ -23557,6 +24871,325 @@
     "Toyland: Творчество": "2026-12-23"
    },
    "url": "https://www.toyland.md/ru/item/tarelka-s-pitstsey-i-igrushechnymi-aksessuarami-15-sht-zja323769"
+  },
+  "tl-16374": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     150.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75300_2.jpg",
+   "name": "Игровой набор, Тарелка с фастфудом, 15 предметов, ZJA323767",
+   "old_price": 0.0,
+   "price": 150.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabor-tarelka-s-fastfudom-15-predmetov-zja323767"
+  },
+  "tl-16375": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     84.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75302_2.jpg",
+   "name": "Игровой набор, Корзина с фруктами, посуда и столовые приборы, ZJA323777",
+   "old_price": 0.0,
+   "price": 84.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabor-korzina-s-fruktami-posuda-i-stolovye-pribory-zja323777"
+  },
+  "tl-16376": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     190.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75304_2.jpg",
+   "name": "Детский чайный сервиз с тортом и игрушечными фруктами 25 предм., ZJA323773",
+   "old_price": 0.0,
+   "price": 190.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/detskiy-chaynyy-serviz-s-tortom-i-igrushechnymi-fruktami-25-predm-zja323773"
+  },
+  "tl-16377": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     210.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75305_1.jpg",
+   "name": "Игровой набор Корзина с посудой и чайным сервизом 21 предмет, ZJA323761",
+   "old_price": 0.0,
+   "price": 210.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabor-korzina-s-posudoy-i-chaynym-servizom-21-predmet-zja323761"
+  },
+  "tl-16378": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     220.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75306_1.jpg",
+   "name": "Игровой набор, Корзина для пикника с посудой и кухонными принадлежностями 23 предм., ZJA323760",
+   "old_price": 0.0,
+   "price": 220.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabor-korzina-dlya-piknika-s-posudoy-i-kukhonnymi-prinadlezhnostyami-23-predm-zja323760"
+  },
+  "tl-16380": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     199.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75308_2.jpg",
+   "name": "Игровой набор, Фрукты для нарезки в корзине, ZJA323766",
+   "old_price": 0.0,
+   "price": 199.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabor-frukty-dlya-narezki-v-korzine-zja323766"
+  },
+  "tl-16381": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     69.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75309_2.jpg",
+   "name": "Игровой набор, Пикник с десертами в корзине, ZJA345316",
+   "old_price": 0.0,
+   "price": 69.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabor-piknik-s-desertami-v-korzine-zja345316"
+  },
+  "tl-16382": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     180.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75310_2.jpg",
+   "name": "Игровой набор, Пикник с гамбургером в корзине, ZJA345314",
+   "old_price": 0.0,
+   "price": 180.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabor-piknik-s-gamburgerom-v-korzine-zja345314"
+  },
+  "tl-16383": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     210.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75311_2.jpg",
+   "name": "Игровой набор, Овощи для нарезки в корзине, ZJA345313",
+   "old_price": 0.0,
+   "price": 210.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabor-ovoshchi-dlya-narezki-v-korzine-zja345313"
+  },
+  "tl-16384": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     199.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75312_2.jpg",
+   "name": "Игровой набор, Овощи для нарезки в корзине, ZJA323765",
+   "old_price": 0.0,
+   "price": 199.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabor-ovoshchi-dlya-narezki-v-korzine-zja323765"
+  },
+  "tl-16389": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     144.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75317_2.jpg",
+   "name": "Игровой набор, Плита с принадлежностями и посудой, ZJA324164",
+   "old_price": 0.0,
+   "price": 144.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabor-plita-s-prinadlezhnostyami-i-posudoy-zja324164"
+  },
+  "tl-16391": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     499.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75319_2.jpg",
+   "name": "Игровой набор, Кухня 2 в 1, с аксессуарами, ZJA357307",
+   "old_price": 0.0,
+   "price": 499.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabor-kukhnya-2-v-1-s-aksessuarami-zja357307"
+  },
+  "tl-16392": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     239.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img75320_1.jpg",
+   "name": "Игровой набор, Раковина с посудой и столовыми приборами, ZJA349732",
+   "old_price": 0.0,
+   "price": 239.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabor-rakovina-s-posudoy-i-stolovymi-priborami-zja349732"
   },
   "tl-16407": {
    "age_read": true,
@@ -23749,6 +25382,31 @@
    },
    "url": "https://www.toyland.md/ru/item/igrovoy-nabor-kukhnya-iz-50-predmetov-zja350510"
   },
+  "tl-16705": {
+   "age_read": true,
+   "ages": [
+    "6+"
+   ],
+   "baseline": true,
+   "brand": "Laser X",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     580.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img76231_2.jpg",
+   "name": "Игрушечный набор раций - Laser X Ultra для двух игроков",
+   "old_price": 0.0,
+   "price": 580.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrushechnyy-nabor-ratsiy-laser-x-ultra-dlya-dvukh-igrokov"
+  },
   "tl-16799": {
    "age_read": true,
    "ages": [
@@ -23773,6 +25431,240 @@
     "Toyland: Развивающие": "2026-12-23"
    },
    "url": "https://www.toyland.md/ru/item/razvivayushchaya-igrushka-sorter-umnyy-domik-12-form"
+  },
+  "tl-16901": {
+   "age_read": true,
+   "ages": [
+    "1+"
+   ],
+   "baseline": true,
+   "brand": "Kiddi Smart",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     549.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img76719_9.jpg",
+   "name": "Интерактивная игрушка с звуками и светом Божья коровка Kiddi Smart",
+   "old_price": 0.0,
+   "price": 549.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/interaktivnaya-igrushka-s-zvukami-i-svetom-bozhya-korovka-kiddi-smart"
+  },
+  "tl-17324": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Raspundel Istetel",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     370.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img77515_3.jpg",
+   "name": "Книга \"Распундел Иштетел\": Путешествие по временам года на волшебном паровозике",
+   "old_price": 0.0,
+   "price": 370.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/55797-raspundel-istetel-carte-trenuletul-calator"
+  },
+  "tl-17325": {
+   "age_read": true,
+   "ages": [
+    "3-7 лет"
+   ],
+   "baseline": true,
+   "brand": "Raspundel Istetel",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     370.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img77516_4.jpg",
+   "name": "Умный Ответчик, книга \"Ростомер для детей\"",
+   "old_price": 0.0,
+   "price": 370.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/umnyy-otvetchik-kniga-rostomer-dlya-detey"
+  },
+  "tl-17326": {
+   "age_read": true,
+   "ages": [
+    "2-6 лет"
+   ],
+   "baseline": true,
+   "brand": "Raspundel Istetel",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     240.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img77517_3.jpg",
+   "name": "Умный Ответчик, книга \"Лето\"",
+   "old_price": 0.0,
+   "price": 240.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/umnyy-otvetchik-kniga-leto"
+  },
+  "tl-17327": {
+   "age_read": true,
+   "ages": [
+    "2-6 лет"
+   ],
+   "baseline": true,
+   "brand": "Raspundel Istetel",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     240.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img77518_3.jpg",
+   "name": "Умный Ответчик, книга \"Осень\"",
+   "old_price": 0.0,
+   "price": 240.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/umnyy-otvetchik-kniga-osen"
+  },
+  "tl-17328": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Raspundel Istetel",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     540.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img77519_3.jpg",
+   "name": "Умный Ответчик, книга \"Приключения на море\"",
+   "old_price": 0.0,
+   "price": 540.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/umnyy-otvetchik-kniga-priklyucheniya-na-more"
+  },
+  "tl-17329": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Raspundel Istetel",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     1690.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img77520_3.jpg",
+   "name": "Набор Умный Ответчик, карандаш и книга \"Мир животных\", 2.0",
+   "old_price": 0.0,
+   "price": 1690.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/nabor-umnyy-otvetchik-karandash-i-kniga-mir-zhivotnykh-20"
+  },
+  "tl-17330": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Raspundel Istetel",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     1690.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img77521_3.jpg",
+   "name": "Набор Умный Ответчик, карандаш и книга \"Мои первые формы и цвета\"",
+   "old_price": 0.0,
+   "price": 1690.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/nabor-umnyy-otvetchik-karandash-i-kniga-moi-pervye-formy-i-tsveta"
+  },
+  "tl-17331": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Raspundel Istetel",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     1490.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img77522_3.jpg",
+   "name": "Умный Ответчик, интерактивный карандаш 2.0, новая версия",
+   "old_price": 0.0,
+   "price": 1490.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/umnyy-otvetchik-interaktivnyy-karandash-20-novaya-versiya"
+  },
+  "tl-17354": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     49.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img74887_2.jpg",
+   "name": "Планшет с LCD-экраном 21 см монохромный Дино ZJA347426",
+   "old_price": 170.0,
+   "price": 49.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/planshet-s-lcd-ekranom-21-sm-monokhromnyy-dino-zja347426"
   },
   "tl-17356": {
    "age_read": true,
@@ -23958,6 +25850,153 @@
    },
    "url": "https://www.toyland.md/ru/item/mega-sinyaya-derevyannaya-kukhnya-s-kholodilnikom-stiralnoy-mashinoy-mikrovolnovoy-pechyu-i-drugimi-aksessuarami-zja35966938ec7ea5e736ee854bf6b31dd8dbdd64"
   },
+  "tl-17540": {
+   "age_read": true,
+   "ages": [
+    "2+"
+   ],
+   "baseline": true,
+   "brand": "Battat",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     320.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img78171_7.jpg",
+   "name": "Машинка инерционная серии Лапкомобили\" - Котик, цвет оранжевый\"",
+   "old_price": 0.0,
+   "price": 320.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/mashinka-inertsionnaya-serii-lapkomobili-kotik-tsvet-oranzhevyy"
+  },
+  "tl-17541": {
+   "age_read": true,
+   "ages": [
+    "2+"
+   ],
+   "baseline": true,
+   "brand": "Battat",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     320.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img78172_8.jpg",
+   "name": "Машинка инерционная серии Лапкомобили\" - Песик, цвет бирюза\"",
+   "old_price": 0.0,
+   "price": 320.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/mashinka-inertsionnaya-serii-lapkomobili-pesik-tsvet-biryuza"
+  },
+  "tl-17542": {
+   "age_read": true,
+   "ages": [
+    "2+"
+   ],
+   "baseline": true,
+   "brand": "Battat",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     320.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img78173_5.jpg",
+   "name": "Машинка инерционная серии Лапкомобили\" - Песик, цвет океан\"",
+   "old_price": 0.0,
+   "price": 320.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/mashinka-inertsionnaya-serii-lapkomobili-pesik-tsvet-okean"
+  },
+  "tl-17543": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Battat",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     1590.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img78174_11.jpg",
+   "name": "Обучающий набор со световым центром Look & Shine™ - Свет открытий",
+   "old_price": 0.0,
+   "price": 1590.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/obuchayushchiy-nabor-so-svetovym-tsentrom-look-shine-svet-otkrytiy"
+  },
+  "tl-17551": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "PIRATIX",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     590.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img78153_9.jpg",
+   "name": "Игровой набор Piratix S - Королевская акула",
+   "old_price": 0.0,
+   "price": 590.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabor-piratix-s-korolevskaya-akula"
+  },
+  "tl-17552": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "PIRATIX",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     590.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img78154_9.jpg",
+   "name": "Игровой набор Piratix S - Королевская черная акула",
+   "old_price": 0.0,
+   "price": 590.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrovoy-nabor-piratix-s-korolevskaya-chernaya-akula"
+  },
   "tl-17555": {
    "age_read": true,
    "ages": [
@@ -24130,6 +26169,31 @@
    },
    "url": "https://www.toyland.md/ru/item/stolik-s-proektorom-v-chemodane-zja3310656aceecd5020c535ee88e953809f03211"
   },
+  "tl-17681": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     320.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img78110_5.jpg",
+   "name": "КОПИЛКА-ИГРУШКА РАЗНЫЕ ЦВЕТА ZJA339399",
+   "old_price": 0.0,
+   "price": 320.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/kopilka-igrushka-raznye-tsveta-zja339399"
+  },
   "tl-17747": {
    "ages": [],
    "baseline": true,
@@ -24151,6 +26215,219 @@
     "Toyland: Развивающие": "2026-12-23"
    },
    "url": "https://www.toyland.md/ru/item/konstruktor-elektronnyy-doka-162-skhemy"
+  },
+  "tl-17837": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Pets and Robo Alive",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     780.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img78495_8.jpg",
+   "name": "Интерактивный игровой набор Robo Alive - Глубоководный сюрприз. Большая белая акула",
+   "old_price": 0.0,
+   "price": 780.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/interaktivnyy-igrovoy-nabor-robo-alive-glubokovodnyy-syurpriz-bolshaya-belaya-akula"
+  },
+  "tl-17847": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Kiddi Smart",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     960.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img78504_2.jpg",
+   "name": "Интерактивная двуязычная обучающая игрушка - Smart-часы",
+   "old_price": 0.0,
+   "price": 960.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/interaktivnaya-dvuyazychnaya-obuchayushchaya-igrushka-smart-chasy"
+  },
+  "tl-17848": {
+   "age_read": true,
+   "ages": [
+    "12 мес+"
+   ],
+   "baseline": true,
+   "brand": "Kiddi Smart",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     440.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img78503_7.jpg",
+   "name": "Пианино Kiddi Smart - Цветные нотки (свет)",
+   "old_price": 0.0,
+   "price": 440.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/pianino-kiddi-smart-tsvetnye-notki-svet"
+  },
+  "tl-17854": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     620.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img74948_1.jpg",
+   "name": "Игрушечная колонка с микрофоном (XL-608U)",
+   "old_price": 0.0,
+   "price": 620.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrushechnaya-kolonka-s-mikrofonom-xl-608u"
+  },
+  "tl-17878": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Raspundel Istetel",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     1690.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img79048_3.jpg",
+   "name": "\"Умный Ответчик\": карандаш и книга \"Вхожу в игру, учусь сразу\", 2.0",
+   "old_price": 0.0,
+   "price": 1690.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/umnyy-otvetchik-karandash-i-kniga-vkhozhu-v-igru-uchus-srazu-20"
+  },
+  "tl-17879": {
+   "age_read": true,
+   "ages": [
+    "2-6 лет"
+   ],
+   "baseline": true,
+   "brand": "Raspundel Istetel",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     240.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img79049_3.jpg",
+   "name": "Умный Ответчик, книга \"Весна\"",
+   "old_price": 0.0,
+   "price": 240.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/umnyy-otvetchik-kniga-vesna"
+  },
+  "tl-17880": {
+   "age_read": true,
+   "ages": [
+    "8-12 лет"
+   ],
+   "baseline": true,
+   "brand": "Raspundel Istetel",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     540.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img79050_3.jpg",
+   "name": "Умный Ответчик, книга \"Первая помощь\"",
+   "old_price": 0.0,
+   "price": 540.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/umnyy-otvetchik-kniga-pervaya-pomoshch"
+  },
+  "tl-17881": {
+   "age_read": true,
+   "ages": [
+    "4-8 лет"
+   ],
+   "baseline": true,
+   "brand": "Raspundel Istetel",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     540.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img79051_4.jpg",
+   "name": "Умный Ответчик, книга \"Сказки со всего мира\"",
+   "old_price": 0.0,
+   "price": 540.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/umnyy-otvetchik-kniga-skazki-so-vsego-mira"
+  },
+  "tl-17882": {
+   "age_read": true,
+   "ages": [
+    "3-7 лет"
+   ],
+   "baseline": true,
+   "brand": "Raspundel Istetel",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     540.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img79052_4.jpg",
+   "name": "Умный Ответчик, книга \"Мы не боимся темноты\"",
+   "old_price": 0.0,
+   "price": 540.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/umnyy-otvetchik-kniga-my-ne-boimsya-temnoty"
   },
   "tl-18037": {
    "age_read": true,
@@ -24175,6 +26452,200 @@
    },
    "url": "https://www.toyland.md/ru/item/sensornyy-kub-s-myagkimi-elementami-clemmy-soft-cube-sensory"
   },
+  "tl-18108": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Battat",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     370.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img79360_5.jpg",
+   "name": "Магнитный игровой набор для рыбалки Battat с 2 удочками и 4 рыбками",
+   "old_price": 0.0,
+   "price": 370.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/magnitnyy-igrovoy-nabor-dlya-rybalki-battat-s-2-udochkami-i-4-rybkami"
+  },
+  "tl-18260": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Pets and Robo Alive",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     340.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img79638_7.jpg",
+   "name": "Интерактивная игрушка Pets Alive S1 - Волшебная русалочка Жемчужная ракушка",
+   "old_price": 0.0,
+   "price": 340.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/interaktivnaya-igrushka-pets-alive-s1-volshebnaya-rusalochka-zhemchuzhnaya-rakushka"
+  },
+  "tl-18261": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Pets and Robo Alive",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     340.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img79639_7.jpg",
+   "name": "Интерактивная игрушка Pets Alive S1 - Волшебная русалочка Розовая звезда",
+   "old_price": 0.0,
+   "price": 340.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/interaktivnaya-igrushka-pets-alive-s1-volshebnaya-rusalochka-rozovaya-zvezda"
+  },
+  "tl-18346": {
+   "age_read": true,
+   "ages": [
+    "2+"
+   ],
+   "baseline": true,
+   "brand": "Pets and Robo Alive",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     340.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img79822_7.jpg",
+   "name": "Интерактивная игрушка Pets Alive S1 - Белочка (оранжевый)",
+   "old_price": 0.0,
+   "price": 340.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/interaktivnaya-igrushka-pets-alive-s1-belochka-oranzhevyy"
+  },
+  "tl-18347": {
+   "age_read": true,
+   "ages": [
+    "2+"
+   ],
+   "baseline": true,
+   "brand": "Pets and Robo Alive",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     340.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img79823_7.jpg",
+   "name": "Интерактивная игрушка Pets Alive S1 - Розовая белочка, ZURU",
+   "old_price": 0.0,
+   "price": 340.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/9565b-jucarie-interactiva-veverita-roz-s1-pets-alive-zuru"
+  },
+  "tl-18348": {
+   "age_read": true,
+   "ages": [
+    "2+"
+   ],
+   "baseline": true,
+   "brand": "Pets and Robo Alive",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     340.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img79824_7.jpg",
+   "name": "Интерактивная игрушка Pets Alive S1 - Коричневая белочка, ZURU",
+   "old_price": 0.0,
+   "price": 340.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/9565e-jucarie-interactiva-veverita-cafenie-s1-pets-alive-zuru"
+  },
+  "tl-18349": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Pets and Robo Alive",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     590.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img79825_10.jpg",
+   "name": "Интерактивный игровой набор Pets Alive S2 - Игривые котята",
+   "old_price": 0.0,
+   "price": 590.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/interaktivnyy-igrovoy-nabor-pets-alive-s2-igrivye-kotyata"
+  },
+  "tl-18367": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     145.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img79860_2.jpg",
+   "name": "Детская игра \"Кольцеброс\", набор для метания и ловли, 38x38x15 см",
+   "old_price": 0.0,
+   "price": 145.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/detskaya-igra-koltsebros-nabor-dlya-metaniya-i-lovli-38x38x15-sm"
+  },
   "tl-1852": {
    "age_read": true,
    "ages": [],
@@ -24197,6 +26668,1157 @@
     "Toyland: Творчество": "2026-12-23"
    },
    "url": "https://www.toyland.md/ru/item/01958-dz-jucarie-interactiva-pomsies-s2-dragon-zoisunetlumini"
+  },
+  "tl-1854": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "POMSIES",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     239.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img45464_2.jpg",
+   "name": "Игровой набор с интерактивной коалой POMSIES S3 - КИВИ",
+   "old_price": 453.0,
+   "price": 239.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/01958-kk-jucarie-interactiva-pomsies-s3-koala-kiwi"
+  },
+  "tl-1863": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "POMSIES",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     239.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img45466_3.jpg",
+   "name": "Игровой набор с интерактивным щенком POMSIES S2 - Лулу",
+   "old_price": 453.0,
+   "price": 239.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/01958-pi-jucarie-interactiva-pomsies-s2-catelus-lulu"
+  },
+  "tl-18866": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Furreal",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     690.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img80744_5.jpg",
+   "name": "Интерактивная плюшевая игрушка французский бульдог со шлейкой, 21 см, серия Furreal Walk-a-Lots",
+   "old_price": 0.0,
+   "price": 690.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/28161-catelus-interactiv-de-plus-bulldog-francez-cu-lesa-21-cm-furreal-seria-walk-a-lots"
+  },
+  "tl-18867": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Furreal",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     690.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img80745_6.jpg",
+   "name": "Интерактивный плюшевый щенок золотистого ретривера с поводком, 19 см, серия FurReal Wag-a-Lots",
+   "old_price": 0.0,
+   "price": 690.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/28162-catelus-interactiv-de-plus-retriever-auriu-cu-lesa-19-cm-furreal-seria-wag-a-lots"
+  },
+  "tl-18902": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "PLAYMIND",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     320.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img80875_6.jpg",
+   "name": "Космический челнок Astro Venture: Space Shuttle с фигуркой, светом и звуком, 3+ 63112",
+   "old_price": 0.0,
+   "price": 320.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/560012-naveta-spatiala-astro-venture-space-shuttle-cu-figurina-lumini-si-sunete-3-63112"
+  },
+  "tl-18903": {
+   "ages": [
+    "8+"
+   ],
+   "baseline": true,
+   "brand": "X-SHOT",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     130.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img80876_5.jpg",
+   "name": "Игрушечный пистолет X-Shot Micro Gun с 8 поролоновыми шариками, компактный, 8+ 03302",
+   "old_price": 0.0,
+   "price": 130.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/660173-pistol-jucarie-x-shot-micro-gun-cu-8-bile-din-spuma-compact-8-03302"
+  },
+  "tl-18910": {
+   "ages": [
+    "6+"
+   ],
+   "baseline": true,
+   "brand": "X-SHOT",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     140.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img80916_3.jpg",
+   "name": "Игрушечный меч X-Shot из пены, модель ниндзя, легкий и безопасный, 6+ 02693",
+   "old_price": 0.0,
+   "price": 140.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/660196n-sabie-jucarie-din-spuma-x-shot-sword-model-ninja-usoara-si-sigura-6-02693"
+  },
+  "tl-18911": {
+   "ages": [
+    "6+"
+   ],
+   "baseline": true,
+   "brand": "X-SHOT",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     140.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img80917_3.jpg",
+   "name": "Игрушечный меч из поролона X-Shot, пиратская модель, легкий и безопасный, 6+ 02693",
+   "old_price": 0.0,
+   "price": 140.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/660196p-sabie-jucarie-din-spuma-x-shot-sword-model-pirat-usoara-si-sigura-6-02693"
+  },
+  "tl-18935": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Unika toy",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     110.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img80944_3.jpg",
+   "name": "Игрушка-антистресс сквиши щенок со светом Unikatoy SQUIZI, синяя собака, 25589",
+   "old_price": 0.0,
+   "price": 110.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/902344ab-jucarie-antistres-squishy-catel-cu-lumina-unikatoy-squizi-dog-albastru-25589"
+  },
+  "tl-18937": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Unika toy",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     110.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img80946_3.jpg",
+   "name": "Игрушка-антистресс сквиши собачка со светом Unikatoy SQUIZI, розовая собака 25589",
+   "old_price": 0.0,
+   "price": 110.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/902344r-jucarie-antistres-squishy-catel-cu-lumina-unikatoy-squizi-dog-roz-25589"
+  },
+  "tl-18938": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Unika toy",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     110.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img80947_3.jpg",
+   "name": "Игрушка-антистресс сквиши собака со светом Unikatoy SQUIZI, белая собака, 25589",
+   "old_price": 0.0,
+   "price": 110.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/902344al-jucarie-antistres-squishy-catel-cu-lumina-unikatoy-squizi-dog-alb-25589"
+  },
+  "tl-18945": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Unika toy",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     280.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img80969_1.jpg",
+   "name": "Магнитная игра для рыбалки детская Unikatoy 23331, Розовая",
+   "old_price": 0.0,
+   "price": 280.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/911268-peste-roz-joc-pescuit-magnetic-copii-unikatoy-23331"
+  },
+  "tl-18946": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Unika toy",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     280.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img80970_1.jpg",
+   "name": "Магнитная игра рыбалка для детей Unikatoy 23331, Зеленая",
+   "old_price": 0.0,
+   "price": 280.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/911268-crab-verde-joc-pescuit-magnetic-copii-unikatoy-23331"
+  },
+  "tl-18965": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "KINETIC SAND",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     290.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img80977_3.jpg",
+   "name": "Кинетический песок СИНИЙ, оригинальный Kinetic Sand 907 г для лепки детьми, 55916",
+   "old_price": 0.0,
+   "price": 290.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750014-albastru-nisip-kinetic-albastru-kinetic-sand-original-907-g-pentru-copii-modelabil-55916"
+  },
+  "tl-18966": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "KINETIC SAND",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     290.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img80978_3.jpg",
+   "name": "Кинетический песок ЗЕЛЁНЫЙ, оригинальный Kinetic Sand 907 г лепной для детей, 55916",
+   "old_price": 0.0,
+   "price": 290.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750014-verde-nisip-kinetic-verde-kinetic-sand-original-907-g-pentru-copii-modelabil-55916"
+  },
+  "tl-18967": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "KINETIC SAND",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     290.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img80979_3.jpg",
+   "name": "Кинетический песок MOV, оригинальный кинетический песок 907 г для детей лепной, 55916",
+   "old_price": 0.0,
+   "price": 290.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750014-mov-nisip-kinetic-mov-kinetic-sand-original-907-g-pentru-copii-modelabil-55916"
+  },
+  "tl-18970": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "RAINBOCORNS",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     420.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img80989_8.jpg",
+   "name": "Плюшевая игрушка-сюрприз Rainbocorns Kittycorn Nia S9, кремовый хвост, коллекционная, 3+ 03354",
+   "old_price": 0.0,
+   "price": 420.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/660182-3-jucarie-de-plus-surpriza-rainbocorns-kittycorn-nia-s9-coada-crem-de-colectie-3-03354"
+  },
+  "tl-18971": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "RAINBOCORNS",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     420.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img80990_9.jpg",
+   "name": "660182-4 Jucarie de plus surpriza Rainbocorns Kittycorn Dolly S9, coada alba, de colectie, 3+ 03354",
+   "old_price": 0.0,
+   "price": 420.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/660182-4-jucarie-de-plus-surpriza-rainbocorns-kittycorn-cleo-s9-coada-alba-de-colectie-3-03354"
+  },
+  "tl-18973": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "RAINBOCORNS",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     420.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img80992_7.jpg",
+   "name": "Мягкая игрушка-сюрприз Rainbocorns Kittycorn Lily S9, бежевый хвост, коллекционная, 3+ 03354",
+   "old_price": 0.0,
+   "price": 420.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/660182-6-jucarie-de-plus-surpriza-rainbocorns-kittycorn-fluffles-s9-coada-bej-de-colectie-3-03354"
+  },
+  "tl-18980": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Unika toy",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     99.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img80940_3.jpg",
+   "name": "Антистрессовая мягкая игрушка-сквиши монстр Unikatoy SQUIZI, желтая, 25682",
+   "old_price": 0.0,
+   "price": 99.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/902380g-jucarie-antistres-squishy-plush-monster-unikatoy-squizi-galben-cu-un-ochi-25682"
+  },
+  "tl-18981": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Unika toy",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     99.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img80941_3.jpg",
+   "name": "Антистрессовая мягкая игрушка-сквиш монстр Unikatoy SQUIZI, оранжевая, 25682",
+   "old_price": 0.0,
+   "price": 99.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/902380p-jucarie-antistres-squishy-plush-monster-unikatoy-squizi-portocaliu-cu-mustata-25682"
+  },
+  "tl-18982": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Unika toy",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     99.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img80942_4.jpg",
+   "name": "Игрушка-антистресс плюшевый монстр Unikatoy SQUIZI, зеленый, 25682",
+   "old_price": 0.0,
+   "price": 99.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/902380v-jucarie-antistres-squishy-plush-monster-unikatoy-squizi-verde-cu-cornite-25682"
+  },
+  "tl-18983": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Unika toy",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     99.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img80943_3.jpg",
+   "name": "Игрушка-антистресс мягкая плюшевая монстр Unikatoy SQUIZI, фиолетовый, 25682",
+   "old_price": 0.0,
+   "price": 99.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/902380m-jucarie-antistres-squishy-plush-monster-unikatoy-squizi-mov-cu-antene-25682"
+  },
+  "tl-18985": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Unika toy",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     130.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img80901_1.jpg",
+   "name": "Палитра полиции Stop Go со светом для детей Unikatoy 25154",
+   "old_price": 0.0,
+   "price": 130.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/912295-paleta-politie-stop-go-cu-lumina-copii-unikatoy-25154"
+  },
+  "tl-18986": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "KINETIC SAND",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     290.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img80905_3.jpg",
+   "name": "Kinetikus homok NATURAL, eredeti Kinetic Sand 907 g gyerekeknek modellalhato, 57019",
+   "old_price": 0.0,
+   "price": 290.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750408-nisip-kinetic-natural-kinetic-sand-original-907-g-pentru-copii-modelabil-57019"
+  },
+  "tl-19200": {
+   "age_read": true,
+   "ages": [
+    "1+"
+   ],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     340.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img81315_9.jpg",
+   "name": "Интерактивная игрушка Волчок Бегемот Battat",
+   "old_price": 0.0,
+   "price": 340.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/t1830z-jucarie-interactiva-titirez-hipopotam-battat"
+  },
+  "tl-19202": {
+   "age_read": true,
+   "ages": [
+    "5+"
+   ],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     360.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img81317_8.jpg",
+   "name": "Интерактивная игрушка со звуками и светом Мегафон Battat",
+   "old_price": 0.0,
+   "price": 360.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/bx2543z-jucarie-interactiva-cu-sunete-si-lumini-megafon-battat"
+  },
+  "tl-19507": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "PLAYMIND",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     790.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img81813_6.jpg",
+   "name": "Набор для игры в космос Playmind Astro Venture, космическая ракета с астронавтом и транспортным средством, +3 года",
+   "old_price": 0.0,
+   "price": 790.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/560014-set-de-joaca-spatiala-playmind-astro-venture-racheta-spatiala-cu-astronaut-si-vehicul-3-ani"
+  },
+  "tl-19508": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "PLAYMIND",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     420.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img81814_6.jpg",
+   "name": "Космический игровой набор Playmind Astro Venture Manned Walker, космический робот с астронавтом и аксессуарами, +3 года",
+   "old_price": 0.0,
+   "price": 420.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/560016-set-de-joaca-spatiala-playmind-astro-venture-manned-walker-robot-spatial-cu-astronaut-si-accesorii-3-ani"
+  },
+  "tl-19509": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "PLAYMIND",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     520.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img81815_10.jpg",
+   "name": "Набор для игры в космос Playmind Astro Venture, космический челнок и марсоход с астронавтами, +3 года",
+   "old_price": 0.0,
+   "price": 520.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/560017-set-de-joaca-spatiala-playmind-astro-venture-naveta-spatiala-si-rover-cu-astronauti-3-ani"
+  },
+  "tl-19611": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "TECH DECK",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     220.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img81885_1.jpg",
+   "name": "Велосипед BMX для пальцев Tech Deck BMX, синий",
+   "old_price": 0.0,
+   "price": 220.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750061a-bicicleta-bmx-pentru-degete-tech-deck-bmx-albastru"
+  },
+  "tl-19612": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "TECH DECK",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     220.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img81886_1.jpg",
+   "name": "Технический палубный BMX велосипед для пальцев, розово-черный",
+   "old_price": 0.0,
+   "price": 220.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750061r-bicicleta-bmx-pentru-degete-tech-deck-bmx-roz-negru"
+  },
+  "tl-19622": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "KINETIC SAND",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     390.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img81862_4.jpg",
+   "name": "Набор кинетического песка фиолетового цвета Spin Master Kinetic Sand Sandbox с подносом и формочками, +3 года",
+   "old_price": 0.0,
+   "price": 390.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750210m-set-nisip-kinetic-mov-spin-master-kinetic-sand-sandbox-cu-tavita-si-forme-3-ani"
+  },
+  "tl-19623": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "KINETIC SAND",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     390.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img81863_3.jpg",
+   "name": "Набор кинетического песка синего цвета Spin Master Kinetic Sand с песочницей, поддоном и формами, +3 года",
+   "old_price": 0.0,
+   "price": 390.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750210a-set-nisip-kinetic-albastru-spin-master-kinetic-sand-sandbox-cu-tavita-si-forme-3-ani"
+  },
+  "tl-19624": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "KINETIC SAND",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     390.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img81864_3.jpg",
+   "name": "Набор кинетического песка Spin Master Kinetic Sand зеленого цвета с песочницей, поддоном и формочками, +3 года",
+   "old_price": 0.0,
+   "price": 390.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750210v-set-nisip-kinetic-verde-spin-master-kinetic-sand-sandbox-cu-tavita-si-forme-3-ani"
+  },
+  "tl-19625": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "KINETIC SAND",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     120.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img81865_2.jpg",
+   "name": "Кинетический песок Spin Master Kinetic Sand, неоновый синий, 227 г, +3 года",
+   "old_price": 0.0,
+   "price": 120.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750279a-nisip-kinetic-spin-master-kinetic-sand-albastru-neon-227-g-3-ani"
+  },
+  "tl-19626": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "KINETIC SAND",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     120.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img81866_2.jpg",
+   "name": "Кинетический песок Spin Master Kinetic Sand, неоновый красный, 227 г, +3 года",
+   "old_price": 0.0,
+   "price": 120.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750279r-nisip-kinetic-spin-master-kinetic-sand-rosu-neon-227-g-3-ani"
+  },
+  "tl-19627": {
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "KINETIC SAND",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     120.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img81867_2.jpg",
+   "name": "Кинетический песок Spin Master Kinetic Sand, неоново-желтый, 227 г, +3 года",
+   "old_price": 0.0,
+   "price": 120.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750279g-nisip-kinetic-spin-master-kinetic-sand-galben-neon-227-g-3-ani"
+  },
+  "tl-19643": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Unika toy",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     110.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img81851_8.jpg",
+   "name": "Набор слайма StretchEeZ Ramen Sloodles, модель сюрприз ассортимент, с аксессуарами",
+   "old_price": 0.0,
+   "price": 110.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/690026-set-slime-stretcheez-ramen-sloodles-model-surpriza-asortat-cu-accesorii"
+  },
+  "tl-19985": {
+   "ages": [],
+   "baseline": true,
+   "brand": "TECH DECK",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     110.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img82491_2.jpg",
+   "name": "Fingerboard Tech Deck, скейтборд для пальцев, Серия 2, Toy Machine",
+   "old_price": 0.0,
+   "price": 110.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750288-14-fingerboard-tech-deck-skateboard-pentru-degete-seria-2-toy-machine"
+  },
+  "tl-19995": {
+   "ages": [],
+   "baseline": true,
+   "brand": "TECH DECK",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     110.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img82501_1.jpg",
+   "name": "Fingerboard Tech Deck, скейтборд для пальцев, Серия 2, Meow Mariah Duran",
+   "old_price": 0.0,
+   "price": 110.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750288-24-fingerboard-tech-deck-skateboard-pentru-degete-seria-2-meow-mariah-duran"
+  },
+  "tl-19996": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "TECH DECK",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     110.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img82484_1.jpg",
+   "name": "Робот-насекомое HEXBUG Nano MOV",
+   "old_price": 0.0,
+   "price": 110.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750181mov-robot-insecta-hexbug-nano-mov"
+  },
+  "tl-19997": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "TECH DECK",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     110.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img82485_1.jpg",
+   "name": "Робот-насекомое HEXBUG Nano СИНИЙ",
+   "old_price": 0.0,
+   "price": 110.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750181albastru-robot-insecta-hexbug-nano-albastru"
+  },
+  "tl-19998": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "TECH DECK",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     110.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img82486_1.jpg",
+   "name": "Робот-насекомое HEXBUG Nao бирюзовый",
+   "old_price": 0.0,
+   "price": 110.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750181turcoaz-robot-insecta-hexbug-nao-turcoaz"
+  },
+  "tl-19999": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "TECH DECK",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     110.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img82487_1.jpg",
+   "name": "Робот-насекомое HEXBUG Nano CORAL",
+   "old_price": 0.0,
+   "price": 110.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750181coral-robot-insecta-hexbug-nano-coral"
+  },
+  "tl-20000": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "TECH DECK",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     110.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img82488_1.jpg",
+   "name": "Светло-зеленый робот-насекомое HEXBUG",
+   "old_price": 0.0,
+   "price": 110.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750181verdedeschis-robot-insecta-hexbug-verde-deschis"
+  },
+  "tl-20183": {
+   "ages": [],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     1199.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img82595_12.jpg",
+   "name": "Игрушечный лазерный меч Power Saber со светом и звуком, раздвижной, различные цвета",
+   "old_price": 0.0,
+   "price": 1199.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/igrushechnyy-lazernyy-mech-power-saber-so-svetom-i-zvukom-razdvizhnoy-razlichnye-tsveta"
+  },
+  "tl-20184": {
+   "age_read": true,
+   "ages": [
+    "5+"
+   ],
+   "baseline": true,
+   "brand": "Flycatcher",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     265.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img82596_7.jpg",
+   "name": "Электронная игрушка Flycatcher Tap Tap, интерактивная игра на память и скорость",
+   "old_price": 0.0,
+   "price": 265.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/elektronnaya-igrushka-flycatcher-tap-tap-interaktivnaya-igra-na-pamyat-i-skorost"
+  },
+  "tl-20186": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "5 Surprise",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     299.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img82598_1.jpg",
+   "name": "Интерактивная игрушка ZURU Pets Alive Swimming Penguin, плавающий пингвин с активацией в воде, различные модели",
+   "old_price": 0.0,
+   "price": 299.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/9573uq1-jucarie-interactiva-zuru-pets-alive-swimming-penguin-pinguin-inotator-cu-activare-in-apa-diverse-culori"
   },
   "tl-20292": {
    "age_read": true,
@@ -24222,6 +27844,31 @@
     "Toyland: Творчество": "2026-12-23"
    },
    "url": "https://www.toyland.md/ru/item/271163-set-creativ-clementoni-idea-pen-creator-studio-gabbys-dollhouse"
+  },
+  "tl-20297": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     480.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img82907_9.jpg",
+   "name": "Интерактивная игрушка Beep Boop EOLO с LCD-экраном, звуками и 4 играми, случайная модель",
+   "old_price": 0.0,
+   "price": 480.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/430046-jucarie-interactiva-beep-boop-eolo-cu-ecran-lcd-sunete-si-4-jocuri-modele-si-culori-asortate"
   },
   "tl-20300": {
    "age_read": true,
@@ -24297,6 +27944,386 @@
     "Toyland: Пазлы": "2026-12-23"
    },
    "url": "https://www.toyland.md/ru/item/nabor-iz-3-pazlov-supercolor-clementoni-gabbys-dollhouse-48-detaley"
+  },
+  "tl-20585": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Pets and Robo Alive",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     745.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83306_7.jpg",
+   "name": "Интерактивная игрушка Robo Alive летающий птеродактиль S1 Dino Flyers",
+   "old_price": 0.0,
+   "price": 745.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/interaktivnaya-igrushka-robo-alive-letayushchiy-pterodaktil-s1-dino-flyers"
+  },
+  "tl-20599": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Battat",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     540.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83276_9.jpg",
+   "name": "Набор Battat Lite для ветеринарной игры с щенком",
+   "old_price": 0.0,
+   "price": 540.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/bt1913z-battat-lite-set-de-joaca-veterinar-pentru-catelus"
+  },
+  "tl-20601": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Battat",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     595.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83277_8.jpg",
+   "name": "Набор музыкальных игрушек Battat Lite Jungle Jam",
+   "old_price": 0.0,
+   "price": 595.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/bt1991z-battat-lite-set-jucarii-muzicale-jungle-jam"
+  },
+  "tl-20603": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Furreal",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     1280.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83278_7.jpg",
+   "name": "Интерактивная игрушка FurReal Йоркширский терьер Бенни",
+   "old_price": 0.0,
+   "price": 1280.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/28203-jucarie-interactiva-furreal-yorkshire-terrier-benni"
+  },
+  "tl-20604": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Furreal",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     790.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83279_6.jpg",
+   "name": "Интерактивная игрушка FurReal серии Wag A Lots пудель",
+   "old_price": 0.0,
+   "price": 790.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/28207-jucarie-interactiva-furreal-seria-wag-a-lots-pudel"
+  },
+  "tl-20606": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Furreal",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     1540.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83280_8.jpg",
+   "name": "Интерактивная игрушка FurReal пони Пенни",
+   "old_price": 0.0,
+   "price": 1540.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/28222-jucarie-interactiva-furreal-ponei-penni"
+  },
+  "tl-20788": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Baby Paws",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     499.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83540_8.jpg",
+   "name": "Интерактивный набор Baby Paws Just Born Puppy, щенок с аксессуарами",
+   "old_price": 0.0,
+   "price": 499.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/923478-set-interactiv-baby-paws-just-born-puppy-catelus-cu-accesorii"
+  },
+  "tl-20819": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Baby Paws",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     1012.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83521_10.jpg",
+   "name": "Интерактивная игрушка Baby Paws Fantasy Unicorn, единорог с аксессуарами",
+   "old_price": 0.0,
+   "price": 1012.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/interaktivnaya-igrushka-baby-paws-fantasy-unicorn-edinorog-s-aksessuarami"
+  },
+  "tl-20820": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Baby Paws",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     1310.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83520_10.jpg",
+   "name": "Интерактивная игрушка Baby Paws Sweet Tooth Puppy, щенок с аксессуарами",
+   "old_price": 0.0,
+   "price": 1310.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/929609-jucarie-interactiva-baby-paws-sweet-tooth-puppy-catelus-cu-accesorii"
+  },
+  "tl-20821": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Baby Paws",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     719.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83519_6.jpg",
+   "name": "Интерактивная игрушка Baby Paws W4 Капибара с аксессуарами",
+   "old_price": 0.0,
+   "price": 719.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/928077-jucarie-interactiva-baby-paws-w4-capibara-cu-accesorii"
+  },
+  "tl-20822": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Furreal",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     1150.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83518_4.jpg",
+   "name": "Интерактивный котёнок Furreal Kitty Boots",
+   "old_price": 0.0,
+   "price": 1150.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/28219-pisicuta-interactiva-furreal-kitty-boots"
+  },
+  "tl-20830": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Furryville",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     399.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83608_3.jpg",
+   "name": "Интерактивная собака Furryville, порода Такса, ходит и лает, примерно 25 см",
+   "old_price": 523.0,
+   "price": 399.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/430052-catel-interactiv-furryville-rasa-teckel-merge-si-latra-aprox-25-cm-73903"
+  },
+  "tl-20831": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Furryville",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     399.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83609_3.jpg",
+   "name": "Интерактивная собака Furryville, порода Померанский шпиц, с поводком",
+   "old_price": 523.0,
+   "price": 399.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/430053-catel-interactiv-furryville-rasa-pomeranian-cu-lesa-73904"
+  },
+  "tl-20832": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Furryville",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     399.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83610_3.jpg",
+   "name": "Интерактивная собака Furryville, порода Пудель, с поводком",
+   "old_price": 523.0,
+   "price": 399.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/430054-catel-interactiv-furryville-rasa-poodle-cu-lesa-73905"
+  },
+  "tl-20838": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Super Wings",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     800.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83617_3.jpg",
+   "name": "670259 Set de joaca Super Wings aeroport, cu accesorii, 60222",
+   "old_price": 0.0,
+   "price": 800.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/670259-set-de-joaca-super-wings-aeroport-cu-accesorii-60222"
+  },
+  "tl-20839": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Super Wings",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     800.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83618_3.jpg",
+   "name": "Игровой набор Super Wings Super Pet Base, мобильная база с трассой и трансформирующейся фигуркой Jett",
+   "old_price": 0.0,
+   "price": 800.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/670260-set-de-joaca-super-wings-baza-pentru-animale-60223"
+  },
+  "tl-20840": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Super Wings",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     1203.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83619_3.jpg",
+   "name": "Игровой набор Super Wings Space Airplane, космическая база с взлётно-посадочной полосой и трансформируемым реактивным самолётом",
+   "old_price": 0.0,
+   "price": 1203.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/670261-avion-spatial-de-jucarie-super-wings-60224"
   },
   "tl-20841": {
    "age_read": true,
@@ -24472,6 +28499,50 @@
     "Toyland: Слаймы и кинетический песок": "2026-12-23"
    },
    "url": "https://www.toyland.md/ru/item/680037-slime-modelabil-parfumat-compound-kings-2-in-1-foam-slime-medium-cu-bilute-de-spuma-300-g-aroma-aleatorie-1-buc-25862"
+  },
+  "tl-20850": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Talking Tom",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     727.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83629_3.jpg",
+   "name": "Набор для игры Talking Tom с машиной, звуками и светом и фигуркой Тома",
+   "old_price": 0.0,
+   "price": 727.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/690042-set-de-joaca-talking-tom-cu-masina-sunete-si-lumini-si-figurina-tom-66009"
+  },
+  "tl-20851": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Talking Tom",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     727.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83630_3.jpg",
+   "name": "Игровой набор Talking Tom с машиной, звуками и светом и фигуркой Анджелы",
+   "old_price": 0.0,
+   "price": 727.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/690043-set-de-joaca-talking-tom-cu-masina-sunete-si-lumini-si-figurina-angela-66010"
   },
   "tl-20868": {
    "age_read": true,
@@ -24742,6 +28813,406 @@
    },
    "url": "https://www.toyland.md/ru/item/750497-set-de-stampilare-spin-master-kinetic-sand-stamp-n-roll-nisip-85-g-10670"
   },
+  "tl-20880": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Hexbug",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     110.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83745_1.jpg",
+   "name": "750181BLEU Robot insecta HEXBUG Nano Albastru-Bleu",
+   "old_price": 0.0,
+   "price": 110.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750181-robot-insecta-hexbug-nano-albastru-bleu"
+  },
+  "tl-20882": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Hexbug",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     110.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83747_1.jpg",
+   "name": "750181PORTOCALIU Robot insecta HEXBUG Nano Portocaliu",
+   "old_price": 0.0,
+   "price": 110.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750181-robot-insecta-hexbug-nano-portocaliu"
+  },
+  "tl-20883": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Hexbug",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     110.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83746_1.jpg",
+   "name": "750181VIOLET Robot insecta HEXBUG Nano Violet",
+   "old_price": 0.0,
+   "price": 110.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750181-robot-insecta-hexbug-nano-violet"
+  },
+  "tl-20884": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Hexbug",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     110.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83748_1.jpg",
+   "name": "750181ROZ Robot insecta HEXBUG Nano Roz-Coral",
+   "old_price": 0.0,
+   "price": 110.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750181-robot-insecta-hexbug-nano-roz-coral"
+  },
+  "tl-20885": {
+   "ages": [],
+   "baseline": true,
+   "brand": "TECH DECK",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     110.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83749_1.jpg",
+   "name": "750288-1/12 Fingerboard Tech Deck, skateboard pentru degete, Seria 2, JAMIE THOMAS",
+   "old_price": 0.0,
+   "price": 110.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750288-fingerboard-tech-deck-skateboard-pentru-degete-seria-2-jamie-thomas"
+  },
+  "tl-20886": {
+   "ages": [],
+   "baseline": true,
+   "brand": "TECH DECK",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     110.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83750_1.jpg",
+   "name": "750288-2/12 Fingerboard Tech Deck, skateboard pentru degete, Seria 2, DANNY WAY",
+   "old_price": 0.0,
+   "price": 110.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750288-212-fingerboard-tech-deck-skateboard-pentru-degete-seria-2-danny-way"
+  },
+  "tl-20887": {
+   "ages": [],
+   "baseline": true,
+   "brand": "TECH DECK",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     110.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83751_1.jpg",
+   "name": "750288-3/12 Fingerboard Tech Deck, skateboard pentru degete, Seria 2, FELIPE GUSTAVO",
+   "old_price": 0.0,
+   "price": 110.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750288-312-fingerboard-tech-deck-skateboard-pentru-degete-seria-2-felipe-gustavo"
+  },
+  "tl-20888": {
+   "ages": [],
+   "baseline": true,
+   "brand": "TECH DECK",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     110.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83752_1.jpg",
+   "name": "750288-4/12 Fingerboard Tech Deck, skateboard pentru degete, Seria 2, PUSH",
+   "old_price": 0.0,
+   "price": 110.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750288-412-fingerboard-tech-deck-skateboard-pentru-degete-seria-2-push"
+  },
+  "tl-20889": {
+   "ages": [],
+   "baseline": true,
+   "brand": "TECH DECK",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     110.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83753_1.jpg",
+   "name": "750288-5/12 Fingerboard Tech Deck, skateboard pentru degete, Seria 2, MAD STEEZ",
+   "old_price": 0.0,
+   "price": 110.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750288-512-fingerboard-tech-deck-skateboard-pentru-degete-seria-2-mad-steez"
+  },
+  "tl-20890": {
+   "ages": [],
+   "baseline": true,
+   "brand": "TECH DECK",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     110.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83754_1.jpg",
+   "name": "750288-6/12 Fingerboard Tech Deck, skateboard pentru degete, Seria 2, ED TEMPLETON",
+   "old_price": 0.0,
+   "price": 110.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750288-612-fingerboard-tech-deck-skateboard-pentru-degete-seria-2-ed-templeton"
+  },
+  "tl-20891": {
+   "ages": [],
+   "baseline": true,
+   "brand": "TECH DECK",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     110.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83755_1.jpg",
+   "name": "750288-7/12 Fingerboard Tech Deck, skateboard pentru degete, Seria 2, TIAGO LEMOS",
+   "old_price": 0.0,
+   "price": 110.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750288-712-fingerboard-tech-deck-skateboard-pentru-degete-seria-2-tiago-lemos"
+  },
+  "tl-20892": {
+   "ages": [],
+   "baseline": true,
+   "brand": "TECH DECK",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     110.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83756_1.jpg",
+   "name": "750288-8/12 Fingerboard Tech Deck, skateboard pentru degete, Seria 2, COLOR BARS",
+   "old_price": 0.0,
+   "price": 110.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750288-812-fingerboard-tech-deck-skateboard-pentru-degete-seria-2-color-bars"
+  },
+  "tl-20893": {
+   "ages": [],
+   "baseline": true,
+   "brand": "TECH DECK",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     110.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83757_1.jpg",
+   "name": "750288-9/12 Fingerboard Tech Deck, skateboard pentru degete, Seria 2, NYJA HUSTON",
+   "old_price": 0.0,
+   "price": 110.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750288-912-fingerboard-tech-deck-skateboard-pentru-degete-seria-2-nyjah-huston"
+  },
+  "tl-20894": {
+   "ages": [],
+   "baseline": true,
+   "brand": "TECH DECK",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     110.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83758_1.jpg",
+   "name": "750288-10/12 Fingerboard Tech Deck, skateboard pentru degete, Seria 2, JASON LEE",
+   "old_price": 0.0,
+   "price": 110.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750288-1012-fingerboard-tech-deck-skateboard-pentru-degete-seria-2-jason-lee"
+  },
+  "tl-20895": {
+   "ages": [],
+   "baseline": true,
+   "brand": "TECH DECK",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     110.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83759_1.jpg",
+   "name": "750288-11/12 Fingerboard Tech Deck, skateboard pentru degete, Seria 2, WORLD INDUSTRIES",
+   "old_price": 0.0,
+   "price": 110.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750288-1112-fingerboard-tech-deck-skateboard-pentru-degete-seria-2-world-industries"
+  },
+  "tl-20896": {
+   "ages": [],
+   "baseline": true,
+   "brand": "TECH DECK",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     110.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83760_1.jpg",
+   "name": "750288-12/12 Fingerboard Tech Deck, skateboard pentru degete, Seria 2, ANTI HERO",
+   "old_price": 0.0,
+   "price": 110.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/750288-1212-fingerboard-tech-deck-skateboard-pentru-degete-seria-2-anti-hero"
+  },
+  "tl-20897": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Furreal",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     1290.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83704_3.jpg",
+   "name": "28209 Jucarie interactiva de plus furReal - Lenes Snuggles",
+   "old_price": 0.0,
+   "price": 1290.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/28209-jucarie-de-plus-interactiva-furreal-lenesul-snuggles-25-cm"
+  },
+  "tl-20899": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Furreal",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     2199.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83878_4.jpg",
+   "name": "28204 Jucarie interactiva de plus furReal - Pui de tigru Gabby",
+   "old_price": 0.0,
+   "price": 2199.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/28204-jucarie-interactiva-de-plus-furreal-pui-de-tigru-gabby"
+  },
   "tl-20900": {
    "age_read": true,
    "ages": [],
@@ -24833,6 +29304,29 @@
     "Toyland: Творчество": "2026-12-23"
    },
    "url": "https://www.toyland.md/ru/item/15915a-set-de-joaca-cu-slime-zuru-slime-mart-shopping-bag-s2-tort-festiv"
+  },
+  "tl-20904": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "Slime mart",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     295.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83883_8.jpg",
+   "name": "15915B Set de joaca cu slime Zuru Slime Mart Shopping Bag S2 - Rulouri cu scortisoara",
+   "old_price": 0.0,
+   "price": 295.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/15915b-set-de-joaca-cu-slime-zuru-slime-mart-shopping-bag-s2-rulouri-cu-scortisoara"
   },
   "tl-20905": {
    "age_read": true,
@@ -25001,6 +29495,72 @@
     "Toyland: Развивающие": "2026-12-23"
    },
    "url": "https://www.toyland.md/ru/item/162101-joc-educativ-magnetic-kiddi-smart-culorile-marii-cu-stilou"
+  },
+  "tl-20954": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Furreal",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     470.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83705_6.jpg",
+   "name": "28153 Jucarie interactiva Furreal My Mini's Little Hugs, pui de tigru, 10,5 cm",
+   "old_price": 0.0,
+   "price": 470.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/28153-jucarie-interactiva-furreal-my-minis-little-hugs-pui-de-tigru-105-cm"
+  },
+  "tl-20955": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Furreal",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     470.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83706_5.jpg",
+   "name": "28152 Jucarie interactiva Furreal My Mini's Little Hugs, pui de koala, 10,5 cm",
+   "old_price": 0.0,
+   "price": 470.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/28152-jucarie-interactiva-furreal-my-minis-little-hugs-pui-de-koala-105-cm"
+  },
+  "tl-20956": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Furreal",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     740.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img83703_4.jpg",
+   "name": "28208 Jucarie de plus Furreal Poop-A-Lots, catel Mops cu lesa si accesorii, 19 cm",
+   "old_price": 0.0,
+   "price": 740.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/28208-jucarie-de-plus-furreal-poop-a-lots-catel-mops-cu-lesa-si-accesorii-19-cm"
   },
   "tl-20979": {
    "ages": [],
@@ -26028,6 +30588,28 @@
     "Toyland: Наборы по профессиям": "2026-12-23"
    },
    "url": "https://www.toyland.md/ru/item/29167-set-de-joc-unelte"
+  },
+  "tl-22361": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Essa Toys",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     716.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img2046913_1.jpg",
+   "name": "SLW-752 Automat de joc \"Vanatoarea de bomboane\" (lumina / sunet)",
+   "old_price": 0.0,
+   "price": 716.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/slw-752-automat-de-joc-vanatoarea-de-bomboane-lumina-sunet"
   },
   "tl-22366": {
    "age_read": true,
@@ -27084,6 +31666,28 @@
     "Toyland: Творчество": "2026-12-23"
    },
    "url": "https://www.toyland.md/ru/item/rmg0063fc-pictura-pe-numere-30x40-cm-fara-ambalaj-dovleci-de-toamna"
+  },
+  "tl-22964": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Furryville",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     920.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img200019_1.jpg",
+   "name": "PIX002 Jucarie interactiva de plus Furryville Happybara, capibara cu biberon, 21 cm",
+   "old_price": 0.0,
+   "price": 920.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/pix002-jucarie-interactiva-de-plus-furryville-happybara-capibara-cu-biberon-21-cm"
   },
   "tl-23042": {
    "age_read": true,
@@ -28889,6 +33493,28 @@
    },
    "url": "https://www.toyland.md/ru/item/200798-puzzle-patrula-catelusilor-de-neoprit-60-elem"
   },
+  "tl-24110": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Raspundel Istetel",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     1690.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img200076_1.jpg",
+   "name": "60017 Set Raspundel Istetel cu creion electronic Albi si carte interactiva Sa invatam cu povesti",
+   "old_price": 0.0,
+   "price": 1690.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/60017-set-raspundel-istetel-cu-creion-electronic-albi-si-carte-interactiva-sa-invatam-cu-povesti"
+  },
   "tl-24112": {
    "age_read": true,
    "ages": [
@@ -30191,6 +34817,97 @@
    },
    "url": "https://www.toyland.md/ru/item/b001-4-set-de-joc-primul-meu-mecanic-auto-59-piese"
   },
+  "tl-24597": {
+   "ages": [],
+   "baseline": true,
+   "brand": "Raspundel Istetel",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     1690.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img200075_1.jpg",
+   "name": "69364 Set Raspundel Istetel cu creion electronic Albi si carte interactiva Engleza si joc, in acelasi loc",
+   "old_price": 0.0,
+   "price": 1690.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/69364-set-raspundel-istetel-cu-creion-electronic-albi-si-carte-interactiva-engleza-si-joc-in-acelasi-loc"
+  },
+  "tl-2665": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "POMSIES",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     299.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img49117_3.jpg",
+   "name": "Игровой Набор С Интерактивным Единорогом Pomsies Lumies - Дэйзи",
+   "old_price": 623.0,
+   "price": 299.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/02248-d-igrovoy-nabor-s-interaktivnym-edinorogom-pomsies-lumies-deyzi"
+  },
+  "tl-2666": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "POMSIES",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     299.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img49118_3.jpg",
+   "name": "Игровой Набор С Интерактивным Единорогом Pomsies Lumies - Пикси",
+   "old_price": 623.0,
+   "price": 299.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/02248-p-igrovoy-nabor-s-interaktivnym-edinorogom-pomsies-lumies-piksi"
+  },
+  "tl-2667": {
+   "age_read": true,
+   "ages": [],
+   "baseline": true,
+   "brand": "POMSIES",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     299.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img49119_3.jpg",
+   "name": "Игровой Набор С Интерактивным Единорогом Pomsies Lumies - Спаркл",
+   "old_price": 623.0,
+   "price": 299.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/02248-s-igrovoy-nabor-s-interaktivnym-edinorogom-pomsies-lumies-sparkl"
+  },
   "tl-3633": {
    "age_read": true,
    "ages": [],
@@ -30618,6 +35335,130 @@
     "Toyland: Наборы по профессиям": "2026-12-23"
    },
    "url": "https://www.toyland.md/ru/item/911773-igrushka-binok"
+  },
+  "tl-9083": {
+   "age_read": true,
+   "ages": [
+    "6+"
+   ],
+   "baseline": true,
+   "brand": "Raspundel Istetel",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     540.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img59356_4.jpg",
+   "name": "RASPUNDEL ISTETEL Интерактивная книга ПУТЕШЕСТВИЕ ВО ВСЕЛЕННОЙ",
+   "old_price": 0.0,
+   "price": 540.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/27070-raspundel-istetel-interaktivnaya-kniga-puteshestvie-vo-vselennoy"
+  },
+  "tl-9084": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Raspundel Istetel",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     540.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img59357_4.jpg",
+   "name": "RASPUNDEL ISTETEL Интерактивная книга МОЙ МИР",
+   "old_price": 0.0,
+   "price": 540.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/27069-raspundel-istetel-interaktivnaya-kniga-moy-mir"
+  },
+  "tl-9085": {
+   "age_read": true,
+   "ages": [
+    "3+"
+   ],
+   "baseline": true,
+   "brand": "Raspundel Istetel",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     540.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img59358_4.jpg",
+   "name": "RASPUNDEL ISTETEL Интерактивная карта ТРАНСПОРТНЫЕ СРЕДСТВА",
+   "old_price": 0.0,
+   "price": 540.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/28734-raspundel-istetel-interaktivnaya-karta-transportnye-sredstva"
+  },
+  "tl-9088": {
+   "age_read": true,
+   "ages": [
+    "6+"
+   ],
+   "baseline": true,
+   "brand": "Raspundel Istetel",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     540.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img59361_4.jpg",
+   "name": "RASPUNDEL ISTETEL Интерактивная книга МИР ЖИВОТНЫХ",
+   "old_price": 0.0,
+   "price": 540.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/69436-raspundel-istetel-interaktivnaya-kniga-mir-zhivotnykh"
+  },
+  "tl-9089": {
+   "ages": [
+    "5+"
+   ],
+   "baseline": true,
+   "brand": "Raspundel Istetel",
+   "code": "",
+   "first_seen": "2026-12-23",
+   "history": [
+    [
+     "2026-12-23",
+     540.0
+    ]
+   ],
+   "image": "https://www.toyland.md/upfiles/gallery/m/img59362_4.jpg",
+   "name": "Интерактивная книга Raspundel Istetel \"Тело человека\", приключения с Зоргом, 5+",
+   "old_price": 0.0,
+   "price": 540.0,
+   "sale_until": "",
+   "seen": {
+    "Toyland: Интерактивные наборы": "2026-12-23"
+   },
+   "url": "https://www.toyland.md/ru/item/69367-raspundel-istetel-interaktivnaya-kniga-chelovecheskoe-telo"
   },
   "tl-9404": {
    "age_read": true,
@@ -136833,6 +141674,6 @@
    "url": "https://toystoys.md/ru/catalog-produse/carte-magnetica-adnacul-marii-janod/"
   }
  },
- "updated": "2026-12-23T09:53+00:00",
+ "updated": "2026-12-23T15:11+00:00",
  "warnings": []
 }
